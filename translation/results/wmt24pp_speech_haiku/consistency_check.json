@@ -1,0 +1,8 @@
+{
+ "system": "hy_mt2_7b",
+ "segments": 10,
+ "device": "cpu",
+ "repo_commit": "7659f90406cd24d8bd0dd2f57812fcd69c618fa3",
+ "max_abs_diff": 0.0,
+ "mean_abs_diff": 0.0
+}

@@ -1,0 +1,63 @@
+{
+ "metric": "metricx-24-hybrid-large-v2p6-ref (lower is better)",
+ "bootstrap": 2000,
+ "seed": 0,
+ "pairs": {
+  "claude_haiku55_vs_hy_mt15_7b": {
+   "mean_diff_b_minus_a": -0.634,
+   "ci95": [
+    -0.919,
+    -0.38
+   ],
+   "a_better_by_0.5": 19,
+   "b_better_by_0.5": 57,
+   "within_0.5": 35,
+   "n": 111
+  },
+  "claude_haiku55_vs_hy_mt2_7b": {
+   "mean_diff_b_minus_a": -0.571,
+   "ci95": [
+    -0.845,
+    -0.305
+   ],
+   "a_better_by_0.5": 18,
+   "b_better_by_0.5": 49,
+   "within_0.5": 44,
+   "n": 111
+  },
+  "claude_haiku55_vs_qwen3_4b_baseline": {
+   "mean_diff_b_minus_a": 4.332,
+   "ci95": [
+    3.843,
+    4.817
+   ],
+   "a_better_by_0.5": 105,
+   "b_better_by_0.5": 0,
+   "within_0.5": 6,
+   "n": 111
+  },
+  "claude_haiku55_vs_gemini35_flash_lite": {
+   "mean_diff_b_minus_a": 1.357,
+   "ci95": [
+    0.993,
+    1.708
+   ],
+   "a_better_by_0.5": 77,
+   "b_better_by_0.5": 12,
+   "within_0.5": 22,
+   "n": 111
+  },
+  "claude_haiku55_vs_gemini35_flash": {
+   "mean_diff_b_minus_a": 0.283,
+   "ci95": [
+    -0.291,
+    0.917
+   ],
+   "a_better_by_0.5": 5,
+   "b_better_by_0.5": 4,
+   "within_0.5": 2,
+   "n": 11
+  }
+ },
+ "earlier_scores_from": "results/wmt24pp_speech_gemini/reference.json"
+}
