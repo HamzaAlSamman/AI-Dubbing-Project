@@ -64,7 +64,7 @@ for name, fname in FILES.items():
     print(name, len(out), 'of', len(items), flush=True)
 
 ref_metric = MetricXRef(CFG['models']['qe'])
-ev = Evaluation(WORK, items, CFG, label='wmt24pp_speech_gemini', repo_dir=str(REPO), qe_name=ref_metric.name)
+ev = Evaluation(WORK, items, CFG, label='wmt24pp_speech_haiku', repo_dir=str(REPO), qe_name=ref_metric.name)
 t0 = time.time()
 summary = run_reference(ev, items, systems, rate=CFG['voice']['letters_per_second'], ref_scorer=ref_metric,
                         provenance=prov, test_set='wmt24pp_en-ar_SA_speech_original_target')
