@@ -1,0 +1,1142 @@
+{
+ "meta": {
+  "eval_id": "ev_20261128T215311Z_wmt24pp_speech_haiku_cpu",
+  "tasks_sha256": "aef19baae6da9d4ea9ffaf5db7496be6dc62cd068ed7b3c21c524ed56028d3f6",
+  "gate_config_sha256": "ebed7a35e7765cad80fd70e4a87cd588455df73c54f058eaa2e5b5021960047e",
+  "git_commit": "7659f90406cd24d8bd0dd2f57812fcd69c618fa3",
+  "qe_metric": "metricx-24-hybrid-large-v2p6-ref",
+  "test_set": "wmt24pp_en-ar_SA_speech_original_target",
+  "n_items": 111,
+  "ref_metric": "metricx-24-hybrid-large-v2p6-ref"
+ },
+ "created_at": "2026-11-28T22:01:45.121893+00:00",
+ "provenance": {
+  "claude_haiku55": "anthropic__claude-haiku-5-5__isometric_v1",
+  "hy_mt2_7b_check": "tencent_Hy-MT2-7B__hy_mt2_g1s0"
+ },
+ "summary": {
+  "claude_haiku55": {
+   "units": 111,
+   "coverage_pct": 100.0,
+   "chrf_pp": 48.01,
+   "bleu": 19.28,
+   "sacrebleu": "2.6.0",
+   "metricx_ref_mean": 4.228,
+   "len_ratio_ref_median": 0.974,
+   "lc10_pct": 66.7,
+   "fits_or_speedup_pct": 99.1,
+   "too_long_pct": 0.0,
+   "too_short_pct": 0.9
+  },
+  "hy_mt2_7b_check": {
+   "units": 10,
+   "coverage_pct": 9.0,
+   "chrf_pp": 52.16,
+   "bleu": 25.54,
+   "sacrebleu": "2.6.0",
+   "metricx_ref_mean": 4.273,
+   "len_ratio_ref_median": 0.907,
+   "lc10_pct": 60.0,
+   "fits_or_speedup_pct": 100.0,
+   "too_long_pct": 0.0,
+   "too_short_pct": 0.0
+  },
+  "_human_reference": {
+   "units": 111,
+   "fits_or_speedup_pct": 96.4,
+   "too_long_pct": 2.7,
+   "too_short_pct": 0.9
+  }
+ },
+ "rows": [
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_681",
+   "len_ratio_ref": 1.137,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.905,
+   "metricx_ref": 2.02946400642395
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_682",
+   "len_ratio_ref": 0.95,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.809,
+   "metricx_ref": 4.17426061630249
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_683",
+   "len_ratio_ref": 1.0,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.031,
+   "metricx_ref": 3.090275526046753
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_684",
+   "len_ratio_ref": 0.947,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.951,
+   "metricx_ref": 5.978303909301758
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_685",
+   "len_ratio_ref": 1.119,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.902,
+   "metricx_ref": 5.500761985778809
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_686",
+   "len_ratio_ref": 0.959,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.946,
+   "metricx_ref": 2.438412666320801
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_687",
+   "len_ratio_ref": 1.05,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.864,
+   "metricx_ref": 9.988399505615234
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_688",
+   "len_ratio_ref": 1.005,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.818,
+   "metricx_ref": 5.137331485748291
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_689",
+   "len_ratio_ref": 0.931,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.772,
+   "metricx_ref": 6.49437952041626
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_690",
+   "len_ratio_ref": 0.789,
+   "lc10": false,
+   "zone": "speedup",
+   "ratio_slot": 1.007,
+   "metricx_ref": 2.032108783721924
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_691",
+   "len_ratio_ref": 1.064,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.777,
+   "metricx_ref": 1.1360357999801636
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_692",
+   "len_ratio_ref": 1.062,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.038,
+   "metricx_ref": 2.6071698665618896
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_693",
+   "len_ratio_ref": 1.022,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.787,
+   "metricx_ref": 8.475905418395996
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_694",
+   "len_ratio_ref": 0.967,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.894,
+   "metricx_ref": 2.732642889022827
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_695",
+   "len_ratio_ref": 0.883,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.903,
+   "metricx_ref": 4.161824703216553
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_696",
+   "len_ratio_ref": 0.967,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.87,
+   "metricx_ref": 6.08717679977417
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_697",
+   "len_ratio_ref": 1.209,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.9,
+   "metricx_ref": 2.3706698417663574
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_698",
+   "len_ratio_ref": 0.895,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.887,
+   "metricx_ref": 3.6418328285217285
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_699",
+   "len_ratio_ref": 1.122,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.886,
+   "metricx_ref": 1.3350085020065308
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_700",
+   "len_ratio_ref": 1.02,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.887,
+   "metricx_ref": 6.532177925109863
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_701",
+   "len_ratio_ref": 0.928,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.86,
+   "metricx_ref": 4.805518627166748
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_702",
+   "len_ratio_ref": 1.058,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.876,
+   "metricx_ref": 3.9571099281311035
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_703",
+   "len_ratio_ref": 0.912,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.947,
+   "metricx_ref": 2.0462851524353027
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_704",
+   "len_ratio_ref": 1.135,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.911,
+   "metricx_ref": 1.9608994722366333
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_705",
+   "len_ratio_ref": 1.072,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.857,
+   "metricx_ref": 7.61412239074707
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_706",
+   "len_ratio_ref": 1.37,
+   "lc10": false,
+   "zone": "too_short",
+   "ratio_slot": 0.571,
+   "metricx_ref": 6.119811534881592
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_707",
+   "len_ratio_ref": 1.048,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.921,
+   "metricx_ref": 3.3888635635375977
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_708",
+   "len_ratio_ref": 1.216,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.929,
+   "metricx_ref": 3.721656322479248
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_709",
+   "len_ratio_ref": 0.941,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.852,
+   "metricx_ref": 6.767916679382324
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_710",
+   "len_ratio_ref": 1.047,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.754,
+   "metricx_ref": 6.4717912673950195
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_711",
+   "len_ratio_ref": 0.9,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.005,
+   "metricx_ref": 1.6429049968719482
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_712",
+   "len_ratio_ref": 1.028,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.88,
+   "metricx_ref": 6.274140357971191
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_713",
+   "len_ratio_ref": 0.879,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.86,
+   "metricx_ref": 2.629775047302246
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_714",
+   "len_ratio_ref": 0.981,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.002,
+   "metricx_ref": 4.151429176330566
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_715",
+   "len_ratio_ref": 1.016,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.912,
+   "metricx_ref": 1.3694385290145874
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_716",
+   "len_ratio_ref": 0.881,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.826,
+   "metricx_ref": 2.478498935699463
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_717",
+   "len_ratio_ref": 1.049,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.839,
+   "metricx_ref": 3.152364730834961
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_718",
+   "len_ratio_ref": 0.901,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.865,
+   "metricx_ref": 4.2487263679504395
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_719",
+   "len_ratio_ref": 0.778,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.951,
+   "metricx_ref": 1.593590497970581
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_720",
+   "len_ratio_ref": 1.059,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.935,
+   "metricx_ref": 2.7978291511535645
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_721",
+   "len_ratio_ref": 0.949,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.877,
+   "metricx_ref": 3.9082553386688232
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_722",
+   "len_ratio_ref": 1.003,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.863,
+   "metricx_ref": 9.319007873535156
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_723",
+   "len_ratio_ref": 0.876,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.845,
+   "metricx_ref": 2.914374589920044
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_724",
+   "len_ratio_ref": 0.921,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.627,
+   "metricx_ref": 6.828662395477295
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_725",
+   "len_ratio_ref": 1.072,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.896,
+   "metricx_ref": 2.919987678527832
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_726",
+   "len_ratio_ref": 0.892,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.856,
+   "metricx_ref": 4.113524436950684
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_727",
+   "len_ratio_ref": 0.922,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.038,
+   "metricx_ref": 11.735554695129395
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_728",
+   "len_ratio_ref": 0.995,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.896,
+   "metricx_ref": 8.856431007385254
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_729",
+   "len_ratio_ref": 1.25,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.917,
+   "metricx_ref": 2.2491824626922607
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_730",
+   "len_ratio_ref": 0.938,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.919,
+   "metricx_ref": 1.20578134059906
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_731",
+   "len_ratio_ref": 0.891,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.983,
+   "metricx_ref": 2.712784767150879
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_732",
+   "len_ratio_ref": 1.021,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.92,
+   "metricx_ref": 3.9160873889923096
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_733",
+   "len_ratio_ref": 1.138,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.897,
+   "metricx_ref": 0.9099070429801941
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_734",
+   "len_ratio_ref": 0.978,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.879,
+   "metricx_ref": 5.140452861785889
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_735",
+   "len_ratio_ref": 0.918,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.906,
+   "metricx_ref": 4.388225555419922
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_736",
+   "len_ratio_ref": 0.912,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.92,
+   "metricx_ref": 2.3077056407928467
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_737",
+   "len_ratio_ref": 1.152,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.911,
+   "metricx_ref": 2.9769363403320312
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_738",
+   "len_ratio_ref": 0.981,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.868,
+   "metricx_ref": 6.819284439086914
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_739",
+   "len_ratio_ref": 1.063,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.834,
+   "metricx_ref": 3.4826388359069824
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_740",
+   "len_ratio_ref": 1.133,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.889,
+   "metricx_ref": 1.0516375303268433
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_741",
+   "len_ratio_ref": 1.092,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.86,
+   "metricx_ref": 3.121253728866577
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_742",
+   "len_ratio_ref": 0.919,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.052,
+   "metricx_ref": 2.1917741298675537
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_743",
+   "len_ratio_ref": 0.833,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.95,
+   "metricx_ref": 4.253802299499512
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_744",
+   "len_ratio_ref": 0.944,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.88,
+   "metricx_ref": 6.793211936950684
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_745",
+   "len_ratio_ref": 1.059,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.895,
+   "metricx_ref": 3.1094930171966553
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_746",
+   "len_ratio_ref": 0.892,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.973,
+   "metricx_ref": 1.203054666519165
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_747",
+   "len_ratio_ref": 0.921,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.876,
+   "metricx_ref": 8.897802352905273
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_748",
+   "len_ratio_ref": 1.03,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.871,
+   "metricx_ref": 2.3382394313812256
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_749",
+   "len_ratio_ref": 0.902,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.963,
+   "metricx_ref": 3.074376106262207
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_750",
+   "len_ratio_ref": 0.755,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.906,
+   "metricx_ref": 6.578307151794434
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_751",
+   "len_ratio_ref": 0.88,
+   "lc10": false,
+   "zone": "speedup",
+   "ratio_slot": 1.018,
+   "metricx_ref": 1.7164807319641113
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_752",
+   "len_ratio_ref": 0.758,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.999,
+   "metricx_ref": 9.550065040588379
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_753",
+   "len_ratio_ref": 0.951,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.908,
+   "metricx_ref": 4.742084503173828
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_754",
+   "len_ratio_ref": 1.017,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.89,
+   "metricx_ref": 5.2046217918396
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_755",
+   "len_ratio_ref": 1.0,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.862,
+   "metricx_ref": 4.943535327911377
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_756",
+   "len_ratio_ref": 1.054,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.878,
+   "metricx_ref": 6.586130142211914
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_757",
+   "len_ratio_ref": 0.842,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.788,
+   "metricx_ref": 5.646344184875488
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_758",
+   "len_ratio_ref": 1.235,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.957,
+   "metricx_ref": 5.966068744659424
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_759",
+   "len_ratio_ref": 0.933,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.883,
+   "metricx_ref": 3.095045328140259
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_760",
+   "len_ratio_ref": 0.924,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.903,
+   "metricx_ref": 1.616925597190857
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_761",
+   "len_ratio_ref": 1.015,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.908,
+   "metricx_ref": 2.941953420639038
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_762",
+   "len_ratio_ref": 0.819,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.898,
+   "metricx_ref": 1.7401622533798218
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_763",
+   "len_ratio_ref": 0.959,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.026,
+   "metricx_ref": 1.3528730869293213
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_764",
+   "len_ratio_ref": 0.97,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.978,
+   "metricx_ref": 2.3312437534332275
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_765",
+   "len_ratio_ref": 0.866,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.976,
+   "metricx_ref": 1.209273099899292
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_766",
+   "len_ratio_ref": 0.948,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.769,
+   "metricx_ref": 9.999256134033203
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_767",
+   "len_ratio_ref": 0.825,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.882,
+   "metricx_ref": 5.082503795623779
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_768",
+   "len_ratio_ref": 0.974,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.858,
+   "metricx_ref": 6.615656852722168
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_769",
+   "len_ratio_ref": 0.922,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.897,
+   "metricx_ref": 1.0551533699035645
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_770",
+   "len_ratio_ref": 1.12,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.702,
+   "metricx_ref": 3.051682472229004
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_771",
+   "len_ratio_ref": 0.835,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.856,
+   "metricx_ref": 5.945394515991211
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_772",
+   "len_ratio_ref": 1.016,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.856,
+   "metricx_ref": 2.1396965980529785
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_773",
+   "len_ratio_ref": 1.14,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.939,
+   "metricx_ref": 5.742841720581055
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_774",
+   "len_ratio_ref": 1.082,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.768,
+   "metricx_ref": 1.186989665031433
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_775",
+   "len_ratio_ref": 0.956,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.896,
+   "metricx_ref": 3.6281566619873047
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_776",
+   "len_ratio_ref": 1.256,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.941,
+   "metricx_ref": 8.86798095703125
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_777",
+   "len_ratio_ref": 0.969,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.924,
+   "metricx_ref": 7.882960319519043
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_778",
+   "len_ratio_ref": 0.911,
+   "lc10": true,
+   "zone": "speedup",
+   "ratio_slot": 1.01,
+   "metricx_ref": 2.0203893184661865
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_779",
+   "len_ratio_ref": 1.044,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.892,
+   "metricx_ref": 6.071013450622559
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_780",
+   "len_ratio_ref": 0.919,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.969,
+   "metricx_ref": 1.0517213344573975
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_781",
+   "len_ratio_ref": 0.924,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.916,
+   "metricx_ref": 3.717076301574707
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_782",
+   "len_ratio_ref": 0.902,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.893,
+   "metricx_ref": 8.475765228271484
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_783",
+   "len_ratio_ref": 1.074,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.854,
+   "metricx_ref": 5.252814769744873
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_784",
+   "len_ratio_ref": 0.77,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.881,
+   "metricx_ref": 3.735496759414673
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_785",
+   "len_ratio_ref": 1.096,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.808,
+   "metricx_ref": 4.265450954437256
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_786",
+   "len_ratio_ref": 1.073,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.697,
+   "metricx_ref": 4.252501964569092
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_787",
+   "len_ratio_ref": 1.091,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.85,
+   "metricx_ref": 2.865201473236084
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_788",
+   "len_ratio_ref": 1.15,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.89,
+   "metricx_ref": 2.4147675037384033
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_789",
+   "len_ratio_ref": 0.756,
+   "lc10": false,
+   "zone": "speedup",
+   "ratio_slot": 1.051,
+   "metricx_ref": 3.12640118598938
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_790",
+   "len_ratio_ref": 1.019,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.917,
+   "metricx_ref": 2.8189656734466553
+  },
+  {
+   "system": "claude_haiku55",
+   "unit_id": "wmt24pp_791",
+   "len_ratio_ref": 1.015,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.768,
+   "metricx_ref": 6.99852180480957
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_681",
+   "len_ratio_ref": 1.044,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.831,
+   "metricx_ref": 2.215597152709961
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_682",
+   "len_ratio_ref": 0.84,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.716,
+   "metricx_ref": 5.165125370025635
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_683",
+   "len_ratio_ref": 0.953,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.983,
+   "metricx_ref": 3.412213087081909
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_684",
+   "len_ratio_ref": 0.916,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.92,
+   "metricx_ref": 5.2326812744140625
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_685",
+   "len_ratio_ref": 0.967,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.779,
+   "metricx_ref": 6.484972953796387
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_686",
+   "len_ratio_ref": 0.907,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.895,
+   "metricx_ref": 1.6934380531311035
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_687",
+   "len_ratio_ref": 0.906,
+   "lc10": true,
+   "zone": "fits",
+   "ratio_slot": 0.746,
+   "metricx_ref": 6.861649513244629
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_688",
+   "len_ratio_ref": 0.869,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.708,
+   "metricx_ref": 3.400035858154297
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_689",
+   "len_ratio_ref": 0.841,
+   "lc10": false,
+   "zone": "fits",
+   "ratio_slot": 0.697,
+   "metricx_ref": 6.095008850097656
+  },
+  {
+   "system": "hy_mt2_7b_check",
+   "unit_id": "wmt24pp_690",
+   "len_ratio_ref": 0.872,
+   "lc10": false,
+   "zone": "speedup",
+   "ratio_slot": 1.113,
+   "metricx_ref": 2.1661739349365234
+  }
+ ]
+}
