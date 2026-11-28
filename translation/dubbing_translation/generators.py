@@ -35,6 +35,11 @@ class CallLimitReached(QuotaExhausted):
     """The run's own cap on LLM requests (CallBudget) is reached: handled like a daily quota."""
 
 
+class SpendLimitReached(QuotaExhausted):
+    """The spending cap of a paid API (SpendBudget) would be exceeded by the next request: handled like a
+    daily quota. Requests already made stay cached; nothing more is spent."""
+
+
 class AuthenticationError(RuntimeError):
     """The API key is missing, invalid or not allowed (401/403). Not a property of a unit: never cached;
     the role stops for the run and its units are deferred until the key is fixed."""
@@ -57,16 +62,66 @@ class CallBudget:
         self.used += 1
 
 
+# USD per million tokens: (input, output) up to `long_from` prompt tokens, then (input, output) above it.
+# Claude API first-party rates (checked 2026-11-28; verify on the pricing page before a large run).
+PRICES = {'claude-haiku-5-5': {'short': (0.10, 0.50), 'long_from': 100_000, 'long': (0.50, 2.50)}}
+
+
+def request_cost(model, input_tokens, output_tokens):
+    """USD of one request; input_tokens includes cache reads/writes (counted at the input rate: a ceiling)."""
+    p = PRICES[model]
+    rin, rout = p['long'] if input_tokens > p['long_from'] else p['short']
+    return (input_tokens * rin + output_tokens * rout) / 1e6
+
+
+class SpendBudget:
+    """A hard spending cap for a paid API, kept in a ledger file so it holds across runs and restarts.
+    check() runs BEFORE every request with the request's worst case; charge() records the real usage."""
+
+    def __init__(self, limit_usd, ledger_path):
+        self.limit = float(limit_usd)
+        self.path = Path(ledger_path)
+        self.data = (json.loads(self.path.read_text(encoding='utf-8')) if self.path.exists() else
+                     {'limit_usd': self.limit, 'spent_usd': 0.0, 'requests': 0, 'input_tokens': 0,
+                      'output_tokens': 0, 'history': []})
+        self.data['limit_usd'] = self.limit
+
+    @property
+    def spent(self):
+        return self.data['spent_usd']
+
+    def check(self, worst_case_usd):
+        if self.spent + worst_case_usd > self.limit:
+            raise SpendLimitReached(f'spending cap ${self.limit:.2f}: spent ${self.spent:.4f}, the next request '
+                                    f'could cost up to ${worst_case_usd:.4f}')
+
+    def charge(self, model, input_tokens, output_tokens):
+        import os
+        cost = request_cost(model, input_tokens, output_tokens)
+        d = self.data
+        d['spent_usd'] = round(d['spent_usd'] + cost, 6)
+        d['requests'] += 1
+        d['input_tokens'] += input_tokens
+        d['output_tokens'] += output_tokens
+        d['updated_at'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_name(self.path.name + '.tmp')
+        tmp.write_text(json.dumps(d, indent=1), encoding='utf-8')
+        os.replace(tmp, self.path)
+        return cost
+
+
 _AUTH_MARKERS = ('401', '403', 'UNAUTHENTICATED', 'PERMISSION_DENIED', 'API_KEY_INVALID', 'API key not valid',
                  'API key expired', 'API_KEY_SERVICE_BLOCKED')
-_TRANSIENT_MARKERS = ('429', 'RESOURCE_EXHAUSTED', '500', 'INTERNAL', '502', '503', '504', 'UNAVAILABLE',
-                      'DEADLINE_EXCEEDED', 'timed out', 'Timeout', 'ConnectionError', 'RemoteDisconnected')
+_TRANSIENT_MARKERS = ('429', 'RESOURCE_EXHAUSTED', '500', 'INTERNAL', '502', '503', '504', '529', 'UNAVAILABLE',
+                      'DEADLINE_EXCEEDED', 'timed out', 'Timeout', 'ConnectionError', 'RemoteDisconnected',
+                      'Overloaded', 'InternalServerError', 'ServiceUnavailable', 'RateLimitError')
 
 
 def classify_llm_error(exc):
     """'quota' | 'auth' | 'transient' | 'permanent' for a provider exception (heterogeneous SDK errors)."""
     text = f'{type(exc).__name__}: {exc}'
-    if 'PerDay' in text or 'per day' in text.lower():
+    if 'PerDay' in text or 'per day' in text.lower() or 'credit balance' in text.lower():
         return 'quota'
     if isinstance(exc, AuthenticationError) or any(m in text for m in _AUTH_MARKERS):
         return 'auth'
@@ -96,14 +151,21 @@ def parse_json_object(raw):
 
 
 class LLMClient:
-    """JSON-returning chat call for Gemini (google-genai) or OpenRouter ':free' models.
+    """JSON-returning chat call for Gemini (google-genai), OpenRouter ':free' models, or Claude (anthropic).
 
-    Paced below per-minute limits; transient errors are retried; a daily quota raises QuotaExhausted."""
+    Paced below per-minute limits; transient errors are retried; a daily quota raises QuotaExhausted.
+    Claude is a paid API: it needs a SpendBudget (`spend=`), checked before every request."""
 
     def __init__(self, provider, model, *, min_interval_s=4.5, temperature=0.0, max_attempts=5,
-                 timeout_s=180, thinking_budget=None, budget=None, max_invalid=2, transient_sleep_s=45):
-        if provider not in ('gemini', 'openrouter'):
+                 timeout_s=180, thinking_budget=None, budget=None, max_invalid=2, transient_sleep_s=45,
+                 spend=None, max_tokens=4000, effort='low'):
+        if provider not in ('gemini', 'openrouter', 'anthropic'):
             raise ValueError(provider)
+        if provider == 'anthropic':
+            if spend is None:
+                raise ValueError('the anthropic provider is paid: pass spend=SpendBudget(limit_usd, ledger_path)')
+            if model not in PRICES:
+                raise ValueError(f'no price for {model!r}: add it to PRICES before spending on it')
         if provider == 'openrouter' and not model.endswith(':free'):
             raise ValueError(f'refusing paid OpenRouter model {model!r}; only :free models are allowed')
         self.provider, self.model = provider, model
@@ -113,6 +175,9 @@ class LLMClient:
         self.calls = 0
         self.budget = budget                        # CallBudget shared by the run's clients, or None
         self.max_invalid, self.transient_sleep_s = max_invalid, transient_sleep_s
+        self.spend, self.max_tokens, self.effort = spend, max_tokens, effort
+        if provider == 'anthropic':
+            self.temperature = None             # Claude Haiku 5.5 rejects non-default sampling parameters
 
     def _gemini(self):
         if self._client is None:
@@ -125,7 +190,34 @@ class LLMClient:
             self._client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=int(self.timeout_s * 1000)))
         return self._client
 
+    def _anthropic(self):
+        if self._client is None:
+            import anthropic
+            key = os.environ.get('ANTHROPIC_API_KEY')
+            if not key:
+                raise AuthenticationError('ANTHROPIC_API_KEY is not loaded')
+            # retries are done by chat_json (typed, bounded); the SDK's own retries are off
+            self._client = anthropic.Anthropic(api_key=key, timeout=float(self.timeout_s), max_retries=0)
+        return self._client
+
+    def worst_case_usd(self, system, user):
+        """Upper bound of one request: ~1 token per 2 characters of input (Arabic/English mix; generous)
+        and the whole max_tokens as output."""
+        return request_cost(self.model, (len(system) + len(user)) // 2 + 50, self.max_tokens)
+
     def _once(self, system, user):
+        if self.provider == 'anthropic':
+            resp = self._anthropic().messages.create(
+                model=self.model, max_tokens=self.max_tokens, system=system,
+                messages=[{'role': 'user', 'content': user}],
+                output_config={'effort': self.effort})        # adaptive thinking (default), kept short
+            u = resp.usage
+            tokens_in = (u.input_tokens or 0) + (u.cache_creation_input_tokens or 0) + (u.cache_read_input_tokens or 0)
+            self.spend.charge(self.model, tokens_in, u.output_tokens or 0)
+            if resp.stop_reason == 'refusal':
+                cat = getattr(getattr(resp, 'stop_details', None), 'category', None)
+                raise PermanentLLMError(f'refusal ({cat})')
+            return ''.join(b.text for b in resp.content if b.type == 'text')
         if self.provider == 'gemini':
             from google.genai import types
             extra = {}
@@ -160,6 +252,8 @@ class LLMClient:
         for _ in range(self.max_attempts):
             if self.budget is not None:
                 self.budget.take()
+            if self.spend is not None:
+                self.spend.check(self.worst_case_usd(system, user))
             wait = self.min_interval_s - (time.time() - self._last)
             if wait > 0:
                 time.sleep(wait)
@@ -167,7 +261,7 @@ class LLMClient:
             try:
                 self.calls += 1
                 raw = self._once(system, user)
-            except (QuotaExhausted, AuthenticationError):
+            except (QuotaExhausted, AuthenticationError, PermanentLLMError):
                 raise
             except Exception as exc:                       # noqa: BLE001 - provider errors are heterogeneous
                 kind = classify_llm_error(exc)
@@ -213,7 +307,8 @@ class IsometricLLM:
         return {'name': self.name, 'kind': 'llm', 'provider': self.client.provider, 'model': self.client.model,
                 'prompt_version': self.version, 'prompt_sha': self.prompt_sha,
                 'decoding': {'temperature': getattr(self.client, 'temperature', None),
-                             'thinking_budget': getattr(self.client, 'thinking_budget', None)}}
+                             'thinking_budget': getattr(self.client, 'thinking_budget', None),
+                             'effort': getattr(self.client, 'effort', None) if self.client.provider == 'anthropic' else None}}
 
     def generate(self, task, budget):
         payload = {'context_before': task.get('context_before') or [],

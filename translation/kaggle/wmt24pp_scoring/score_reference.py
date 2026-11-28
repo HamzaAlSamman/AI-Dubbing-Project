@@ -41,7 +41,8 @@ FILES = {'hy_mt15_7b': 'tencent_HY-MT1.5-7B__plain_v1.jsonl',
          'hy_mt2_7b': 'tencent_Hy-MT2-7B__hy_mt2_g1s0.jsonl',
          'qwen3_4b_baseline': 'Qwen_Qwen3-4B__msa_plain_g1s0.jsonl',
          'gemini35_flash_lite': 'gemini__gemini-3.5-flash-lite__isometric_v1.jsonl',
-         'gemini35_flash': 'gemini__gemini-3.5-flash__isometric_v1.jsonl'}
+         'gemini35_flash': 'gemini__gemini-3.5-flash__isometric_v1.jsonl',
+         'claude_haiku55': 'anthropic__claude-haiku-5-5__isometric_v1.jsonl'}
 
 CFG = load_config()
 rows = [json.loads(l) for l in DATA.read_text(encoding='utf-8').splitlines() if l.strip()]
