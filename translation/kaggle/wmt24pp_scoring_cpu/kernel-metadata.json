@@ -1,0 +1,17 @@
+{
+  "id": "hamzaalsamman/dubbing-ar-wmt24pp-scoring-cpu",
+  "title": "dubbing-ar-wmt24pp-scoring-cpu",
+  "code_file": "score_one_system.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "hamzaalsamman/dubbing-ar-wmt24pp-generations"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
