@@ -50,6 +50,8 @@ def main(argv=None):
     ap.add_argument('--cap-usd', type=float, default=2.0)
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--effort', default='low')
+    # thinking counts toward max_tokens: 4000 cut 2 of 111 answers before the JSON ended (stop: max_tokens)
+    ap.add_argument('--max-tokens', type=int, default=8000)
     ap.add_argument('--estimate', action='store_true')
     a = ap.parse_args(argv)
 
@@ -60,7 +62,7 @@ def main(argv=None):
         items = items[:a.limit]
     tasks = as_tasks(items)
     spend = SpendBudget(a.cap_usd, a.out / f'spend_{a.model}.json')
-    client = LLMClient('anthropic', a.model, min_interval_s=1.0, spend=spend, effort=a.effort,
+    client = LLMClient('anthropic', a.model, min_interval_s=1.0, spend=spend, effort=a.effort, max_tokens=a.max_tokens,
                        timeout_s=cfg['models'].get('llm_timeout_s', 180))
     gen = IsometricLLM(client)
 
