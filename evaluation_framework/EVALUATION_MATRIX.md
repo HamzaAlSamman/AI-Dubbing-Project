@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -17,26 +17,28 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 81 |
+| measured | 85 |
 | pilot | 8 |
 | invalid | 3 |
-| not_measured | 24 |
-| **المجموع** | **116** |
+| not_measured | 23 |
+| **المجموع** | **119** |
 
 | الحكم على المعايير | العدد |
 |---|---|
-| متحقق (met) | 13 |
-| غير متحقق (not_met) | 7 |
-| غير محسوم (undetermined) | 39 |
+| متحقق (met) | 17 |
+| غير متحقق (not_met) | 8 |
+| غير محسوم (undetermined) | 34 |
+
+الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
 
 ## الجدول
 ### S01 استخراج الصوت
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| حالات ناجحة | AED_Bench (حقيقي) | v2 | 7/12 |  | 12 | measured | كل فشل مفسَّر | preserved | not_met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 2/12؛ فشل identity_srr في EDU002/EDU004 غير مفسَّر |
-| حالات ناجحة | AETS_holdout_v1 (اصطناعي) | v2 | 19/20 |  | 20 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 5/20 |
-| حالات ناجحة | AETS_v1 (اصطناعي) | v2 | 26/26 |  | 26 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 10/26 |
+| حالات ناجحة | AED_Bench (حقيقي) | v2 | 7/12 | [0.32, 0.81] Wilson | 12 | measured | كل فشل مفسَّر | preserved | not_met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 2/12؛ فشل identity_srr في EDU002/EDU004 غير مفسَّر |
+| حالات ناجحة | AETS_holdout_v1 (اصطناعي) | v2 | 19/20 | [0.76, 0.99] Wilson | 20 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 5/20 |
+| حالات ناجحة | AETS_v1 (اصطناعي) | v2 | 26/26 | [0.87, 1.00] Wilson | 26 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 10/26 |
 | أقصى إزاحة A/V (ms) | AED_Bench (حقيقي) | v2 | 0.04 |  |  | measured | ≤ 1 ms | preserved | met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل حتى 66 ms |
 
 ### S02 تنظيف الكلام
@@ -55,27 +57,29 @@
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SI-SDRi وسيط (dB) | EVAL_clips_v1 موسيقى 0 dB | Demucs | +17.3 |  |  | measured | > 0 بفاصل ثقة لكل شرط | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | لا CI95 لكل شرط؛ 3 حالات سالبة (EDU002_c3) |
-| SI-SDRi وسيط (dB) | EVAL_clips_v1 موسيقى 10 dB | Demucs | +12.5 |  |  | measured | > 0 بفاصل ثقة لكل شرط | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | لا CI95 لكل شرط؛ 3 حالات سالبة (EDU002_c3) |
-| SI-SDRi وسيط (dB) | EVAL_clips_v1 pink 0 dB | Demucs | +11.3 |  |  | measured | > 0 بفاصل ثقة لكل شرط | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | لا CI95 لكل شرط؛ 3 حالات سالبة (EDU002_c3) |
-| SI-SDRi وسيط (dB) | EVAL_clips_v1 pink 10 dB | Demucs | +7.9 |  |  | measured | > 0 بفاصل ثقة لكل شرط | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | لا CI95 لكل شرط؛ 3 حالات سالبة (EDU002_c3) |
-| تسرّب (dB) | MIT | Demucs | -38 |  |  | measured | ≤ −20 dB في ≥ 95% من المقاطع | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | النسبة المحققة غير محسوبة |
-| تسرّب (dB) | Wikimedia no_vocals | Demucs | -16.7 |  |  | measured | ≤ −20 dB في ≥ 95% من المقاطع | preserved | undetermined | pc:evaluation/S03/reports/S03_REPORT_v1.md | أعلى من −20 dB |
+| SI-SDRi متوسط (dB) | EVAL_clips_v1 موسيقى 0 dB | Demucs | 16.61 | [15.31, 17.54] cluster(6 videos) | 18 | measured | > 0 بفاصل ثقة لكل شرط | preserved | met | pc:evaluation/S03/reports/S03_REPORT_v1.md; phase0/e05_s03_ci.py on S03/runs/baseline_htdemucs_v1/results.json | الوسيط 17.26 [16.87, 17.60]؛ الحالة السالبة الوحيدة EDU002_c3 (عدا موسيقى 0 dB) |
+| SI-SDRi متوسط (dB) | EVAL_clips_v1 موسيقى 10 dB | Demucs | 11.28 | [9.23, 12.82] cluster(6 videos) | 18 | measured | > 0 بفاصل ثقة لكل شرط | preserved | met | pc:evaluation/S03/reports/S03_REPORT_v1.md; phase0/e05_s03_ci.py on S03/runs/baseline_htdemucs_v1/results.json | الوسيط 12.49 [11.61, 13.08]؛ الحالة السالبة الوحيدة EDU002_c3 (عدا موسيقى 0 dB) |
+| SI-SDRi متوسط (dB) | EVAL_clips_v1 pink 0 dB | Demucs | 10.46 | [9.58, 11.25] cluster(6 videos) | 18 | measured | > 0 بفاصل ثقة لكل شرط | preserved | met | pc:evaluation/S03/reports/S03_REPORT_v1.md; phase0/e05_s03_ci.py on S03/runs/baseline_htdemucs_v1/results.json | الوسيط 11.30 [10.20, 11.81]؛ الحالة السالبة الوحيدة EDU002_c3 (عدا موسيقى 0 dB) |
+| SI-SDRi متوسط (dB) | EVAL_clips_v1 pink 10 dB | Demucs | 6.30 | [4.61, 7.91] cluster(6 videos) | 18 | measured | > 0 بفاصل ثقة لكل شرط | preserved | met | pc:evaluation/S03/reports/S03_REPORT_v1.md; phase0/e05_s03_ci.py on S03/runs/baseline_htdemucs_v1/results.json | الوسيط 7.92 [4.41, 8.67]؛ الحالة السالبة الوحيدة EDU002_c3 (عدا موسيقى 0 dB) |
+| تسرّب الكلام إلى no_vocals (وسيط dB) | EVAL_clips_v1 كلام نظيف (none) | Demucs | -38.0 |  | 18 | measured | ≤ −20 dB في ≥ 95% من المقاطع | preserved | not_met | pc:evaluation/S03/reports/S03_REPORT_v1.md; phase0/e05_s03_ci.py | 17/18 = 94.4% ≤ −20 dB (Wilson [0.74, 0.99])؛ الاستثناء EDU002_c3 = −7.0 dB. التقرير الأصلي حكم PASS؛ بنص المعيار (≥ 95%) لا يتحقق بفارق مقطع واحد |
+| تسرّب (dB) | Wikimedia no_vocals | Demucs | -16.7 |  |  | measured |  | none | n/a | pc:evaluation/S03/reports/S03_REPORT_v1.md | مستوى no_vocals نسبةً للأصل على مقاطع حقيقية: يشمل الخلفية الحقيقية، فليس تسرّباً صافياً |
 | تسرّب مسموع (3 مستمعين) | EVAL_clips_v1 | Demucs |  |  |  | not_measured | 0 مقاطع | preserved | undetermined |  |  |
 | RTF (CPU) | EVAL_clips_v1 | Demucs | 2–3.6 |  |  | invalid | جهاز غير مشغول | preserved | not_met | pc:evaluation/S03/reports/S03_REPORT_v1.md | ملوّث بتشغيلات متوازية |
+| مقاطع حقيقية يتعرّف فيها Whisper على كلمات في no_vocals | EVAL_clips_v1 حقيقي | Demucs | 18/36 | [0.34, 0.66] Wilson | 36 | measured | 0 مقاطع بكلام مفهوم (استماع) | preserved | undetermined | pc:evaluation/S03/runs/baseline_htdemucs_v1/results.json; phase0/e05_s03_ci.py | مقياس ملوّث بهلوسة Whisper (تقرير S03)؛ الأعلى: EDU006_c1 75، EDU005_c1 63، EDU003 43–56، EDU010_c3 42 كلمة متماسكة؛ يحتاج استماعاً |
 
 ### S04 التفريغ
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| WER | EDU001+EDU003 (4,013 كلمة) | Whisper large-v3 | 7.0% |  | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md | لا CI95؛ محاضرتان فقط |
-| WER | EDU001+EDU003 (4,013 كلمة) | Whisper medium | 6.4% |  | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md | لا CI95؛ محاضرتان فقط |
-| WER | EDU001+EDU003 (4,013 كلمة) | Whisper small | 8.6% |  | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md | لا CI95؛ محاضرتان فقط |
+| WER | EDU001+EDU003 (4,013 كلمة) | Whisper large-v3 | 7.0% | [5.3%, 9.3%] bootstrap(6 windows) | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md; phase0/e01_s04_ci.py on S04/runs/baseline_whisper_v1/results.json | الحد الأعلى ≤ 12% على مستوى النافذة؛ مستوى المحاضرة مستحيل بمحاضرتين؛ المرجع ترجمات بشرية مضمّنة |
+| WER | EDU001+EDU003 (4,013 كلمة) | Whisper medium | 6.4% | [4.4%, 8.7%] bootstrap(6 windows) | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md; phase0/e01_s04_ci.py on S04/runs/baseline_whisper_v1/results.json | الحد الأعلى ≤ 12% على مستوى النافذة؛ مستوى المحاضرة مستحيل بمحاضرتين؛ المرجع ترجمات بشرية مضمّنة |
+| WER | EDU001+EDU003 (4,013 كلمة) | Whisper small | 8.6% | [6.5%, 11.1%] bootstrap(6 windows) | 4013 | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:evaluation/S04/reports/S04_REPORT_v1.md; phase0/e01_s04_ci.py on S04/runs/baseline_whisper_v1/results.json | الحد الأعلى ≤ 12% على مستوى النافذة؛ مستوى المحاضرة مستحيل بمحاضرتين؛ المرجع ترجمات بشرية مضمّنة |
 | RTF (CPU) | EDU001+EDU003 | Whisper large-v3 | 2.50 |  |  | measured |  | none | n/a | pc:evaluation/S04/reports/S04_REPORT_v1.md | small 1.21، medium 1.51 |
 | DER | — | — |  |  |  | not_measured | ≤ 15% (مبدئي) | preserved | undetermined |  |  |
 | دقة الجنس | — | — |  |  |  | not_measured | ≥ 95% | preserved | undetermined |  |  |
 | حلقات الهلوسة | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
 | خطأ حدود الكلمات | — | — |  |  |  | not_measured | وسيط ≤ 50 ms، p95 ≤ 200 ms | proposed | n/a |  |  |
+| ΔWER large-v3 − medium | EDU001+EDU003 | Whisper | +0.6 نقطة | [-0.5, +1.5] bootstrap(6 windows) | 4013 | measured |  | none | n/a | phase0/e01_s04_ci.py | غير دالّ؛ medium − small = −2.2 [−2.9، −1.5] دالّ |
 
 ### S05 الترجمة (المسار أ)
 
@@ -130,7 +134,7 @@
 | مراجعة ChatGPT عمياء: الأفضل L/L9/متساوٍ | 109 وحدة | L مقابل L9 | 22/8/79 |  | 109 | measured |  | none | n/a | pc:S05_work/repo/evaluation/s05/chatgpt_review/chatgpt_review_result.json | sign test p = 0.016؛ L9 فيه خطأ كبير واحد |
 | chrF++ | QED 200 | B0 / L | 37.36 / 37.17 |  | 200 | measured |  | none | n/a | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md | Δ 0.19 أقل من عتبة Kocmi |
 | COMET-22 | QED 200 | B0 / L | 0.8057 / 0.8040 |  | 200 | measured |  | none | n/a | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md | L متقدم في 33% فقط من إعادات السحب |
-| المعنى صحيح (مباشر/بنك/أصلي) | 13 فيديو، 104 وحدة | direct/bank/original | 89/88/55 |  | 104 | measured |  | none | n/a | pc:S05_work/repo/evaluation/quality.json | كلاهما 82/79/43 |
+| المعنى صحيح (مباشر/بنك/أصلي) | 13 فيديو، 104 وحدة | direct/bank/original | 89/88/55 | direct [0.79, 0.92]; bank [0.77, 0.91]; original [0.40, 0.65] cluster(13 videos) | 104 | measured |  | none | n/a | pc:S05_work/repo/evaluation/quality.json; phase0/e01_s05_quality.py | كلاهما 82/79/43؛ مباشر − أصلي في المعنى +32.7 نقطة [20.2، 46.2]؛ المقيّم غير مسجّل في الملف |
 | دقة المصطلحات (بنك/مباشر/أصلي) | 31 مرساة | bank/direct/original | 25/25/17 |  | 31 | measured | ≥ 90% | proposed | n/a | pc:S05_work/repo/evaluation/term_quality.json |  |
 | تغطية زمنية | test | L/L9 | 1450/1450 |  | 1450 | measured | 100% | preserved | met | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md |  |
 | حروف لاتينية + أرقام في نص النطق | test | L9_dub_spoken | 0 / 0 |  |  | measured | 0 و0 | preserved | met | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md | L: 25–29% لاتيني |
@@ -146,9 +150,9 @@
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| قبول بوابة الصوت | محاضرة المسار أ، 41 وحدة | Habibi على نص S7 | 37/41 (90.2%) |  | 41 | measured | CER ≤ 10% لكل وحدة | preserved | n/a | repo:translation/docs/EVALUATION.md | 40/41 تتسع؛ تداخل واحد tu_0014 |
-| CER متوسط/وسيط | محاضرة المسار أ | Habibi على نص S7 | 3.2% / 2.2% |  | 41 | measured | ≤ 5% متوسط | preserved | undetermined | repo:translation/docs/EVALUATION.md (سطر 77) | انظر E0.2: الرقم 3.2% يظهر وسيطاً في تقرير الجهاز لتشغيل آخر |
-| CER متوسط | محاضرة واحدة | أفضل سياسة × HY-MT × Habibi | 4.3% |  |  | measured | ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/reports/S06_REPORT_v1.md | الوسيط 3.2%؛ 73.2% قبول |
+| قبول بوابة الصوت | محاضرة المسار أ، 41 وحدة | Habibi على نص S7 | 37/41 (90.2%) | [0.78, 0.96] Wilson | 41 | measured | CER ≤ 10% لكل وحدة | preserved | n/a | repo:translation/docs/EVALUATION.md | 40/41 تتسع؛ تداخل واحد tu_0014 |
+| CER متوسط/وسيط | محاضرة المسار أ | Habibi على نص S7 | 3.2% / 2.2% |  | 41 | measured | ≤ 5% متوسط | preserved | undetermined | repo:translation/docs/EVALUATION.md (سطر 77) | E0.2: لا تعارض. الرقم 3.2% في ROADMAP هو وسيط تشغيل أكتوبر (HY-MT، سياسة 3 مناطق، متوسط 4.3%)؛ هذا تشغيل لاحق على نص S7 |
+| CER متوسط | محاضرة واحدة | أفضل سياسة × HY-MT × Habibi | 4.3% |  |  | measured | ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/reports/S06_REPORT_v1.md; pc:docs/academic/التقرير_الأكاديمي_النهائي.md (§6.4) | الوسيط 3.2%؛ 73.2% قبول |
 | CER معايرة Whisper على كلام بشري | مقطع بشري | Whisper large-v3 | 1.9% |  |  | measured |  | none | n/a | repo:translation/docs/EVALUATION.md (سطر 45) |  |
 | CER أرضية FLEURS | FLEURS ar | Whisper large-v3 | 7.6% |  |  | measured |  | none | n/a | pc:evaluation/S06/protocol/PROTOCOL_S06_v2.md | لا تُطرح (S06 v2) |
 | CER / تشابه / UTMOS | أول 100 جملة، محاضرة واحدة | habibi_khaled | 4.1% / 0.66 / 3.29 |  | 100 | pilot | CER ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/protocol/PROTOCOL_S06_v2.md (سطر 113) | تجريبي، ليس نتيجة |
@@ -172,8 +176,9 @@
 | تجاوز (سياسة S06) | test (محاكاة) | L9_dub_spoken | 0.3–0.7% |  |  | measured | ≤ 5% | preserved | met | pc:evaluation/S07/reports/S07_REPORT_v1.md | محاكاة |
 | قصّ (سياسة الدفتر) | test (محاكاة) | MMS @6.4 حرف/ث | 24.7% |  |  | measured | 0 | preserved | not_met | pc:evaluation/S07/reports/S07_REPORT_v1.md | تسريع > 1.25 في 69.4% |
 | قصّ (سياسة S06) | test (محاكاة) | أي نظام | 0 |  |  | measured | 0 | preserved | met | pc:evaluation/S07/reports/S07_REPORT_v1.md | بالتصميم |
-| Overlap IoU | — | — |  |  |  | not_measured | مرجع بشري: متوسط 0.658، وسيط 0.731 | published | n/a |  | Brannon 2023، مسلسلات لا محاضرات |
+| Overlap IoU | test، 811 توقيتاً (محاكاة) | L9_dub_spoken @11.5 حرف/ث | 0.777 (وسيط 0.821) | [0.748, 0.799] cluster(4 lectures، غير موثوق) | 811 | measured | مرجع بشري: متوسط 0.658، وسيط 0.731 | published | n/a | phase0/e03_s07_iou.py on S05_work/.../L9_test/*.dub_spoken.ar.srt | محاكاة: الكلام المصدر = مدة التوقيت لا VAD؛ بلا إبطاء للوحدات القصيرة. dev: 0.655 (وسيط 0.661). مرجع Brannon البشري (مسلسلات): 0.658/0.731 |
 | MOS التزامن | — | — |  |  |  | not_measured | ≥ 3.5 | preserved | undetermined |  |  |
+| تتسع طبيعياً مع هامش 0.10 ث (نافذة البوابة) | test، 811 توقيتاً (محاكاة) | L9_dub_spoken @11.5 حرف/ث | 76.3% |  | 811 | measured |  | none | n/a | phase0/e03_s07_iou.py | بلا هامش: 86.2% (يطابق رقم L9 نفسه 86.2% وحسبة S07 85.3%)؛ التجاوز 1.6% مع الهامش و0.4% بدونه، والاثنان ≤ 5% |
 
 ### S08 مزامنة الشفاه
 
@@ -197,8 +202,8 @@
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| الإنتاج | حقيقي | v2 | 6/6 |  | 6 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
-| الإنتاج | اصطناعي | v2 | 9/9 |  | 9 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
+| الإنتاج | حقيقي | v2 | 6/6 | [0.61, 1.00] Wilson | 6 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
+| الإنتاج | اصطناعي | v2 | 9/9 | [0.70, 1.00] Wilson | 9 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
 | إزاحة A/V (ms) | حقيقي | v2 | 0 |  |  | measured | ≤ 5 ms | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
 | إزاحة A/V (ms) | اصطناعي VP9 | v2 | -21.3 |  |  | measured | ≤ 5 ms | preserved | not_met | pc:evaluation/S10/reports/S10_REPORT_v2.md | مفتوح، غير مفسَّر |
 | SSIM إعادة الترميز VP8 | حقيقي | v2 | 0.9978–0.9989 |  |  | measured | ≥ 0.99 | proposed | n/a | pc:evaluation/S10/runs/v2_mux_v1/reencode_quality.json | PSNR ≈ 49–51 dB |

@@ -10,6 +10,7 @@
 | `EXPERIMENT_PLAN.md` | الفرضيات، خطوط الأساس، الاستئصال، التعميم، التقييم البشري، دراسة الفهم، الإحصاء |
 | `RESEARCH_REFERENCES.bib` | 102 مرجع، مجلوبة آلياً من Crossref وACL Anthology وarXiv |
 | `evaluation_matrix.csv` / `EVALUATION_MATRIX.md` | مصفوفة النتائج الحالية مع مصدر كل رقم |
+| `PHASE0_RESULTS.md` / `phase0/` | نتائج الطور 0 (فواصل ثقة للنتائج الموجودة، حل تعارض 3.2%، IoU بالمحاكاة) وسكربتاتها |
 | `EVALUATION_WORKLOG.md` | سجل العمل: ما قُرئ، وكيف تُحقق منه، وما صُحّح، والقرارات |
 | `eval_framework/` | سكربتات التقييم الآلي |
 | `tests/` | 31 اختباراً بقيم معروفة |
