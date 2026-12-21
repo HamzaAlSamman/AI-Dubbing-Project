@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 85 |
+| measured | 88 |
 | pilot | 8 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **119** |
+| **المجموع** | **122** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -36,10 +36,13 @@
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| حالات ناجحة | AED_Bench (حقيقي) | v2 | 7/12 | [0.32, 0.81] Wilson | 12 | measured | كل فشل مفسَّر | preserved | not_met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 2/12؛ فشل identity_srr في EDU002/EDU004 غير مفسَّر |
+| حالات ناجحة | AED_Bench (حقيقي) | v2 | 7/12 | [0.32, 0.81] Wilson | 12 | measured | كل فشل مفسَّر | preserved | not_met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 2/12؛ فشل identity_srr في EDU002/EDU004 مفسَّر في الطور 0 (E0.4) كأثر قياس، والحالة تبقى FAIL |
 | حالات ناجحة | AETS_holdout_v1 (اصطناعي) | v2 | 19/20 | [0.76, 0.99] Wilson | 20 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 5/20 |
 | حالات ناجحة | AETS_v1 (اصطناعي) | v2 | 26/26 | [0.87, 1.00] Wilson | 26 | measured | — | none | n/a | pc:evaluation/S01/reports/S01_REPORT.md | الأصل 10/26 |
 | أقصى إزاحة A/V (ms) | AED_Bench (حقيقي) | v2 | 0.04 |  |  | measured | ≤ 1 ms | preserved | met | pc:evaluation/S01/reports/S01_REPORT.md | الأصل حتى 66 ms |
+| SRR مرجع المقيّم مقابل الصوت المفكوك المتصل (dB) | EDU002 (حقيقي) | مرجع evaluate_s01_v2 | 14.4–18.3 |  | 3 | measured | — | none | n/a | evaluation_framework/phase0/e04_s01_identity_srr.py | 3 نوافذ؛ يفسّر فشل identity_srr (عتبة 20 dB) كأثر قياس |
+| SRR مرجع المقيّم مقابل الصوت المفكوك المتصل (dB) | EDU004 (حقيقي) | مرجع evaluate_s01_v2 | 9.5–15.2 |  | 3 | measured | — | none | n/a | evaluation_framework/phase0/e04_s01_identity_srr.py | 3 نوافذ؛ ffmpeg 6.1.1 (الجهاز 9.0.1) |
+| SRR مخرج v2 مقابل الصوت المفكوك المتصل (dB) | EDU002+EDU004 (حقيقي) | v2 (أُعيد توليده) | 19.5–53.5 |  | 6 | measured | — | none | n/a | evaluation_framework/phase0/e04_s01_identity_srr.py | إزاحة ثابتة 21.33 ms؛ 4/6 نوافذ ≥ 50 dB؛ الباقي أثر aresample async على الأرجح |
 
 ### S02 تنظيف الكلام
 
@@ -205,7 +208,7 @@
 | الإنتاج | حقيقي | v2 | 6/6 | [0.61, 1.00] Wilson | 6 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
 | الإنتاج | اصطناعي | v2 | 9/9 | [0.70, 1.00] Wilson | 9 | measured | 100% | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
 | إزاحة A/V (ms) | حقيقي | v2 | 0 |  |  | measured | ≤ 5 ms | preserved | met | pc:evaluation/S10/reports/S10_REPORT_v2.md |  |
-| إزاحة A/V (ms) | اصطناعي VP9 | v2 | -21.3 |  |  | measured | ≤ 5 ms | preserved | not_met | pc:evaluation/S10/reports/S10_REPORT_v2.md | مفتوح، غير مفسَّر |
+| إزاحة A/V (ms) | اصطناعي VP9 | v2 | -21.3 |  |  | measured | ≤ 5 ms | preserved | not_met | pc:evaluation/S10/reports/S10_REPORT_v2.md | مفتوح؛ يساوي 1024 عينة عند 48 kHz (إطار AAC تمهيدي)، لم يُعَد إنتاجه (PHASE0_RESULTS §6ب) |
 | SSIM إعادة الترميز VP8 | حقيقي | v2 | 0.9978–0.9989 |  |  | measured | ≥ 0.99 | proposed | n/a | pc:evaluation/S10/runs/v2_mux_v1/reencode_quality.json | PSNR ≈ 49–51 dB |
 | المشغّلات | — | — |  |  |  | not_measured | 5/5 | preserved | undetermined |  |  |
 
