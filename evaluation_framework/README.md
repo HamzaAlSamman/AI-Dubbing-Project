@@ -11,9 +11,10 @@
 | `RESEARCH_REFERENCES.bib` | 102 مرجع، مجلوبة آلياً من Crossref وACL Anthology وarXiv |
 | `evaluation_matrix.csv` / `EVALUATION_MATRIX.md` | مصفوفة النتائج الحالية مع مصدر كل رقم |
 | `PHASE0_RESULTS.md` / `phase0/` | نتائج الطور 0 (فواصل ثقة للنتائج الموجودة، حل تعارض 3.2%، IoU بالمحاكاة) وسكربتاتها |
+| `phase1/` / `human_eval/` | الطور 1: تجميد مجموعة الاختبار، حزمة MQM العمياء وتحليلها، التسجيل المسبق، دليل المقيّم، نموذج الموافقة |
 | `EVALUATION_WORKLOG.md` | سجل العمل: ما قُرئ، وكيف تُحقق منه، وما صُحّح، والقرارات |
 | `eval_framework/` | سكربتات التقييم الآلي |
-| `tests/` | 31 اختباراً بقيم معروفة |
+| `tests/` | 38 اختباراً بقيم معروفة |
 
 ```bash
 python -m unittest discover -s tests -v
