@@ -12,3 +12,14 @@
 ```bash
 python phase1/build_test_set.py check candidates.csv --exclude phase1/exclude_development_data.csv
 ```
+
+## test_v1 (short-clip protocol, 2026-12-21)
+- `test_v1_candidates_proposed.csv`: 20 proposed MIT OCW lectures (none overlap the
+  development courses/speakers). Course/speaker were proposed from memory and **must be
+  verified** against OCW/archive.org metadata before `build`; url/md5/source_page/license
+  are filled during verification on the PC.
+- `cut_excerpts.py`: frozen excerpt rule (one ~300 s excerpt per lecture, from the first
+  silence >= 0.25 s after 30% of the duration to the first silence >= 0.25 s after
+  start+300 s; fallback recorded). Rule fixed before any lecture was seen.
+- Order: `build_test_set.py check` -> `build` -> `cut_excerpts.py manifest.json excerpts/`.
+  Media stay on the PC/Drive; never committed.
