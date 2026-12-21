@@ -1,0 +1,21 @@
+id,domain,course,lecture_title,speaker,speaker_gender,accent,has_music,n_speakers,url,md5,source_page,license,license_source,notes
+PHY02,physics,8.05,,Barton Zwiebach,m,,,1,,,,,,Quantum Physics II Fall 2013
+PHY03,physics,8.286,,Alan Guth,m,,,1,,,,,,The Early Universe Fall 2013
+PHY04,physics,8.333,,Mehran Kardar,m,,,1,,,,,,Statistical Mechanics I Fall 2013
+MAT02,math,18.03,,Arthur Mattuck,m,,,1,,,,,,Differential Equations Spring 2006
+MAT03,math,18.650,,Philippe Rigollet,m,,,1,,,,,,Statistics for Applications Fall 2016
+MAT04,math,6.042J,,Tom Leighton,m,,,1,,,,,,Mathematics for Computer Science Fall 2010
+MAT05,math,18.404J,,Michael Sipser,m,,,1,,,,,,Theory of Computation Fall 2020
+MAT06,math,18.S096,,,,,,,,,,,,Topics in Mathematics with Applications in Finance Fall 2013; guest lecturers; candidate for n_speakers>=2
+CS01,computer_science,6.006,,Erik Demaine,m,,,1,,,,,,Introduction to Algorithms Fall 2011 (pick a Demaine lecture)
+CS02,computer_science,6.0002,,John Guttag,m,,,1,,,,,,Intro to Computational Thinking and Data Science Fall 2016 (pick a Guttag lecture)
+CS03,computer_science,6.172,,Charles Leiserson,m,,,1,,,,,,Performance Engineering of Software Systems Fall 2018 (pick a Leiserson lecture)
+CHE02,chemistry,5.07SC,,JoAnne Stubbe,f,,,1,,,,,,Biological Chemistry I Fall 2013 (pick a Stubbe lecture)
+CHE03,chemistry,5.112,,Sylvia Ceyer,f,,,1,,,,,,Principles of Chemical Science Fall 2005 (pick a Ceyer lecture)
+CHE04,chemistry,5.60,,Moungi Bawendi,m,,,1,,,,,,Thermodynamics and Kinetics Spring 2008 (pick a Bawendi lecture)
+BIO02,biology_neuro,9.13,,Nancy Kanwisher,f,,,1,,,,,,The Human Brain Spring 2019
+BIO03,biology_neuro,9.00SC,,John Gabrieli,m,,,1,,,,,,Introduction to Psychology Fall 2011
+BIO04,biology_neuro,7.01SC,,Hazel Sive,f,,,1,,,,,,Fundamentals of Biology Fall 2011 (only a Sive lecture; Lander is excluded)
+ENG01,engineering,2.003SC,,J. Kim Vandiver,m,,,1,,,,,,Engineering Dynamics Fall 2011
+ENG02,engineering,3.020,,Rafael Jaramillo,m,,,1,,,,,,Thermodynamics of Materials Spring 2021
+ECO01,economics,14.01,,Jonathan Gruber,m,,,1,,,,,,Principles of Microeconomics Fall 2018
