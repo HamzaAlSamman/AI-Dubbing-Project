@@ -95,6 +95,8 @@ S06 توليد الصوت,MOS الطبيعية,—,—,,,,not_measured,≥ 3.5 �
 S06 توليد الصوت,أخطاء نطق الأرقام,—,—,,,,not_measured,0,preserved,undetermined,,
 S06 توليد الصوت,فشل كارثي,—,—,,,,not_measured,≤ 1%,preserved,undetermined,,
 S06 توليد الصوت,التشغيل الكامل S06 v2,—,5 أنظمة,,,,not_measured,,none,n/a,,معلّق على Colab، يشغّله صاحب المشروع
+S06 توليد الصوت,CER (رحلة ASR، متوسط),AED_Bench_test_v1 test (15 محاضرة),L9 + MMS-TTS,12.1%,"[10.3%, 13.9%] cluster(15 lectures)",1138,measured,≤ 5%,preserved,not_met,pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md,MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 7.4%
+S06 توليد الصوت,CER (رحلة ASR، متوسط),AED_Bench_test_v1 calibration (5 محاضرات),L9 + MMS-TTS,11.6%,"[9.6%, 13.2%] cluster(5 lectures)",355,measured,≤ 5%,preserved,not_met,pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md,MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 6.8%
 S07 التوقيت,خطأ متنبئ المدة (وسيط),123 مقطعاً,10.584 حرف/ث,10.9%,,123,measured,,none,n/a,repo:translation/docs/METHODOLOGY.md (سطر 24),الحكم نفسه في 84.6%
 S07 التوقيت,تتسع طبيعياً,test، 1450 توقيتاً (محاكاة),L9_dub_spoken @11.5 حرف/ث,85.3%,,1450,measured,,none,n/a,pc:evaluation/S07/reports/S07_REPORT_v1.md,محاكاة لا صوت حقيقي
 S07 التوقيت,تسريع > 1.25,test، 1450 توقيتاً (محاكاة),L9_dub_spoken,1.0%,,1450,measured,≤ 5%,preserved,met,pc:evaluation/S07/reports/S07_REPORT_v1.md,محاكاة
