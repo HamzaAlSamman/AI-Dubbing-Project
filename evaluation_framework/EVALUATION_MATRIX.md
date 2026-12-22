@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 98 |
+| measured | 100 |
 | pilot | 8 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **132** |
+| **المجموع** | **134** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -172,6 +172,8 @@
 | أخطاء نطق الأرقام | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
 | فشل كارثي | — | — |  |  |  | not_measured | ≤ 1% | preserved | undetermined |  |  |
 | التشغيل الكامل S06 v2 | — | 5 أنظمة |  |  |  | not_measured |  | none | n/a |  | معلّق على Colab، يشغّله صاحب المشروع |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS | 12.1% | [10.3%, 13.9%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 7.4% |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + MMS-TTS | 11.6% | [9.6%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 6.8% |
 
 ### S07 التوقيت
 
