@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 88 |
+| measured | 98 |
 | pilot | 8 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **122** |
+| **المجموع** | **132** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -83,6 +83,9 @@
 | حلقات الهلوسة | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
 | خطأ حدود الكلمات | — | — |  |  |  | not_measured | وسيط ≤ 50 ms، p95 ≤ 200 ms | proposed | n/a |  |  |
 | ΔWER large-v3 − medium | EDU001+EDU003 | Whisper | +0.6 نقطة | [-0.5, +1.5] bootstrap(6 windows) | 4013 | measured |  | none | n/a | phase0/e01_s04_ci.py | غير دالّ؛ medium − small = −2.2 [−2.9، −1.5] دالّ |
+| WER | AED_Bench_test_v1 test (15 محاضرة) | Whisper large-v3 | 7.4% | [6.0%, 8.8%] cluster(15 lectures) | 15 محاضرة | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | met | pc:datasets/AED_Bench_test_v1/runs/asr_baseline_v1/RESULTS.md | متوسط المقاطع؛ المجمّع 7.3% [6.1، 8.7]؛ لا يُدمج مع EDU ولا يُقارن به مباشرة |
+| WER | AED_Bench_test_v1 calibration (5 محاضرات) | Whisper large-v3 | 9.6% | [7.6%, 12.5%] cluster(5 lectures) | 5 محاضرات | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/asr_baseline_v1/RESULTS.md | مجموعة معايرة لا تحسم المعيار؛ الحد الأعلى 12.5% يتجاوز 12% |
+| CER | AED_Bench_test_v1 test (15 محاضرة) | Whisper large-v3 | 5.8% | [4.4%, 7.4%] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/asr_baseline_v1/RESULTS.md |  |
 
 ### S05 الترجمة (المسار أ)
 
@@ -142,6 +145,8 @@
 | تغطية زمنية | test | L/L9 | 1450/1450 |  | 1450 | measured | 100% | preserved | met | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md |  |
 | حروف لاتينية + أرقام في نص النطق | test | L9_dub_spoken | 0 / 0 |  |  | measured | 0 و0 | preserved | met | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md | L: 25–29% لاتيني |
 | التكلفة الكلية للتجربة ($) | S05 | L + L9 | ≈12.7 |  |  | measured | من صفحة الأسعار بتاريخها | preserved | undetermined | pc:S05_work/repo/evaluation/s05/REPORT_S05_ar.md | L ≈ 1.80، L9 ≈ 10.5؛ لا تكلفة لكل دقيقة |
+| كلفة الترجمة (فعلية) | AED_Bench_test_v1 (20 مقطعاً، ~300 ث لكل مقطع) | L9 (Claude Opus 5.5) | $10.34 |  | 20 مقطعاً | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | 808k رمز إدخال و355k إخراج؛ 269 استدعاء منها 21 إعادة؛ السعر الرسمي 4$/20$ لكل مليون رمز في 2026-12-21 |
+| ملاءمة النص ≤ ×1.20 عند 11.5 حرف/ث | AED_Bench_test_v1 test (15 محاضرة) | L9 | 98.9% | [98.3%, 99.6%] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | تقدير من طول النص لا من صوت |
 
 ### S05 الترجمة
 
@@ -182,6 +187,11 @@
 | Overlap IoU | test، 811 توقيتاً (محاكاة) | L9_dub_spoken @11.5 حرف/ث | 0.777 (وسيط 0.821) | [0.748, 0.799] cluster(4 lectures، غير موثوق) | 811 | measured | مرجع بشري: متوسط 0.658، وسيط 0.731 | published | n/a | phase0/e03_s07_iou.py on S05_work/.../L9_test/*.dub_spoken.ar.srt | محاكاة: الكلام المصدر = مدة التوقيت لا VAD؛ بلا إبطاء للوحدات القصيرة. dev: 0.655 (وسيط 0.661). مرجع Brannon البشري (مسلسلات): 0.658/0.731 |
 | MOS التزامن | — | — |  |  |  | not_measured | ≥ 3.5 | preserved | undetermined |  |  |
 | تتسع طبيعياً مع هامش 0.10 ث (نافذة البوابة) | test، 811 توقيتاً (محاكاة) | L9_dub_spoken @11.5 حرف/ث | 76.3% |  | 811 | measured |  | none | n/a | phase0/e03_s07_iou.py | بلا هامش: 86.2% (يطابق رقم L9 نفسه 86.2% وحسبة S07 85.3%)؛ التجاوز 1.6% مع الهامش و0.4% بدونه، والاثنان ≤ 5% |
+| نسبة المدة عربي/إنجليزي | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 2.01 | [1.81, 2.20] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
+| ضمن ×1.20 | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 16.1% | [10.3%, 22.4%] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
+| تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 2.7% | [1.1%, 5.1%] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
+| تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 67.4% |  | 15 محاضرة | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
+| قصّ (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 0 |  | 15 محاضرة | measured | 0 | preserved | met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | بالتصميم |
 
 ### S08 مزامنة الشفاه
 
