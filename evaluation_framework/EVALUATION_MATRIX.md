@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 106 |
-| pilot | 8 |
+| pilot | 12 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **140** |
+| **المجموع** | **144** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -176,6 +176,10 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + MMS-TTS | 11.6% | [9.6%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 6.8% |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 11.2% | [8.3%, 14.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | بلا طرح أرضية؛ المدى بين المحاضرات 3.1% إلى 20.5% |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled (سرعة 1.0) | 10.5% | [8.0%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | بلا طرح أرضية |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled speed=1.0 | 7.5% | [0.9%, 19.4%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_speed_pilot/RESULTS.md | تجربة اختيار سرعة؛ المقاطع الصامتة محسوبة؛ لم تُعتمد |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled speed=1.25 | 24.5% | [15.8%, 36.1%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_speed_pilot/RESULTS.md | تجربة اختيار سرعة؛ المقاطع الصامتة محسوبة؛ لم تُعتمد |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled speed=1.5 | 46.5% | [35.9%, 59.4%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_speed_pilot/RESULTS.md | تجربة اختيار سرعة؛ المقاطع الصامتة محسوبة؛ لم تُعتمد |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled speed=1.7 | 60.1% | [53.7%, 69.7%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_speed_pilot/RESULTS.md | تجربة اختيار سرعة؛ المقاطع الصامتة محسوبة؛ لم تُعتمد |
 
 ### S07 التوقيت
 
