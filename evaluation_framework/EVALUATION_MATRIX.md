@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 100 |
+| measured | 106 |
 | pilot | 8 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **134** |
+| **المجموع** | **140** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -174,6 +174,8 @@
 | التشغيل الكامل S06 v2 | — | 5 أنظمة |  |  |  | not_measured |  | none | n/a |  | معلّق على Colab، يشغّله صاحب المشروع |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS | 12.1% | [10.3%, 13.9%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 7.4% |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + MMS-TTS | 11.6% | [9.6%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 6.8% |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 11.2% | [8.3%, 14.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | بلا طرح أرضية؛ المدى بين المحاضرات 3.1% إلى 20.5% |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled (سرعة 1.0) | 10.5% | [8.0%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | بلا طرح أرضية |
 
 ### S07 التوقيت
 
@@ -194,6 +196,10 @@
 | تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 2.7% | [1.1%, 5.1%] cluster(15 lectures) | 15 محاضرة | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 67.4% |  | 15 محاضرة | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | صوت حقيقي من MMS (5.7 حرف/ث) وحاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ يقيس MMS لا تزامن الإنتاج |
 | قصّ (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS (ليس صوت الإنتاج) | 0 |  | 15 محاضرة | measured | 0 | preserved | met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | بالتصميم |
+| نسبة المدة عربي/إنجليزي | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 1.74 | [1.52, 1.95] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
+| ضمن ×1.20 | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 25.3% | [17.7%, 33.4%] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
+| تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 8.3% | [4.5%, 13.2%] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ طبيعية وغير متأخرة |
+| تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 53.6% | [44.4%, 63.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
 
 ### S08 مزامنة الشفاه
 
