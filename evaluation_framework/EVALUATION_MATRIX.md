@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 112 |
-| pilot | 18 |
+| pilot | 24 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **153** |
+| **المجموع** | **159** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -184,6 +184,12 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 3.9% | [3.2%, 4.6%] cluster(5 lectures) | 355 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ اختير العلاج على هذه المجموعة فلا حكم |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled (نافذة ≥ 1.5 ث) | 1.5% | [0.7%, 2.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/fleurs54 | 2.9% | [2.2%, 3.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 نصاً رئيسياً، تجربة الاستنساخ، 5 محاضرات) | L9 + Habibi/khaled v2 | 4.5% | [2.6%, 6.5%] cluster(5 lectures) | 40 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | GPU؛ النصوص ليست نصوص تجارب السرعة |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 نصاً رئيسياً، تجربة الاستنساخ، 5 محاضرات) | L9 + SILMA/ASC | 5.0% | [3.3%, 6.7%] cluster(5 lectures) | 40 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | CPU؛ ليس اختياراً لصوت النشر |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 نصاً رئيسياً، تجربة الاستنساخ، 5 محاضرات) | L9 + Habibi/ASC | 5.4% | [3.3%, 8.0%] cluster(5 lectures) | 40 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | CPU؛ إعدادات افتراضية |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (10 نصوص قصيرة، تجربة الاستنساخ، 5 محاضرات) | L9 + Habibi/khaled v2 | 12.6% | [2.5%, 23.8%] cluster(5 lectures) | 10 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | مع إصلاح النافذة 1.5 ث |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (10 نصوص قصيرة، تجربة الاستنساخ، 5 محاضرات) | L9 + SILMA/ASC | 3.3% | [0.0%, 10.0%] cluster(5 lectures) | 10 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | صفر صامت |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (10 نصوص قصيرة، تجربة الاستنساخ، 5 محاضرات) | L9 + Habibi/ASC | 57.1% | [24.2%, 90.0%] cluster(5 lectures) | 10 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | 5 مقاطع صامتة من 10؛ دون إصلاح النافذة |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/fleurs134 | 7.4% | [5.6%, 9.3%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.2 | 3.6% | [2.0%, 5.0%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.35 | 3.2% | [2.0%, 4.5%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
