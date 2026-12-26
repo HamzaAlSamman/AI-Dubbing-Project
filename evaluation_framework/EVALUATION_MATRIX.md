@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 109 |
-| pilot | 15 |
+| pilot | 18 |
 | invalid | 3 |
 | not_measured | 23 |
-| **المجموع** | **150** |
+| **المجموع** | **153** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -185,6 +185,9 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled (نافذة ≥ 1.5 ث) | 1.5% | [0.7%, 2.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/fleurs54 | 2.9% | [2.2%, 3.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/fleurs134 | 7.4% | [5.6%, 9.3%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.2 | 3.6% | [2.0%, 5.0%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.35 | 3.2% | [2.0%, 4.5%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.5 | 3.5% | [3.2%, 3.8%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
 
 ### S07 التوقيت
 
