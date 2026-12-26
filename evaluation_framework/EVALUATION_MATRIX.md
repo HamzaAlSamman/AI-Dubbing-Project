@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 بنتائج صوت خالد)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -17,16 +17,16 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 109 |
+| measured | 110 |
 | pilot | 18 |
 | invalid | 3 |
-| not_measured | 23 |
+| not_measured | 22 |
 | **المجموع** | **153** |
 
 | الحكم على المعايير | العدد |
 |---|---|
-| متحقق (met) | 17 |
-| غير متحقق (not_met) | 8 |
+| متحقق (met) | 19 |
+| غير متحقق (not_met) | 17 |
 | غير محسوم (undetermined) | 34 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
@@ -54,7 +54,7 @@
 | SI-SDR (dB) | VoiceBank-DEMAND test (أول 100 من 824) | best_model_new.pth | 20.27 |  | 100 | pilot |  | none | undetermined | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) |  |
 | DNSMOS OVRL | VoiceBank-DEMAND test (أول 100) | best_model_new.pth | 3.0857 |  | 100 | invalid |  | none | n/a | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) | معالجة مسبقة غير رسمية: غير صالح للمقارنة |
 | WER (مرجع Whisper-base) | VoiceBank-DEMAND test (أول 100) | best_model_new.pth | 0.0219 |  | 100 | invalid |  | none | n/a | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) | المرجع آلي لا بشري؛ المشوَّش 0.0241 |
-| ΔWER بمرجع بشري على محاضرات | محاضرات حقيقية | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | الأوزان غير موجودة محلياً |
+| ΔWER بمرجع بشري على محاضرات | محاضرات حقيقية | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | الأوزان موجودة في مستودع arabic-video-dubbing (models/checkpoints/best_model.pth)؛ القياس مجدول في gap_fill/JOBS.md |
 
 ### S03 فصل الكلام
 
@@ -170,7 +170,7 @@
 | CER / تشابه / UTMOS | أول 100 جملة، محاضرة واحدة | mms | 9.8% / — / 3.50 |  | 100 | pilot | CER ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/protocol/PROTOCOL_S06_v2.md (سطر 113) | تجريبي، ليس نتيجة |
 | MOS الطبيعية | — | — |  |  |  | not_measured | ≥ 3.5 والحد الأدنى لـ CI95 ≥ 3.0 | preserved | undetermined |  |  |
 | أخطاء نطق الأرقام | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
-| فشل كارثي | — | — |  |  |  | not_measured | ≤ 1% | preserved | undetermined |  |  |
+| فشل كارثي | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v1 | 3.5% (40 صامتة) |  | 1138 | measured | ≤ 1% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | المقاطع الصامتة وحدها؛ أُصلحت في v2، ولم تُحسب أنواع الفشل الأخرى |
 | التشغيل الكامل S06 v2 | — | 5 أنظمة |  |  |  | not_measured |  | none | n/a |  | معلّق على Colab، يشغّله صاحب المشروع |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS | 12.1% | [10.3%, 13.9%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 7.4% |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + MMS-TTS | 11.6% | [9.6%, 13.2%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 6.8% |
