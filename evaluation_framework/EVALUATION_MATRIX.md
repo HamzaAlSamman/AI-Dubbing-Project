@@ -17,17 +17,17 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 110 |
+| measured | 112 |
 | pilot | 18 |
 | invalid | 3 |
-| not_measured | 22 |
+| not_measured | 20 |
 | **المجموع** | **153** |
 
 | الحكم على المعايير | العدد |
 |---|---|
-| متحقق (met) | 19 |
+| متحقق (met) | 20 |
 | غير متحقق (not_met) | 17 |
-| غير محسوم (undetermined) | 34 |
+| غير محسوم (undetermined) | 33 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
 
@@ -80,7 +80,7 @@
 | RTF (CPU) | EDU001+EDU003 | Whisper large-v3 | 2.50 |  |  | measured |  | none | n/a | pc:evaluation/S04/reports/S04_REPORT_v1.md | small 1.21، medium 1.51 |
 | DER | — | — |  |  |  | not_measured | ≤ 15% (مبدئي) | preserved | undetermined |  |  |
 | دقة الجنس | — | — |  |  |  | not_measured | ≥ 95% | preserved | undetermined |  |  |
-| حلقات الهلوسة | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
+| حلقات الهلوسة | AED_Bench_test_v1 test (15 محاضرة) | Whisper large-v3 | 0 |  | 15 محاضرة | measured | 0 | preserved | met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/gap_fill_v1 | كشف آلي بقاعدة مجمّدة؛ والمعايرة 0 من 5 أيضاً |
 | خطأ حدود الكلمات | — | — |  |  |  | not_measured | وسيط ≤ 50 ms، p95 ≤ 200 ms | proposed | n/a |  |  |
 | ΔWER large-v3 − medium | EDU001+EDU003 | Whisper | +0.6 نقطة | [-0.5, +1.5] bootstrap(6 windows) | 4013 | measured |  | none | n/a | phase0/e01_s04_ci.py | غير دالّ؛ medium − small = −2.2 [−2.9، −1.5] دالّ |
 | WER | AED_Bench_test_v1 test (15 محاضرة) | Whisper large-v3 | 7.4% | [6.0%, 8.8%] cluster(15 lectures) | 15 محاضرة | measured | ≤ 10% والحد الأعلى لـ CI95 ≤ 12% | preserved | met | pc:datasets/AED_Bench_test_v1/runs/asr_baseline_v1/RESULTS.md | متوسط المقاطع؛ المجمّع 7.3% [6.1، 8.7]؛ لا يُدمج مع EDU ولا يُقارن به مباشرة |
@@ -169,7 +169,7 @@
 | CER / تشابه / UTMOS | أول 100 جملة، محاضرة واحدة | habibi_asma | 6.8% / 0.46 / 2.53 |  | 100 | pilot | CER ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/protocol/PROTOCOL_S06_v2.md (سطر 113) | تجريبي، ليس نتيجة |
 | CER / تشابه / UTMOS | أول 100 جملة، محاضرة واحدة | mms | 9.8% / — / 3.50 |  | 100 | pilot | CER ≤ 5% متوسط | preserved | undetermined | pc:evaluation/S06/protocol/PROTOCOL_S06_v2.md (سطر 113) | تجريبي، ليس نتيجة |
 | MOS الطبيعية | — | — |  |  |  | not_measured | ≥ 3.5 والحد الأدنى لـ CI95 ≥ 3.0 | preserved | undetermined |  |  |
-| أخطاء نطق الأرقام | — | — |  |  |  | not_measured | 0 | preserved | undetermined |  |  |
+| أخطاء نطق الأرقام | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 | 11/122 مرشّحة (9.0%) | [3.4%, 18.1%] cluster(15 lectures) | 122 | measured | 0 | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/dub_v1/gap_fill_v1 | مرشّحات من نص Whisper لم تُسمع؛ منها 3 فقط لا تظهر في MMS |
 | فشل كارثي | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v1 | 3.5% (40 صامتة) |  | 1138 | measured | ≤ 1% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | المقاطع الصامتة وحدها؛ أُصلحت في v2، ولم تُحسب أنواع الفشل الأخرى |
 | التشغيل الكامل S06 v2 | — | 5 أنظمة |  |  |  | not_measured |  | none | n/a |  | معلّق على Colab، يشغّله صاحب المشروع |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + MMS-TTS | 12.1% | [10.3%, 13.9%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/RESULTS.md | MMS ليس صوت الإنتاج؛ raw CER بلا طرح أرضية ASR (الأرضية لم تُقَس هنا)؛ الوسيط 7.4% |
