@@ -17,16 +17,16 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 112 |
+| measured | 114 |
 | pilot | 29 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **164** |
+| **المجموع** | **166** |
 
 | الحكم على المعايير | العدد |
 |---|---|
 | متحقق (met) | 20 |
-| غير متحقق (not_met) | 17 |
+| غير متحقق (not_met) | 18 |
 | غير محسوم (undetermined) | 33 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
@@ -221,6 +221,8 @@
 | تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 8.3% | [4.5%, 13.2%] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ طبيعية وغير متأخرة |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 53.6% | [44.4%, 63.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 54.4% |  | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ مجال الثقة لم يُنقل |
+| تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 + قص صمت الأطراف | 33.5% | [25.0%, 42.4%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1; project-files:evaluation_framework/edge_trim_v1/PART_C_TIMING.md | بعدي؛ حاجز 0.10 ث، تسريع ≤ 1.25، عتبة −50 dBFS وهامش 50 ms؛ الفرق المقترن عن v2: −20.9 نقطة [−23.7، −17.9] |
+| تجاوز (سياسة S06) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled v2 + قص صمت الأطراف | 25.9% | [16.0%, 35.6%] cluster(5 lectures) | 355 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1; project-files:evaluation_framework/edge_trim_v1/PART_C_TIMING.md | بعدي؛ حاجز 0.10 ث، تسريع ≤ 1.25، عتبة −50 dBFS وهامش 50 ms؛ الفرق المقترن عن v2: −17.5 نقطة [−18.8، −15.6] |
 | جمل لا تتسع عند ×1.25 | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 1 |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
 
 ### S08 مزامنة الشفاه
