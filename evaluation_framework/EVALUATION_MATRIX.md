@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 112 |
-| pilot | 24 |
+| pilot | 29 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **159** |
+| **المجموع** | **164** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -194,6 +194,8 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.2 | 3.6% | [2.0%, 5.0%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.35 | 3.2% | [2.0%, 4.5%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.5 | 3.5% | [3.2%, 3.8%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
+| CER (رحلة ASR، متوسط) | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 0.65% |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1؛ إعادات اختيرت بمفرّغ آلي فالرقم متفائل |
+| كلمات ضائعة (مفرّغان) | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 0 من 353 |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
 
 ### S07 التوقيت
 
@@ -219,6 +221,7 @@
 | تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 8.3% | [4.5%, 13.2%] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ طبيعية وغير متأخرة |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 53.6% | [44.4%, 63.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 54.4% |  | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ مجال الثقة لم يُنقل |
+| جمل لا تتسع عند ×1.25 | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 1 |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
 
 ### S08 مزامنة الشفاه
 
@@ -237,6 +240,7 @@
 | الذروة الحقيقية (dBTP) | 3 ملفات | v2 | -7.6 / -7.6 / -5.9 |  | 3 | measured | ≤ −1.5 dBTP | preserved | met | pc:evaluation/S09/reports/S09_REPORT_v2.md |  |
 | عمق ducking (dB) | 3 ملفات | v2 | 2.2–3.2 |  |  | measured |  | none | n/a | pc:evaluation/S09/reports/S09_REPORT_v2.md | ارتباط الاستريو 0.93–0.94 |
 | MUSHRA التوازن | — | — |  |  |  | not_measured | ≥ الأصل | preserved | undetermined |  |  |
+| الجهارة (LUFS) / الذروة الحقيقية (dBTP) | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | -16.6 / -1.7 |  | 1 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1؛ ضمن الحدين −16 ± 1 و≤ −1.5؛ بلا صوت خلفية |
 
 ### S10 الفيديو
 
@@ -248,6 +252,7 @@
 | إزاحة A/V (ms) | اصطناعي VP9 | v2 | -21.3 |  |  | measured | ≤ 5 ms | preserved | not_met | pc:evaluation/S10/reports/S10_REPORT_v2.md | مفتوح؛ يساوي 1024 عينة عند 48 kHz (إطار AAC تمهيدي)، لم يُعَد إنتاجه (PHASE0_RESULTS §6ب) |
 | SSIM إعادة الترميز VP8 | حقيقي | v2 | 0.9978–0.9989 |  |  | measured | ≥ 0.99 | proposed | n/a | pc:evaluation/S10/runs/v2_mux_v1/reencode_quality.json | PSNR ≈ 49–51 dB |
 | المشغّلات | — | — |  |  |  | not_measured | 5/5 | preserved | undetermined |  |  |
+| إزاحة A/V (ms) / إطارات مفقودة | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 0 / 0 من 9,145 |  | 1 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
 
 ### الحوسبة
 
