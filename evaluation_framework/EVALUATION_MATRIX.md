@@ -17,17 +17,17 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 114 |
+| measured | 117 |
 | pilot | 29 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **166** |
+| **المجموع** | **169** |
 
 | الحكم على المعايير | العدد |
 |---|---|
 | متحقق (met) | 20 |
-| غير متحقق (not_met) | 18 |
-| غير محسوم (undetermined) | 33 |
+| غير متحقق (not_met) | 19 |
+| غير محسوم (undetermined) | 34 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
 
@@ -182,6 +182,8 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled speed=1.7 | 60.1% | [53.7%, 69.7%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_speed_pilot/RESULTS.md | تجربة اختيار سرعة؛ المقاطع الصامتة محسوبة؛ لم تُعتمد |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 5.1% | [3.9%, 6.5%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ القيمة فوق الحد بعُشر نقطة والمجال يشمله |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 3.9% | [3.2%, 4.6%] cluster(5 lectures) | 355 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ اختير العلاج على هذه المجموعة فلا حكم |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 test (15 محاضرة) | L9 مصحّح v3 + Habibi/khaled v3 (إصلاح الكلمات) | 3.3% |  | 1138 | measured | ≤ 5% | preserved | undetermined | project-files:evaluation_framework/khaled_v3_repair/BEFORE_AFTER.md | بعدي، والاختيار بمفرّغ آلي ثم القياس بـ Whisper؛ الفرق عن v2: −1.88 نقطة [−2.40، −1.39] |
+| CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 مصحّح v3 + Habibi/khaled v3 (إصلاح الكلمات) | 2.1% |  | 355 | measured |  | none | n/a | project-files:evaluation_framework/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ الفرق عن v2: −1.86 نقطة [−2.54، −1.42] |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled (نافذة ≥ 1.5 ث) | 1.5% | [0.7%, 2.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/fleurs54 | 2.9% | [2.2%, 3.6%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_refpace_pilot/RESULTS.md | تجربة سرعة المرجع؛ ليست اختياراً لصوت النشر |
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 نصاً رئيسياً، تجربة الاستنساخ، 5 محاضرات) | L9 + Habibi/khaled v2 | 4.5% | [2.6%, 6.5%] cluster(5 lectures) | 40 | pilot |  | none | n/a | repo:evaluation_framework/TEST_V1_RESULTS.md §2.8 | GPU؛ النصوص ليست نصوص تجارب السرعة |
@@ -221,6 +223,7 @@
 | تتسع طبيعياً مع هامش 0.10 ث | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 8.3% | [4.5%, 13.2%] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25؛ طبيعية وغير متأخرة |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled (سرعة 1.0) | 53.6% | [44.4%, 63.0%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled/RESULTS.md | fp32؛ حاجز فجوة 0.10 ث وتسريع أقصى 1.25 |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 (إصلاح الصمت) | 54.4% |  | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_v2_silence/RESULTS.md | بعدي؛ مجال الثقة لم يُنقل |
+| تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 مصحّح v3 + Habibi/khaled v3 (إصلاح الكلمات) دون قص | 55.3% |  | 1138 | measured | ≤ 5% | preserved | not_met | project-files:evaluation_framework/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ قبل قص صمت الأطراف؛ الفرق عن v2: +0.88 نقطة [+0.36، +1.42] |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 + قص صمت الأطراف | 33.5% | [25.0%, 42.4%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | not_met | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1; project-files:evaluation_framework/edge_trim_v1/PART_C_TIMING.md | بعدي؛ حاجز 0.10 ث، تسريع ≤ 1.25، عتبة −50 dBFS وهامش 50 ms؛ الفرق المقترن عن v2: −20.9 نقطة [−23.7، −17.9] |
 | تجاوز (سياسة S06) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 + Habibi/khaled v2 + قص صمت الأطراف | 25.9% | [16.0%, 35.6%] cluster(5 lectures) | 355 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1; project-files:evaluation_framework/edge_trim_v1/PART_C_TIMING.md | بعدي؛ حاجز 0.10 ث، تسريع ≤ 1.25، عتبة −50 dBFS وهامش 50 ms؛ الفرق المقترن عن v2: −17.5 نقطة [−18.8، −15.6] |
 | جمل لا تتسع عند ×1.25 | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 1 |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
