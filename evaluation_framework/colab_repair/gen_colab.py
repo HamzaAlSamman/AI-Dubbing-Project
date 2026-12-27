@@ -9,6 +9,7 @@ from importlib.resources import files
 from hydra.utils import get_class
 from omegaconf import OmegaConf
 from huggingface_hub import hf_hub_download as get
+import f5_tts.infer.utils_infer as U
 from f5_tts.infer.utils_infer import load_model, load_vocoder, preprocess_ref_audio_text
 from habibi_tts.infer.utils_infer import infer_process
 WANT = {"habibi-tts": "0.1.1", "f5-tts": "1.2.0", "torch": "2.8.0", "torchaudio": "2.8.0", "vocos": "0.1.0"}
@@ -21,9 +22,13 @@ h = hashlib.sha256()
 with open(ck, "rb") as f:
     for b in iter(lambda: f.read(1 << 22), b""): h.update(b)
 assert h.hexdigest().startswith("708a107b") and h.hexdigest().endswith("34cd1"), h.hexdigest()
+# load_model picks fp16 on a T4 and would round the weights; force fp32 at load time, as on the PC
+_load = U.load_checkpoint
+U.load_checkpoint = lambda model, path, device, dtype=None, use_ema=True: _load(model, path, device, dtype=torch.float32, use_ema=use_ema)
 c = OmegaConf.load(str(files("f5_tts").joinpath("configs/F5TTS_v1_Base.yaml")))
 m = load_model(get_class(f"f5_tts.model.{c.model.backbone}"), c.model.arch, ck, mel_spec_type="vocos",
-               vocab_file=get("SWivid/Habibi-TTS", "Specialized/MSA/vocab.txt"), device="cuda").float()
+               vocab_file=get("SWivid/Habibi-TTS", "Specialized/MSA/vocab.txt"), device="cuda")
+assert {p.dtype for p in m.parameters()} == {torch.float32}
 v = load_vocoder("vocos", device="cuda")
 r, rt = preprocess_ref_audio_text(ref, open(reft, encoding="utf-8").read().strip())
 json.dump({"gpu": torch.cuda.get_device_name(0), "python": sys.version, "versions": have, "ckpt_sha256": h.hexdigest(),
