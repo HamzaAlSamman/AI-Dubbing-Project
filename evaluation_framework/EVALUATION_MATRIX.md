@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 بنتائج صوت خالد)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 و2026-12-27 بنتائج صوت خالد)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 118 |
-| pilot | 29 |
+| measured | 122 |
+| pilot | 35 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **170** |
+| **المجموع** | **180** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -198,6 +198,16 @@
 | CER (رحلة ASR، متوسط) | AED_Bench_test_v1 calibration (40 مقطعاً، 5 محاضرات) | L9 + Habibi/khaled مرجع ×1.5 | 3.5% | [3.2%, 3.8%] cluster(5 lectures) | 40 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/habibi_khaled_fastref_pilot/RESULTS.md | مرجع مضغوط زمنياً؛ لم يُعتمد |
 | CER (رحلة ASR، متوسط) | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 0.65% |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1؛ إعادات اختيرت بمفرّغ آلي فالرقم متفائل |
 | كلمات ضائعة (مفرّغان) | مقطع العرض ENG01 (مقطع واحد مواتٍ، 5:05) | L9 مقصّرة + khaled طبيعي، final_natural_v3 | 0 من 353 |  | 61 | pilot |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/demo_v1/final_natural_v3; project-files:demo_video/DEMO_FACTS.md | مقطع واحد مختار للعرض، ليس معدلاً ولا يُدمج مع test_v1 |
+| كلمات ذات حركات كُتبت كما هي (Whisper) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، كما هي | 10/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| كلمات ذات حركات كُتبت كما هي (Whisper) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، دون الحركات | 42/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| كلمات ذات حركات كُتبت كما هي (Whisper) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، مدة مصحّحة | 16/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| كلمات ذات حركات كُتبت كما هي (wav2vec2) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، كما هي | 9/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| كلمات ذات حركات كُتبت كما هي (wav2vec2) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، دون الحركات | 35/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| كلمات ذات حركات كُتبت كما هي (wav2vec2) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi/ASC، مدة مصحّحة | 8/48 |  | 48 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/PROTOCOL.md | بذرتان؛ متحدث غير خالد؛ تطابق الكتابة لا يثبت اللفظ |
+| مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 test | L9 + Habibi/khaled v2 | 113/1138 (9.9%) |  | 1138 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper) |
+| مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 calibration | L9 + Habibi/khaled v2 | 22/355 (6.2%) |  | 355 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper) |
+| مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 test | L9 + Habibi/khaled v3 | 9/1138 (0.8%) |  | 1138 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
+| مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 calibration | L9 + Habibi/khaled v3 | 4/355 (1.1%) |  | 355 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
 
 ### S07 التوقيت
 
