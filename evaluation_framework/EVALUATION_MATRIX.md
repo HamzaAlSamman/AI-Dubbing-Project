@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 128 |
-| pilot | 49 |
+| pilot | 50 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **200** |
+| **المجموع** | **201** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -218,6 +218,7 @@
 | كلمات ذات حركات كُتبت كما هي (Whisper) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi Unified/ASC، دون الحركات | 23/24 |  | 24 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/WAQF_PROTOCOL.md | بذرة واحدة؛ متحدث غير خالد |
 | كلمات ذات حركات كُتبت كما هي (wav2vec2) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi Unified/ASC، كما هي | 6/24 |  | 24 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/WAQF_PROTOCOL.md | بذرة واحدة؛ متحدث غير خالد |
 | كلمات ذات حركات كُتبت كما هي (wav2vec2) | AED_Bench_test_v1 calibration (22 جملة فيها حركات) | L9 مصحّح v3 + Habibi Unified/ASC، دون الحركات | 18/24 |  | 24 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/WAQF_PROTOCOL.md | بذرة واحدة؛ متحدث غير خالد |
+| فرق الكلمات ذات النهاية المنطوقة (نقطة) | AED_Bench_test_v1 calibration (18 جملة، 33 كلمة) | Habibi/خالد، اختيار آلي بين 3 بذور ناقص البذرة 0 | -6.1 | [-15.6, 0.0] | 33 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/KHALED_NAMAA_RESULTS.md | 22 مقابل 24؛ غير مقبول بقاعدة التجربة؛ كثير من النهايات فصحى صحيحة |
 | فرق وسيط قفزة النغمة عند الوصل (نصف نغمة) | AED_Bench_test_v1 calibration (24 مجموعة، 3 محاضرات) | L9 مصحّح v3 + Habibi/خالد، جملة كاملة ناقص كل سطر وحده | -2.85 | [-6.6, 1.24] | 18 | pilot | المجال لا يشمل الصفر | proposed | n/a | evaluation_framework/naturalness_trial/ARM_C_RESULTS.md | المقياس الأساسي للذراع «ج»؛ غير مقبول بقاعدة التجربة؛ قيس عند 18 من 26 وصلة |
 | فرق الكلمات الصحيحة (Whisper، نقطة) | AED_Bench_test_v1 calibration (24 مجموعة، 3 محاضرات) | L9 مصحّح v3 + Habibi/خالد، جملة كاملة ناقص كل سطر وحده | +5.6 | [1.1, 11.5] | 288 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/ARM_C_RESULTS.md | GPU؛ wav2vec2: ‎-0.7 [-3.8, 2.4] |
 | فرق CER (Whisper، نقطة) | AED_Bench_test_v1 calibration (24 مجموعة، 3 محاضرات) | L9 مصحّح v3 + Habibi/خالد، جملة كاملة ناقص كل سطر وحده | -1.16 | [-2.45, -0.08] | 24 | pilot |  | none | n/a | evaluation_framework/naturalness_trial/ARM_C_RESULTS.md | GPU؛ wav2vec2: ‎-1.05 [-1.96, -0.14] |
