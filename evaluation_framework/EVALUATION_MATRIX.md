@@ -17,16 +17,16 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 125 |
+| measured | 128 |
 | pilot | 48 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **196** |
+| **المجموع** | **199** |
 
 | الحكم على المعايير | العدد |
 |---|---|
 | متحقق (met) | 20 |
-| غير متحقق (not_met) | 20 |
+| غير متحقق (not_met) | 22 |
 | غير محسوم (undetermined) | 36 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
@@ -54,7 +54,10 @@
 | SI-SDR (dB) | VoiceBank-DEMAND test (أول 100 من 824) | best_model_new.pth | 20.27 |  | 100 | pilot |  | none | undetermined | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) |  |
 | DNSMOS OVRL | VoiceBank-DEMAND test (أول 100) | best_model_new.pth | 3.0857 |  | 100 | invalid |  | none | n/a | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) | معالجة مسبقة غير رسمية: غير صالح للمقارنة |
 | WER (مرجع Whisper-base) | VoiceBank-DEMAND test (أول 100) | best_model_new.pth | 0.0219 |  | 100 | invalid |  | none | n/a | repo2:notebooks/experiments/speech_noise_separation_Model.ipynb (خلية 38) | المرجع آلي لا بشري؛ المشوَّش 0.0241 |
-| ΔWER بمرجع بشري على محاضرات | محاضرات حقيقية | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | الأوزان موجودة في مستودع arabic-video-dubbing (models/checkpoints/best_model.pth)؛ القياس مجدول في gap_fill/JOBS.md |
+| ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +0.85 | [-0.01, 1.64] | 15 | measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 7.40% ← 8.25%؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
+| ΔWER، عدم دونية (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +0.85 | [-0.01, 1.64] | 15 | measured | ≤ 0 والحد الأعلى ≤ +0.5 | proposed | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | بتجميع الكلمات +1.01 [0.15, 1.74]؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
+| ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 calibration (5 محاضرات) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +3.15 | [-0.09, 6.39] | 5 | measured |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 9.58% ← 12.73%؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
+| ΔWER بمرجع بشري على محاضرات | محاضرات فيها ضجيج | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | قياس استكشافي بضجيج مضاف 10 dB على المعايرة جارٍ |
 
 ### S03 فصل الكلام
 

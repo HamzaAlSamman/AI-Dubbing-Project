@@ -1,0 +1,33 @@
+# Does our denoiser (S02) help speech recognition? (2026-12-28)
+Whisper large-v3, CPU, saved baseline settings and references in both arms. Paired 95% intervals. Reported by the PC session.
+
+## Calibration, 5 lectures (10:48 local)
+| | without S02 | with S02 | difference (points) |
+|---|---|---|---|
+| mean WER | 9.58% | 12.73% | +3.15 [-0.09, 6.39] |
+| pooled WER | 9.27% | 12.44% | +3.17 [0.17, 6.29] |
+| CER | | | +2.46 [0.62, 4.31] |
+
+PHY02 14.9 to 13.0; CHE02 6.7 to 6.1; CS03 9.1 to 13.8; MAT06 8.3 to 15.7; ENG01 8.7 to 15.0.
+- Machine check: PHY02's original transcribed again today gave the same text, 478 of 478 words; the original arm equals the official 9.6%.
+- Exploratory, written after calibration and before any test result: insertions 90 to 163 (+2.5 points [0.1, 4.8]); substitutions and deletions together 179 to 198 (+0.65 [-0.3, 2.0]). Many insertions are "uh", "okay", "you know" and repeats, which the edited references leave out, so some may be words the lecturer really said; not checked by ear. Some are real errors ("I throw this thing in" to "I'm twisting").
+- S02 also lowered the level of quiet passages by 8 to 19 dB.
+- Wording allowed: S02 did not help recognition on these lectures and raised the measured error. Not allowed: that it damaged intelligibility by this much. The lectures are clean already; this says nothing about strong noise.
+
+## Test, 15 lectures (12:30 local)
+| | without S02 | with S02 | difference (points) |
+|---|---|---|---|
+| mean WER per lecture (primary) | 7.40% | 8.25% | +0.85 [-0.01, 1.64] |
+| pooled WER (10,141 reference words) | 7.31% | 8.31% | +1.01 [0.15, 1.74] |
+| mean CER | | | +0.45 [-0.04, 0.92] |
+| insertions | 252 | 310 | +0.57 [0.07, 1.09] |
+| substitutions + deletions | 489 | 533 | +0.43 [-0.14, 0.96] |
+
+Lecture WER, without to with: PHY03 3.4 to 4.2; PHY04 9.4 to 10.8; MAT05 6.1 to 7.9; CS01 6.3 to 7.9; CHE03 9.2 to 12.2; CHE04 6.1 to 9.3; BIO02 5.6 to 7.0; BIO03 5.0 to 6.6; ENG02 9.2 to 10.8; ECO01 7.5 to 9.7; MAT02 11.5 to 8.8; MAT03 13.4 to 12.4; MAT04 9.5 to 8.2; BIO04 3.1 to 2.2; CS02 5.7 to 5.7. (10 worse, 4 better, 1 same.)
+- Reading: no evidence of a benefit. A small increase in error is likely but not established on the primary measure, whose interval just touches zero; the pooled interval is above zero.
+- The insertion split was added after the calibration result and before any test result.
+- Limits: S02 was applied to the ORIGINAL audio. In our real stage order it comes after Demucs (S03), which was not run here, so this doesn't judge S02 after separation. Clean lectures, no added noise; recognition only, not how it sounds.
+- Recomputed in the project thread from the per-lecture values (rounded): means 7.40 and 8.25, difference 0.85, interval [-0.01, 1.62].
+- Calibration and test stay separate in any report.
+
+Pending: 10 dB pink noise on the 5 calibration lectures (exploratory), about 13:40 local.
