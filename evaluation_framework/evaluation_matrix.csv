@@ -131,6 +131,7 @@ S06 توليد الصوت,مقاطع فيها كلمة ضائعة,AED_Bench_test
 S06 توليد الصوت,مقاطع فيها كلمة ضائعة,AED_Bench_test_v1 calibration,L9 + Habibi/khaled v2,22/355 (6.2%),,355,measured,,none,n/a,evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10,عدد مقاطع لا كلمات؛ آلي (Whisper)
 S06 توليد الصوت,مقاطع فيها كلمة ضائعة,AED_Bench_test_v1 test,L9 + Habibi/khaled v3,9/1138 (0.8%),,1138,measured,,none,n/a,evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10,عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي
 S06 توليد الصوت,مقاطع فيها كلمة ضائعة,AED_Bench_test_v1 calibration,L9 + Habibi/khaled v3,4/355 (1.1%),,355,measured,,none,n/a,evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10,عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي
+S06 توليد الصوت,فرق CER بعد قص صمت الأطراف (نقطة),AED_Bench_test_v1 test (15 محاضرة),L9 + Habibi/khaled v2,-0.11,"[-0.50, 0.28] cluster(15 lectures)",1138,measured,,none,n/a,pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1/PART_C_TIMING.md,GPU int8_float16 على الطرفين؛ حد القبول المسبق للقص +0.5 محقق
 S07 التوقيت,خطأ متنبئ المدة (وسيط),123 مقطعاً,10.584 حرف/ث,10.9%,,123,measured,,none,n/a,repo:translation/docs/METHODOLOGY.md (سطر 24),الحكم نفسه في 84.6%
 S07 التوقيت,تتسع طبيعياً,test، 1450 توقيتاً (محاكاة),L9_dub_spoken @11.5 حرف/ث,85.3%,,1450,measured,,none,n/a,pc:evaluation/S07/reports/S07_REPORT_v1.md,محاكاة لا صوت حقيقي
 S07 التوقيت,تسريع > 1.25,test، 1450 توقيتاً (محاكاة),L9_dub_spoken,1.0%,,1450,measured,≤ 5%,preserved,met,pc:evaluation/S07/reports/S07_REPORT_v1.md,محاكاة

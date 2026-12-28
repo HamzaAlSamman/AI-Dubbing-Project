@@ -17,11 +17,11 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 122 |
+| measured | 123 |
 | pilot | 35 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **180** |
+| **المجموع** | **181** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -208,6 +208,7 @@
 | مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 calibration | L9 + Habibi/khaled v2 | 22/355 (6.2%) |  | 355 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper) |
 | مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 test | L9 + Habibi/khaled v3 | 9/1138 (0.8%) |  | 1138 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
 | مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 calibration | L9 + Habibi/khaled v3 | 4/355 (1.1%) |  | 355 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
+| فرق CER بعد قص صمت الأطراف (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 | -0.11 | [-0.50, 0.28] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1/PART_C_TIMING.md | GPU int8_float16 على الطرفين؛ حد القبول المسبق للقص +0.5 محقق |
 
 ### S07 التوقيت
 
