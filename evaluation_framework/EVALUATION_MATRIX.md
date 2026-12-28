@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 128 |
-| pilot | 48 |
+| pilot | 49 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **199** |
+| **المجموع** | **200** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -57,7 +57,8 @@
 | ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +0.85 | [-0.01, 1.64] | 15 | measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 7.40% ← 8.25%؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
 | ΔWER، عدم دونية (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +0.85 | [-0.01, 1.64] | 15 | measured | ≤ 0 والحد الأعلى ≤ +0.5 | proposed | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | بتجميع الكلمات +1.01 [0.15, 1.74]؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
 | ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 calibration (5 محاضرات) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +3.15 | [-0.09, 6.39] | 5 | measured |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 9.58% ← 12.73%؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
-| ΔWER بمرجع بشري على محاضرات | محاضرات فيها ضجيج | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | قياس استكشافي بضجيج مضاف 10 dB على المعايرة جارٍ |
+| ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 calibration + ضجيج وردي 10 dB (5 محاضرات) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +4.05 | [1.42, 6.69] | 5 | pilot |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 11.05% ← 15.10%؛ استكشافي؛ الضجيج وحده رفع WER ‏+1.48 [-0.71, 3.67]؛ ليس بعد Demucs |
+| ΔWER بمرجع بشري على محاضرات | محاضرات فيها ضجيج حقيقي، أو بعد Demucs | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | لم يُقس؛ الضجيج المضاف 10 dB في الصف السابق |
 
 ### S03 فصل الكلام
 

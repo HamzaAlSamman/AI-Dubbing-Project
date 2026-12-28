@@ -30,4 +30,27 @@ Lecture WER, without to with: PHY03 3.4 to 4.2; PHY04 9.4 to 10.8; MAT05 6.1 to 
 - Recomputed in the project thread from the per-lecture values (rounded): means 7.40 and 8.25, difference 0.85, interval [-0.01, 1.62].
 - Calibration and test stay separate in any report.
 
-Pending: 10 dB pink noise on the 5 calibration lectures (exploratory), about 13:40 local.
+## Exploratory: 10 dB pink noise, the 5 calibration lectures (transcripts finished 13:45, computed 15:35 local)
+| | noise, without S02 | noise, with S02 | difference (points) |
+|---|---|---|---|
+| mean WER (primary) | 11.05% | 15.10% | +4.05 [1.42, 6.69] |
+| pooled WER (2,901 words) | 10.72% | 14.51% | +3.79 [1.44, 6.47] |
+| mean CER | | | +1.90 [0.53, 3.15] |
+| insertions | 108 | 178 | +2.41 [0.86, 4.02] |
+| substitutions + deletions | 203 | 243 | +1.38 [0.33, 2.75] |
+
+| WER % | clean | clean + S02 | noise | noise + S02 |
+|---|---|---|---|---|
+| PHY02 | 14.9 | 13.0 | 13.2 | 21.4 |
+| MAT06 | 8.3 | 15.7 | 13.6 | 14.7 |
+| CS03 | 9.1 | 13.8 | 11.1 | 14.1 |
+| CHE02 | 6.7 | 6.1 | 5.7 | 6.6 |
+| ENG01 | 8.7 | 15.0 | 11.7 | 18.7 |
+
+- Verdict by the rule fixed before the run (NOISE_RULE.md): S02 harms recognition in this condition; all five lectures got worse.
+- The noise itself was mild: without S02 it changed WER by +1.48 [-0.71, 3.67], so it is not shown to be a hard condition.
+- Synthetic stationary pink noise, 10 dB over the whole excerpt including pauses (checked: 10.0 in all five).
+- Limits: 5 lectures (an interval from 5 units can be too narrow), one noise type and level, S02 applied directly and not after Demucs, recognition only.
+
+## Summary
+Clean calibration +3.15 [-0.09, 6.39]; clean test +0.85 [-0.01, 1.64]; 10 dB noise +4.05 [1.42, 6.69]. No evidence of a benefit for recognition in any of the three.
