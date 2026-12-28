@@ -17,17 +17,17 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 123 |
+| measured | 125 |
 | pilot | 35 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **181** |
+| **المجموع** | **183** |
 
 | الحكم على المعايير | العدد |
 |---|---|
 | متحقق (met) | 20 |
 | غير متحقق (not_met) | 20 |
-| غير محسوم (undetermined) | 34 |
+| غير محسوم (undetermined) | 36 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
 
@@ -209,6 +209,8 @@
 | مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 test | L9 + Habibi/khaled v3 | 9/1138 (0.8%) |  | 1138 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
 | مقاطع فيها كلمة ضائعة | AED_Bench_test_v1 calibration | L9 + Habibi/khaled v3 | 4/355 (1.1%) |  | 355 | measured |  | none | n/a | evaluation_framework/TEST_V1_RESULTS.md §2.6 و§2.10 | عدد مقاطع لا كلمات؛ آلي (Whisper)؛ بعدي |
 | فرق CER بعد قص صمت الأطراف (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 | -0.11 | [-0.50, 0.28] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1/PART_C_TIMING.md | GPU int8_float16 على الطرفين؛ حد القبول المسبق للقص +0.5 محقق |
+| CER (رحلة ASR، متوسط، GPU) | AED_Bench_test_v1 test (15 محاضرة) | L9 مصحّح v3 + Habibi/khaled v3 + قص صمت الأطراف | 3.14% | [2.24%, 4.32%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/dub_v1/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ GPU int8_float16 فلا يقارن بأرقام CPU؛ الاختيار والقياس بـ Whisper نفسه |
+| CER (رحلة ASR، متوسط، GPU) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 مصحّح v3 + Habibi/khaled v3 + قص صمت الأطراف | 1.91% | [1.21%, 2.64%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/dub_v1/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ GPU int8_float16 فلا يقارن بأرقام CPU؛ الاختيار والقياس بـ Whisper نفسه |
 
 ### S07 التوقيت
 
