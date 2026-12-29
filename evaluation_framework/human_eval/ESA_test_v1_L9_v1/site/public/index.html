@@ -35,7 +35,8 @@ const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Obje
 const code=new URLSearchParams(location.hash.slice(1)).get('k')||'';
 let data,state,order,cur=0,dirty=new Set(),dirtyProfile=false,busy=false;
 const LS='esa:'+code.slice(0,8);
-const api=(m,b,keep)=>fetch('/api/state',{method:m,headers:{Authorization:'Bearer '+code,'Content-Type':'application/json'},body:b&&JSON.stringify(b),keepalive:!!keep});
+const demo=code==='demo'; // a look at the page: nothing is sent, answers stay in this browser
+const api=(m,b,keep)=>demo?Promise.resolve(Response.json(JSON.parse(localStorage.getItem(LS)||'null')||{profile:null,ratings:{}})):fetch('/api/state',{method:m,headers:{Authorization:'Bearer '+code,'Content-Type':'application/json'},body:b&&JSON.stringify(b),keepalive:!!keep});
 const keep=()=>localStorage.setItem(LS,JSON.stringify({profile:state.profile,ratings:state.ratings,dirty:[...dirty],dirtyProfile}));
 const done=()=>data.items.filter(i=>state.ratings[i.id]).length;
 function scale(ul,s){ul.replaceChildren(...SCALE.map(([m,r,n,t],i)=>el('li',{className:s!=null&&s>=m&&(i===0||s<SCALE[i-1][0])?'on':''},el('b',{textContent:'\u2066'+r+'\u2069'}),el('strong',{textContent:n}),el('span',{textContent:t}))))}
@@ -45,7 +46,7 @@ async function sync(keepalive){
   $('#sync').textContent='جارٍ الحفظ…';let ok=false;
   try{const r=await api('POST',{profile:p?state.profile:undefined,ratings:sent},keepalive);ok=r.ok}catch{}
   if(ok){ids.forEach(i=>{if(state.ratings[i]===sent[i])dirty.delete(i)});if(p)dirtyProfile=false;keep()}
-  busy=false;$('#sync').textContent=ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
+  busy=false;$('#sync').textContent=demo?'معاينة لا تُحتسب':ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
 setInterval(()=>sync(),60000);addEventListener('online',()=>sync());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)sync(true)});
 function bar(){const d=done();$('#bar').hidden=false;$('#count').textContent=`${d} من ${data.items.length}`;$('#prog').max=data.items.length;$('#prog').value=d}
@@ -64,6 +65,7 @@ function welcome(){
     el('fieldset',{},chk('c1','عمري 18 سنة أو أكثر، وأوافق على استعمال إجاباتي في بحث جامعي دون ذكر اسمي.'),chk('c2','سأقيّم بنفسي، دون ترجمة آلية أو أدوات ذكاء اصطناعي.')),
     el('button',{className:'go',textContent:'متابعة إلى التعليمات'}));
   app.replaceChildren(el('h1',{textContent:'تقييم ترجمة محاضرات علمية من الإنجليزية إلى العربية'}),
+    demo?el('p',{className:'demo',textContent:'هذه معاينة للصفحة. لا تُرسل إجاباتها ولا تدخل في النتائج.'}):'',
     el('p',{textContent:`شكراً لمساعدتك. ستقيّم ${data.items.length} جملة من ${Object.keys(data.lectures).length} محاضرة جامعية. قد يستغرق ذلك ساعتين إلى ثلاث، ويمكنك توزيعه على عدة جلسات.`}),
     el('p',{textContent:'تُحفظ إجاباتك تلقائياً. للعودة افتح الرابط نفسه من أي جهاز. الرابط خاص بك فلا تشاركه.'}),
     el('p',{textContent:'المشاركة طوعية، ويمكنك التوقف متى شئت وطلب حذف إجاباتك. لا نسألك عن اسمك.'}),
@@ -115,7 +117,7 @@ function rest(i){sync();app.replaceChildren(el('h1',{textContent:'انتهت ج�
 async function finish(){bar();const p=el('p',{role:'status',textContent:'جارٍ حفظ آخر الإجابات…'}),again=el('button',{textContent:'إعادة الإرسال',hidden:true,onclick:()=>finish()});
   const dl=el('button',{textContent:'تنزيل نسخة من إجاباتي',onclick:()=>{const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'})),download:'ratings.json'});a.click()}});
   app.replaceChildren(el('h1',{textContent:'اكتمل التقييم، شكراً لك'}),p,el('div',{className:'nav',style:'justify-content:flex-start'},el('button',{textContent:'مراجعة إجاباتي',onclick:()=>item(0)}),dl,again));scrollTo(0,0);
-  const ok=await sync();p.textContent=ok?'وصلت إجاباتك كلها. يمكنك إغلاق الصفحة.':'لم تصل آخر الإجابات بعد، وهي محفوظة على هذا الجهاز. تحقق من الاتصال ثم أعد الإرسال.';again.hidden=ok}
+  const ok=await sync();p.textContent=demo?'هذه معاينة، ولم تُرسل أي إجابة.':ok?'وصلت إجاباتك كلها. يمكنك إغلاق الصفحة.':'لم تصل آخر الإجابات بعد، وهي محفوظة على هذا الجهاز. تحقق من الاتصال ثم أعد الإرسال.';again.hidden=ok}
 (async()=>{
   const fail=(h,t)=>app.replaceChildren(el('h1',{textContent:h}),el('p',{textContent:t}));
   if(!code)return fail('تحتاج إلى رابطك الشخصي','افتح الصفحة من الرابط الكامل الذي أُرسل إليك.');

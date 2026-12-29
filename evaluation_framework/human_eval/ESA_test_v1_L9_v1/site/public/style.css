@@ -55,3 +55,4 @@ table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:star
 .scroll{overflow-x:auto}
 .head{font-size:3rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
 @media(max-width:560px){.score .scale li:not(.on) span{display:none}.scale li{grid-template-columns:4.6em 1fr}.scale li span{grid-column:1/-1}.tgt .main{font-size:1.25rem}.nav button{flex:1}}
+.demo{padding:10px 14px;border-radius:8px;background:#fff4d6;color:#5b4300}
