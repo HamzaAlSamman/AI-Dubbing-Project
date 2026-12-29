@@ -1,9 +1,22 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <title>تقييم ترجمة المحاضرات</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="brand"><img class="u" src="logo-spu.png" alt="الجامعة السورية الخاصة"><img class="f" src="logo-faculty.png" alt="كلية هندسة الذكاء الاصطناعي"></div>
 <header class="bar" id="bar" hidden><div><span id="count"></span><progress id="prog" max="150" value="0" aria-label="التقدم"></progress><span id="sync" class="small soft" role="status"></span><button id="help">التعليمات</button></div></header>
 <main id="app"><p>جارٍ التحميل…</p></main>
+<footer class="foot"><span>التقييم البشري للترجمة · <bdi>SPU</bdi></span></footer>
 <dialog id="dlg" aria-label="التعليمات"><div id="guide"></div><button class="go" id="close">إغلاق</button></dialog>
+<template id="critT">
+<section class="crit" id="criteria"><h2>معايير التقييم</h2>
+<p>نستعمل معيار <b><bdi>ESA</bdi></b> (<bdi>Error Span Annotation</bdi>)، وهو المعيار الأساسي للتقييم البشري في مسابقة الترجمة الآلية <bdi>WMT 2025</bdi>. لكل جملة خطوتان:</p>
+<h3>1. علّم الأخطاء وحدّد شدتها</h3>
+<table><thead><tr><th>الشدة</th><th>معناها</th></tr></thead><tbody>
+<tr><td><span class="minor">&nbsp;طفيف&nbsp;</span></td><td>خلل في الأسلوب أو الصياغة لا يمس المعنى الأساسي.</td></tr>
+<tr><td><span class="major">&nbsp;جسيم&nbsp;</span></td><td>خطأ يربك المعنى أو يخالف الأصل، أو معلومة مضافة ليست فيه.</td></tr></tbody></table>
+<h3>2. أعطِ الجملة درجة من 0 إلى 100</h3>
+<table><thead><tr><th>الدرجة</th><th>الفئة</th><th>معناها</th></tr></thead><tbody id="bands"></tbody></table>
+<p class="small soft">المراجع: <a href="https://aclanthology.org/2024.wmt-1.131" target="_blank" rel="noopener"><bdi>Kocmi et al., 2024</bdi></a> (المعيار)، و<a href="https://aclanthology.org/2025.wmt-1.22" target="_blank" rel="noopener"><bdi>WMT 2025</bdi></a>، و<a href="https://aclanthology.org/2026.wmt-main.48" target="_blank" rel="noopener"><bdi>WMT 2026</bdi></a> (فئات الدرجات وتعريف الشدة).</p></section>
+</template>
 <template id="guideT">
 <h2 style="margin-top:0">المطلوب</h2>
 <p>أمامك جملة إنجليزية قالها محاضر، وترجمتها العربية المكتوبة للدبلجة. حدّد كل خطأ في الترجمة أولاً، ثم أعطِ الجملة درجة من 0 إلى 100.</p>
@@ -32,6 +45,7 @@ const TRAIN=[
 {id:'P3',en:'Acceleration is measured in meters per second squared, so always check your units at the end.',ar:'يُقاس التسارع بالمتر على مربع الثانية.',why:'سقطت النصيحة «تحقق دائماً من وحداتك في النهاية». تُسجَّل بزر «نص محذوف»، والدرجة المتوقعة أقل من 85.',ok:r=>r.errors.some(e=>e.missing)&&r.score<85}];
 const $=s=>document.querySelector(s),app=$('#app');
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p)){if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e&&a!=='list')e[a]=v;else e.setAttribute(a,v)}e.append(...k.filter(x=>x!=null));return e};
+const cover=t=>el('div',{className:'cover'},el('p',{className:'uni',textContent:'الجامعة السورية الخاصة · كلية هندسة الذكاء الاصطناعي'}),el('p',{className:'dep',textContent:'هندسة الذكاء الصنعي وعلوم البيانات'}),el('h1',{textContent:t}),el('p',{className:'sub',textContent:'الدبلجة الآلية للمحاضرات التعليمية من الإنجليزية إلى العربية الفصحى'}));
 const code=new URLSearchParams(location.hash.slice(1)).get('k')||'';
 let data,state,order,cur=0,dirty=new Set(),dirtyProfile=false,busy=false;
 const LS='esa:'+code.slice(0,8);
@@ -64,9 +78,10 @@ function welcome(){
     sel('involved','هل شاركت في تطوير هذا المشروع؟',['لا','نعم']),
     el('fieldset',{},chk('c1','عمري 18 سنة أو أكثر، وأوافق على استعمال إجاباتي في بحث جامعي دون ذكر اسمي.'),chk('c2','سأقيّم بنفسي، دون ترجمة آلية أو أدوات ذكاء اصطناعي.')),
     el('button',{className:'go',textContent:'متابعة إلى التعليمات'}));
-  app.replaceChildren(el('h1',{textContent:'تقييم ترجمة محاضرات علمية من الإنجليزية إلى العربية'}),
+  const crit=$('#critT').content.cloneNode(true);crit.querySelector('#bands').append(...SCALE.map(([,g,n,t])=>el('tr',{},el('td',{className:'n',textContent:'\u2066'+g+'\u2069'}),el('td',{},el('b',{textContent:n})),el('td',{textContent:t}))));
+  app.replaceChildren(cover('تقييم ترجمة المحاضرات العلمية'),
     demo?el('p',{className:'demo',textContent:'هذه معاينة للصفحة. لا تُرسل إجاباتها ولا تدخل في النتائج.'}):'',
-    el('p',{textContent:`شكراً لمساعدتك. ستقيّم ${data.items.length} جملة من ${Object.keys(data.lectures).length} محاضرة جامعية. قد يستغرق ذلك ساعتين إلى ثلاث، ويمكنك توزيعه على عدة جلسات.`}),
+    el('p',{textContent:`شكراً لمساعدتك. ستقيّم ${data.items.length} جملة من ${Object.keys(data.lectures).length} محاضرة جامعية. قد يستغرق ذلك ساعتين إلى ثلاث، ويمكنك توزيعه على عدة جلسات.`}),crit,el('h2',{textContent:'عن المشاركة'}),
     el('p',{textContent:'تُحفظ إجاباتك تلقائياً. للعودة افتح الرابط نفسه من أي جهاز. الرابط خاص بك فلا تشاركه.'}),
     el('p',{textContent:'المشاركة طوعية، ويمكنك التوقف متى شئت وطلب حذف إجاباتك. لا نسألك عن اسمك.'}),
     el('h2',{textContent:'قبل البدء'}),f);scrollTo(0,0)}

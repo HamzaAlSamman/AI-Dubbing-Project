@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
-<title>نتائج التقييم البشري لترجمة L9</title><link rel="stylesheet" href="style.css"></head><body><main id="app"><p>جارٍ التحميل…</p></main>
+<title>نتائج التقييم البشري لترجمة L9</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="brand"><img class="u" src="logo-spu.png" alt="الجامعة السورية الخاصة"><img class="f" src="logo-faculty.png" alt="كلية هندسة الذكاء الاصطناعي"></div>
+<main id="app"><p>جارٍ التحميل…</p></main>
+<footer class="foot"><span>التقييم البشري للترجمة · <bdi>SPU</bdi></span></footer>
 <script type="module">
 import {analyse,band} from './stats.js';
 const app=document.querySelector('#app'),h=new URLSearchParams(location.hash.slice(1)),key=h.get('k')||'',test=h.get('test')==='1';
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p)){if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e)e[a]=v;else e.setAttribute(a,v)}e.append(...k.filter(x=>x!=null));return e};
+const cover=t=>el('div',{className:'cover'},el('p',{className:'uni',textContent:'الجامعة السورية الخاصة · كلية هندسة الذكاء الاصطناعي'}),el('p',{className:'dep',textContent:'هندسة الذكاء الصنعي وعلوم البيانات'}),el('h1',{textContent:t}),el('p',{className:'sub',textContent:'الدبلجة الآلية للمحاضرات التعليمية من الإنجليزية إلى العربية الفصحى'}));
 const f=(x,d=1)=>x==null?'—':x.toFixed(d),pc=x=>x==null?'—':(100*x).toFixed(1)+'%',ci=(c,g)=>c?`${g(c[0])} إلى ${g(c[1])}`:'—';
 const DOM={math:'رياضيات',physics:'فيزياء',chemistry:'كيمياء',biology_neuro:'أحياء وأعصاب',computer_science:'حاسوب',engineering:'هندسة',economics:'اقتصاد'};
 const table=(head,rows)=>el('div',{className:'scroll'},el('table',{},el('thead',{},el('tr',{},...head.map(x=>el('th',{textContent:x})))),el('tbody',{},...rows.map(r=>el('tr',{},...r.map(c=>c instanceof Node?el('td',{},c):el('td',{className:'n',textContent:c})))))));
@@ -12,7 +16,7 @@ const save=(name,text,type)=>{const a=el('a',{href:URL.createObjectURL(new Blob(
 function marked(it,r){const w=it.ar.trim().split(/\s+/),d=el('div',{lang:'ar'});w.forEach((x,i)=>{const e=r.errors.find(e=>!e.missing&&i>=e.a&&i<=e.b);d.append(e?el('span',{className:e.sev,textContent:x}):x,' ')});r.errors.filter(e=>e.missing).forEach(e=>d.append(el('span',{className:e.sev,textContent:'[محذوف'+(e.text?': '+e.text:'')+']'}),' '));if(r.note)d.append(el('div',{className:'small soft',textContent:r.note}));return d}
 (async()=>{
   let data,res;try{const[a,b]=await Promise.all([fetch('data.json').then(r=>r.json()),fetch('/api/results'+(test?'?test=1':''),{headers:{Authorization:'Bearer '+key}})]);if(b.status===401){app.replaceChildren(el('h1',{textContent:'هذه الصفحة لصاحب الدراسة'}),el('p',{textContent:'افتحها من رابط النتائج الكامل.'}));return}if(!b.ok)throw 0;data=a;res=await b.json()}catch{app.replaceChildren(el('h1',{textContent:'تعذّر التحميل'}),el('p',{textContent:'أعد تحميل الصفحة بعد قليل.'}));return}
-  const A=analyse(data,res.raters),N=data.items.length;app.replaceChildren(el('h1',{textContent:'نتائج التقييم البشري لترجمة L9'}));
+  const A=analyse(data,res.raters),N=data.items.length;app.replaceChildren(cover('نتائج التقييم البشري لترجمة L9'));
   if(test)app.append(el('p',{className:'warn',textContent:'هذه بيانات تجربة للموقع، وليست تقييماً حقيقياً.'}));
   if(!A){app.append(el('p',{textContent:`لم يصل أي تقييم بعد. ستظهر النتائج هنا عندما يبدأ المقيّمان، والمطلوب ${N} جملة من كل منهما.`}));return}
   app.append(el('p',{className:A.complete?'':'warn',textContent:A.complete?`اكتمل التقييم: قيّم كل من المقيّمَين ${N} جملة.`:`نتيجة مؤقتة: قُيّمت ${A.n} من ${N} جملة، منها ${A.both} قيّمها الاثنان. لا تُنقل إلى التقرير قبل الاكتمال.`}),
