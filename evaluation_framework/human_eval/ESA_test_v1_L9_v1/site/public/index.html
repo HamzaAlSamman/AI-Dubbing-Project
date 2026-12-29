@@ -47,7 +47,7 @@ const $=s=>document.querySelector(s),app=$('#app');
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p)){if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e&&a!=='list')e[a]=v;else e.setAttribute(a,v)}e.append(...k.filter(x=>x!=null));return e};
 const cover=t=>el('div',{className:'cover'},el('p',{className:'uni',textContent:'الجامعة السورية الخاصة · كلية هندسة الذكاء الاصطناعي'}),el('p',{className:'dep',textContent:'هندسة الذكاء الصنعي وعلوم البيانات'}),el('h1',{textContent:t}),el('p',{className:'sub',textContent:'الدبلجة الآلية للمحاضرات التعليمية من الإنجليزية إلى العربية الفصحى'}));
 const code=new URLSearchParams(location.hash.slice(1)).get('k')||'';
-let data,state,order,cur=0,dirty=new Set(),dirtyProfile=false,busy=false;
+let data,state,order,cur=0,dirty=new Set(),dirtyProfile=false,busy=null,queued=null;
 const LS='esa:'+code.slice(0,8);
 const demo=code==='demo'; // a look at the page: nothing is sent, answers stay in this browser
 const api=(m,b,keep)=>demo?Promise.resolve(Response.json(JSON.parse(localStorage.getItem(LS)||'null')||{profile:null,ratings:{}})):fetch('/api/state',{method:m,headers:{Authorization:'Bearer '+code,'Content-Type':'application/json'},body:b&&JSON.stringify(b),keepalive:!!keep});
@@ -55,12 +55,17 @@ const keep=()=>localStorage.setItem(LS,JSON.stringify({profile:state.profile,rat
 const done=()=>data.items.filter(i=>state.ratings[i.id]).length;
 function scale(ul,s){ul.replaceChildren(...SCALE.map(([m,r,n,t],i)=>el('li',{className:s!=null&&s>=m&&(i===0||s<SCALE[i-1][0])?'on':''},el('b',{textContent:'\u2066'+r+'\u2069'}),el('strong',{textContent:n}),el('span',{textContent:t}))))}
 function rng(a){return()=>{a=(a+0x6d2b79f5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
-async function sync(keepalive){
-  if(busy||(!dirty.size&&!dirtyProfile))return true;busy=true;const ids=[...dirty],p=dirtyProfile,sent={};ids.forEach(i=>sent[i]=state.ratings[i]);
+// One request at a time. Calls made during a request share one follow-up that sends what is still unsent, so "true" always means everything arrived.
+function sync(keepalive){
+  if(busy)return queued??=busy.then(()=>{queued=null;return sync(keepalive)});
+  if(!dirty.size&&!dirtyProfile)return Promise.resolve(true);
+  return busy=send(keepalive).finally(()=>{busy=null})}
+async function send(keepalive){
+  const ids=[...dirty],p=dirtyProfile,sent={};ids.forEach(i=>sent[i]=state.ratings[i]);
   $('#sync').textContent='جارٍ الحفظ…';let ok=false;
   try{const r=await api('POST',{profile:p?state.profile:undefined,ratings:sent},keepalive);ok=r.ok}catch{}
   if(ok){ids.forEach(i=>{if(state.ratings[i]===sent[i])dirty.delete(i)});if(p)dirtyProfile=false;keep()}
-  busy=false;$('#sync').textContent=demo?'معاينة لا تُحتسب':ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
+  $('#sync').textContent=demo?'معاينة لا تُحتسب':ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
 setInterval(()=>sync(),60000);addEventListener('online',()=>sync());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)sync(true)});
 function bar(){const d=done();$('#bar').hidden=false;$('#count').textContent=`${d} من ${data.items.length}`;$('#prog').max=data.items.length;$('#prog').value=d}
