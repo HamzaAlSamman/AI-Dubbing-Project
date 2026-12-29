@@ -1,0 +1,6 @@
+{
+  "name": "l9-esa",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/blob": "3.0.1" }
+}

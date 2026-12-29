@@ -1,0 +1,1673 @@
+{
+"study": "ESA_test_v1_L9_v1",
+"seed": 20261229,
+"lectures": {
+"BIO02": {
+"domain": "biology_neuro",
+"course": "9.13",
+"title": "Lecture 11: Development, Nature & Nurture II (2018)",
+"speaker": "Nancy Kanwisher",
+"page": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-11-development-nature-nurture-ii-2018/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 19,
+"n": 10,
+"sha256": "907d833805684e0f12868be1979caeadb0a0976f240689f3bd81c8d10b64bdc4"
+},
+"BIO03": {
+"domain": "biology_neuro",
+"course": "9.00SC",
+"title": "Lecture 11: Memory II - Amnesia and Memory Systems",
+"speaker": "John Gabrieli",
+"page": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/lecture-11-memory-ii-amnesia-and-memory-systems/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 47,
+"n": 11,
+"sha256": "4ed66880b9089904f0ab1825464d9202f1bb617b5d9f7c67edd08b515382aed8"
+},
+"BIO04": {
+"domain": "biology_neuro",
+"course": "7.013",
+"title": "Lecture 25: Neurobiology 2",
+"speaker": "Hazel Sive",
+"page": "https://ocw.mit.edu/courses/7-013-introductory-biology-spring-2013/resources/lecture-25-nervous-system-2/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 4,
+"n": 4,
+"sha256": "54d71d49611f07182a59513d646c6a6babd761d1a345c00f3fd28fbc5c827a2a"
+},
+"CHE03": {
+"domain": "chemistry",
+"course": "5.112",
+"title": "11. Why Wavefunctions are Important?",
+"speaker": "Sylvia Ceyer",
+"page": "https://ocw.mit.edu/courses/5-112-principles-of-chemical-science-fall-2005/resources/lecture-11-why-wavefunctions-are-important/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 22,
+"n": 10,
+"sha256": "8306640d280ec2de35cc625e70cedf993aa1aeead68c0854d1794f7ccfb2921c"
+},
+"CHE04": {
+"domain": "chemistry",
+"course": "5.60",
+"title": "Lecture 5: Adiabatic changes",
+"speaker": "Moungi Bawendi",
+"page": "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/resources/lecture-5-adiabatic-changes/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 48,
+"n": 11,
+"sha256": "1f497894026feae54ca3f69936b83098cdea8bcea180ced39840bc442e9330ee"
+},
+"CS01": {
+"domain": "computer_science",
+"course": "6.006",
+"title": "Lecture 14: Depth-First Search (DFS), Topological Sort",
+"speaker": "Erik Demaine",
+"page": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-14-depth-first-search-dfs-topological-sort/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 39,
+"n": 11,
+"sha256": "6b00c33023bb19f7a84f85e967a7243b46cb8de3e9fd9ab4ea83a6834965c986"
+},
+"CS02": {
+"domain": "computer_science",
+"course": "6.0002",
+"title": "7. Confidence Intervals",
+"speaker": "John Guttag",
+"page": "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/resources/lecture-7-confidence-intervals/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 24,
+"n": 10,
+"sha256": "6df117bf200d786d83dda194c405e67175e886a66077391765a3cc7dadda1e80"
+},
+"ECO01": {
+"domain": "economics",
+"course": "14.01",
+"title": "Lec 14: Oligopoly II",
+"speaker": "Jonathan Gruber",
+"page": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/lec-14-oligopoly-ii/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 35,
+"n": 11,
+"sha256": "924b27f337f471e3aef84596136ff257d95598026b7410fb7bba1a9267fab45c"
+},
+"ENG02": {
+"domain": "engineering",
+"course": "3.020",
+"title": "Lecture 17: Solution Models - Ideal, Dilute, and Regular",
+"speaker": "Rafael Jaramillo",
+"page": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/resources/mit3_020s21_lecture_17_1080p_v2_mp4/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 15,
+"n": 10,
+"sha256": "d7893211228d048c528c0eb08b7ab2c4aa484d0890b03e64f9251f278e1646b7"
+},
+"MAT02": {
+"domain": "math",
+"course": "18.03",
+"title": "Lec 17: Finding Particular Solutions via Fourier Series; Resonant Terms; Hearing Musical Sounds.",
+"speaker": "Arthur Mattuck",
+"page": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/lecture-17-finding-particular-solutions-via-fourier-series/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 11,
+"n": 10,
+"sha256": "b7a48df8a65d5d2bb8eb881fb1858d337294f931e54550fc74f899e93a75cf1f"
+},
+"MAT03": {
+"domain": "math",
+"course": "18.650",
+"title": "15. Regression (cont.)",
+"speaker": "Philippe Rigollet",
+"page": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/resources/lecture-15-video/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 28,
+"n": 10,
+"sha256": "347bd55f08e9cae5ff0deebb6eab689f7bfdfbce37dc1a163c249f0196c9cba3"
+},
+"MAT04": {
+"domain": "math",
+"course": "6.042J",
+"title": "Lecture 12: Sums",
+"speaker": "Tom Leighton",
+"page": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/lecture-12-sums/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 24,
+"n": 10,
+"sha256": "ba2768d0ff196b739925657ce770203346414cdacf40d99149e3ddea0a2c9508"
+},
+"MAT05": {
+"domain": "math",
+"course": "18.404J",
+"title": "8. Undecidability",
+"speaker": "Michael Sipser",
+"page": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/lecture-8-undecidability/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 21,
+"n": 10,
+"sha256": "d6006484761222c13ae6fd28996f32bedd0d5b5c4ec847e0b2a9a90d2a92ea64"
+},
+"PHY03": {
+"domain": "physics",
+"course": "8.286",
+"title": "Lecture 11: Non-Euclidean Spaces: Closed Universes",
+"speaker": "Alan Guth",
+"page": "https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/resources/lecture-11-non-euclidean-spaces-closed-universes/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 29,
+"n": 11,
+"sha256": "0c70dbaa7aea09fbb6c66bbd1dd181f3596aa071072df36f7791dfb85ee4bdd3"
+},
+"PHY04": {
+"domain": "physics",
+"course": "8.333",
+"title": "Lecture 7: Kinetic Theory of Gases Part 1",
+"speaker": "Mehran Kardar",
+"page": "https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/resources/lecture-7-kinetic-theory-of-gases-part-1/",
+"license": "CC BY-NC-SA 4.0",
+"pool": 30,
+"n": 11,
+"sha256": "b778d52a05549adf93d043dae45025bae64f5e49a170595cae45a25977f092d2"
+}
+},
+"items": [
+{
+"id": "BIO02_c000",
+"lec": "BIO02",
+"en": "right? Probably both of those are going to be affected. Your vision is going to be different if you bypass V1, but there will be at least some visual information, okay? Okay, so that's ferrets.",
+"ar": "صحيح؟ على الأرجح سيتأثر الاثنان معاً. سيصبح إبصارك مختلفاً إذا تجاوزت V1، لكن ستبقى هناك على الأقل بعض المعلومات البصرية، حسناً؟ حسناً، هذا ما يخص حيوانات النمس.",
+"pre_en": "",
+"pre_ar": "",
+"post_en": "Again, you know, animals, you can do invasive studies and really do the strong manipulation to get to a strong test of a causal role, and this is a classic example. Of course, we can't",
+"post_ar": "مرة أخرى، في الحيوانات يمكنك إجراء دراسات باضعة والتلاعب فعلاً بقوة لتصل إلى اختبار قوي لدور سببي، وهذا مثال كلاسيكي. وبالطبع، لا يمكننا"
+},
+{
+"id": "BIO02_c006",
+"lec": "BIO02",
+"en": "Are these regions also, is their function determined by their connectivity present at birth?",
+"ar": "هل هذه المناطق أيضاً، هل تتحدد وظيفتها باتصاليتها الموجودة عند الولادة؟",
+"pre_en": "rewire humans, or we could, but it wouldn't be nice. But really, we want to know, how does all all that stuff get wired up.",
+"pre_ar": "إعادة توصيل أدمغة البشر، أو ربما نستطيع، لكن ذلك لن يكون لطيفاً. لكن ما نريد معرفته حقاً هو كيف يتم توصيل كل هذه الأشياء.",
+"post_en": "And due to the experience that those regions have. Well, we can't do controlled rearing studies in humans. We can't rewire their brains.",
+"post_ar": "وبفعل الخبرة التي تمر بها هذه المناطق. حسناً، لا يمكننا إجراء دراسات التنشئة المضبوطة على البشر. لا يمكننا إعادة وصل أدمغتهم."
+},
+{
+"id": "BIO02_c009",
+"lec": "BIO02",
+"en": "Well, we can't do controlled rearing studies in humans.",
+"ar": "حسناً، لا يمكننا إجراء دراسات التنشئة المضبوطة على البشر.",
+"pre_en": "Are these regions also, is their function determined by their connectivity present at birth? And due to the experience that those regions have.",
+"pre_ar": "هل هذه المناطق أيضاً، هل تتحدد وظيفتها باتصاليتها الموجودة عند الولادة؟ وبفعل الخبرة التي تمر بها هذه المناطق.",
+"post_en": "We can't rewire their brains. But we can be clever and smart and think of other cases. So here's an important test case.",
+"post_ar": "لا يمكننا إعادة وصل أدمغتهم. لكن يمكننا أن نكون أذكياء وبارعين ونفكر في حالات أخرى. إذن إليكم حالة اختبار مهمة."
+},
+{
+"id": "BIO02_c036",
+"lec": "BIO02",
+"en": "Now, we won't do this now, but you can do it as a thought experiment.",
+"ar": "لن نفعل هذا الآن، لكن يمكنكم أن تجروه كتجربة فكرية.",
+"pre_en": "selective and other regions on the bottom of the brain, but that tiny little patch responds significantly more to words than pictures.",
+"pre_ar": "للوجوه ومناطق أخرى في أسفل الدماغ، لكن هذه الرقعة الصغيرة جدًا تستجيب للكلمات أكثر من الصور بفارق دالّ إحصائيًا.",
+"post_en": "What are the alternative accounts of that activation? Has this shown that that region is selectively involved in reading? Of course not.",
+"post_ar": "ما التفسيرات البديلة لهذا التنشيط؟ هل أثبت هذا أن تلك المنطقة تشارك بشكل انتقائي في القراءة؟ بالطبع لا."
+},
+{
+"id": "BIO02_c038",
+"lec": "BIO02",
+"en": "Has this shown that that region is selectively involved in reading?",
+"ar": "هل أثبت هذا أن تلك المنطقة تشارك بشكل انتقائي في القراءة؟",
+"pre_en": "Now, we won't do this now, but you can do it as a thought experiment. What are the alternative accounts of that activation?",
+"pre_ar": "لن نفعل هذا الآن، لكن يمكنكم أن تجروه كتجربة فكرية. ما التفسيرات البديلة لهذا التنشيط؟",
+"post_en": "Of course not. There's a million differences between these and those. You know, how bright they are, how big they are, there's a million differences, right?",
+"post_ar": "بالطبع لا. هناك مليون فرق بين هذه وتلك. مثلًا مدى سطوعها، ومدى حجمها، هناك مليون فرق، أليس كذلك؟"
+},
+{
+"id": "BIO02_c041",
+"lec": "BIO02",
+"en": "You know, how bright they are, how big they are, there's a million differences, right?",
+"ar": "مثلًا مدى سطوعها، ومدى حجمها، هناك مليون فرق، أليس كذلك؟",
+"pre_en": "Has this shown that that region is selectively involved in reading? Of course not. There's a million differences between these and those.",
+"pre_ar": "هل أثبت هذا أن تلك المنطقة تشارك بشكل انتقائي في القراءة؟ بالطبع لا. هناك مليون فرق بين هذه وتلك.",
+"post_en": "And so to get serious about it, we have to do the same game that we've been playing all along in this course.",
+"post_ar": "ولنتعامل بجدية، علينا لعب اللعبة نفسها التي نلعبها طوال هذا المقرر."
+},
+{
+"id": "BIO02_c042",
+"lec": "BIO02",
+"en": "And so to get serious about it, we have to do the same game that we've been playing all along in this course.",
+"ar": "ولنتعامل بجدية، علينا لعب اللعبة نفسها التي نلعبها طوال هذا المقرر.",
+"pre_en": "There's a million differences between these and those. You know, how bright they are, how big they are, there's a million differences, right?",
+"pre_ar": "هناك مليون فرق بين هذه وتلك. مثلًا مدى سطوعها، ومدى حجمها، هناك مليون فرق، أليس كذلك؟",
+"post_en": "this is like a first whack at it you find something now we have a candidate but if we want to get serious we got to test some other conditions to see if",
+"post_ar": "هذه مجرد محاولة أولى: تجد شيئًا ما، فيصبح لدينا مرشَّح لكن إذا أردنا الجدية، فعلينا أن نختبر شروطًا أخرى لنرى إن كان"
+},
+{
+"id": "BIO02_c052",
+"lec": "BIO02",
+"en": "We collect some new data and we look at the response.",
+"ar": "نجمع بيانات جديدة وننظر إلى الاستجابة.",
+"pre_en": "find that region in each subject now we found it now we have those voxels now Now we collect some new data that may be a lot like our localizer, it doesn't matter.",
+"pre_ar": "تجد المنطقة لدى كل مشارك. وجدناها، ولدينا الفوكسلات، والآن نجمع بيانات جديدة قد تشبه كثيرًا مسح تحديد الموقع، وهذا لا يهم.",
+"post_en": "And that just puts us on stronger statistical footing. So here is time going this way. This is something called an event-related design where you just present a single stimulus",
+"post_ar": "وهذا ببساطة يضعنا على أساس إحصائي أمتن. هنا يمتد الزمن في هذا الاتجاه. هذا ما يُسمّى تصميمًا مرتبطًا بالأحداث، حيث تعرض منبّهًا واحدًا فقط"
+},
+{
+"id": "BIO02_c055",
+"lec": "BIO02",
+"en": "This is something called an event-related design where you just present a single stimulus and then wait and another stimulus rather than a whole bunch of them mushed together in a block.",
+"ar": "هذا ما يُسمّى تصميمًا مرتبطًا بالأحداث، حيث تعرض منبّهًا واحدًا فقط ثم تنتظر، ثم تعرض منبّهًا آخر، بدلًا من عرض مجموعة كبيرة منها مكدّسة معًا في كتلة.",
+"pre_en": "We collect some new data and we look at the response. And that just puts us on stronger statistical footing. So here is time going this way.",
+"pre_ar": "نجمع بيانات جديدة وننظر إلى الاستجابة. وهذا ببساطة يضعنا على أساس إحصائي أمتن. هنا يمتد الزمن في هذا الاتجاه.",
+"post_en": "And then you average over many, many repetitions. And so this is the response over time, it's seconds, it's really slow, to words and line drawings in that region.",
+"post_ar": "ثم تأخذ متوسط تكرارات كثيرة جدًا. وهذه هي الاستجابة عبر الزمن، بالثواني، وهي بطيئة حقًا، للكلمات وللرسوم الخطية في تلك المنطقة."
+},
+{
+"id": "BIO02_c059",
+"lec": "BIO02",
+"en": "And so this is the response over time, it's seconds, it's really slow, to words and line drawings in that region.",
+"ar": "وهذه هي الاستجابة عبر الزمن، بالثواني، وهي بطيئة حقًا، للكلمات وللرسوم الخطية في تلك المنطقة.",
+"pre_en": "and then wait and another stimulus rather than a whole bunch of them mushed together in a block. And then you average over many, many repetitions.",
+"pre_ar": "ثم تنتظر، ثم تعرض منبّهًا آخر، بدلًا من عرض مجموعة كبيرة منها مكدّسة معًا في كتلة. ثم تأخذ متوسط تكرارات كثيرة جدًا.",
+"post_en": "Okay, so this is just replicating what I showed you before. It's showing you what the actual selectivity looks like in the real data, not just a significance map.",
+"post_ar": "هذا تكرار لما عرضته عليكم سابقًا. فهو يُظهر لكم شكل الانتقائية الفعلية في البيانات الحقيقية، لا مجرد خريطة دلالة إحصائية."
+},
+{
+"id": "BIO03_c009",
+"lec": "BIO03",
+"en": "People get to about 7 or 8 typically.",
+"ar": "وعادةً يصل الناس إلى نحو 7 أو 8.",
+"pre_en": "We said if you read digits to people and ask them to repeat them back aloud, that we have a limited short-term memory of 7 plus or minus 2.",
+"pre_ar": "قلنا إنك إذا قرأت أرقامًا على الناس وطلبت منهم أن يعيدوها بصوت عالٍ، فستجد أن ذاكرتنا قصيرة الأمد محدودة، ومداها 7 زائد أو ناقص 2.",
+"post_en": "So there's a sort of mean test that's given to look at something. So here's what they do. Imagine that you do this test, and you were correct for two",
+"post_ar": "إذن هناك نوع من الاختبار الصعب يُجرى لفحص أمرٍ ما. وإليكم ما يفعلونه. تخيّل أنك أجريته وأصبت عند رقمين،"
+},
+{
+"id": "BIO03_c010",
+"lec": "BIO03",
+"en": "So there's a sort of mean test that's given to look at something.",
+"ar": "إذن هناك نوع من الاختبار الصعب يُجرى لفحص أمرٍ ما.",
+"pre_en": "them back aloud, that we have a limited short-term memory of 7 plus or minus 2. People get to about 7 or 8 typically.",
+"pre_ar": "بصوت عالٍ، فستجد أن ذاكرتنا قصيرة الأمد محدودة، ومداها 7 زائد أو ناقص 2. وعادةً يصل الناس إلى نحو 7 أو 8.",
+"post_en": "So here's what they do. Imagine that you do this test, and you were correct for two digits, correct for three, repeating them back after you",
+"post_ar": "وإليكم ما يفعلونه. تخيّل أنك أجريته وأصبت عند رقمين، وعند ثلاثة، وأنت تعيدها بعد أن"
+},
+{
+"id": "BIO03_c027",
+"lec": "BIO03",
+"en": "And one thing that we know helps memory is repetition.",
+"ar": "ومن الأشياء التي نعرف أنها تساعد الذاكرة التكرار.",
+"pre_en": "span, one beyond what you can do, one beyond what your short-term memory. Here's the limit of your short-term memory. Let's add one thing.",
+"pre_ar": "مداك، أي واحد فوق قدرتك، واحد فوق ما تستطيعه ذاكرتك القصيرة. هذا حدّها. فلنضف شيئًا واحدًا.",
+"post_en": "It's not the best way to learn things, but it is a powerful way to learn things. So now they give the entire experiment with eight digits",
+"post_ar": "ليس أفضل طريقة للتعلّم، لكنه طريقة فعّالة للتعلّم. إذن يقدّمون الآن التجربة كلها بثمانية أرقام"
+},
+{
+"id": "BIO03_c059",
+"lec": "BIO03",
+"en": "So you could do endless repetition with him, or it could be personally important, he wouldn't remember it.",
+"ar": "فيمكنك أن تكرر معه بلا نهاية، أو قد يكون الأمر أن يكون مهمًا له شخصيًا، ومع ذلك لن يتذكره.",
+"pre_en": "long-term memory. But in HM, they did this for hundreds of trials, and he never got better at the repeated series.",
+"pre_ar": "الذاكرة طويلة المدى. لكن مع المريض إتش إم، أجروا هذا مئات المحاولات، وهو لم يتحسن أبدًا في السلسلة المكررة.",
+"post_en": "So let me add one more piece to the story. If I talk to you and say, here are the digits, tell that",
+"post_ar": "والآن دعوني أضيف جزءًا آخر إلى القصة. إذا قلت لكم: إليكم هذه الأرقام، أعيدوها"
+},
+{
+"id": "BIO03_c061",
+"lec": "BIO03",
+"en": "So let me add one more piece to the story.",
+"ar": "والآن دعوني أضيف جزءًا آخر إلى القصة.",
+"pre_en": "never got better at the repeated series. So you could do endless repetition with him, or it could be personally important, he wouldn't remember it.",
+"pre_ar": "لم يتحسن أبدًا في السلسلة المكررة. فيمكنك أن تكرر معه بلا نهاية، أو قد يكون الأمر أن يكون مهمًا له شخصيًا، ومع ذلك لن يتذكره.",
+"post_en": "If I talk to you and say, here are the digits, tell that back to me, that's an auditory verbal experiment.",
+"post_ar": "إذا قلت لكم: إليكم هذه الأرقام، أعيدوها عليّ، فهذه تجربة سمعية لفظية."
+},
+{
+"id": "BIO03_c071",
+"lec": "BIO03",
+"en": "You need that, because you have a piece of paper with numbers on it that tell you what to tap.",
+"ar": "وأنت تحتاج إلى ذلك، لأن معك ورقة عليها أرقام تخبرك بما يجب أن تنقر عليه.",
+"pre_en": "the back of each of these. The person taking the test just sees these blocks as black boxes without any number.",
+"pre_ar": "ظهر كل مكعب من هذه المكعبات. أما من يخضع للاختبار فلا يرى هذه المكعبات إلا صناديق سوداء بلا أي رقم.",
+"post_en": "So when you give this test, you might see 5, 7, 8, and you would tap with your hand, 5, 7, 8, and the person would",
+"post_ar": "فعندما تجري هذا الاختبار، قد ترى 5، 7، 8، ثم تنقر بيدك 5، 7، 8، ثم يعيد الشخص"
+},
+{
+"id": "BIO03_c083",
+"lec": "BIO03",
+"en": "We say, if you can do eight, we'll test you at nine.",
+"ar": "نقول: إذا استطعت أداء ثمانية، فسنختبرك بتسعة.",
+"pre_en": "to get 8 in my head, which I could barely do maybe, because I could tap 8 back. So if a person was good. And then we do the same thing.",
+"pre_ar": "حفظ 8 برأسي، وبالكاد أقدر ربما، لأنه عليّ نقر 8. هذا إذا كان الشخص جيدًا. ثم نكرر ذلك.",
+"post_en": "And repeat them. And here's two findings, and then let's talk about HM for a moment. So one finding is, in patients now, we're going to switch one",
+"post_ar": "ونكررها. وإليكم نتيجتين، ثم لنتحدث قليلًا عن إتش إم للحظة. إحدى النتائج تخص المرضى، وهنا سنغيّر شيئًا"
+},
+{
+"id": "BIO03_c087",
+"lec": "BIO03",
+"en": "So one finding is, in patients now, we're going to switch one thing a little bit.",
+"ar": "إحدى النتائج تخص المرضى، وهنا سنغيّر شيئًا قليلًا.",
+"pre_en": "We say, if you can do eight, we'll test you at nine. And repeat them. And here's two findings, and then let's talk about HM for a moment.",
+"pre_ar": "نقول: إذا استطعت أداء ثمانية، فسنختبرك بتسعة. ونكررها. وإليكم نتيجتين، ثم لنتحدث قليلًا عن إتش إم للحظة.",
+"post_en": "HM had the left and the right hippocampus removed. In these patients, they had either the left or the right",
+"post_ar": "فإتش إم استُؤصل حُصيناه الأيسر والأيمن. وهؤلاء استُئصل حُصينهم الأيسر أو الأيمن،"
+},
+{
+"id": "BIO03_c092",
+"lec": "BIO03",
+"en": "So here's what happens for normal controls for the numbers that are beyond their span, not too good, low performance, but they benefit from repetition.",
+"ar": "إذن، إليكم ما يحدث لدى مجموعة الضبط السليمة مع أرقامٍ تفوق مداهم: أداءٌ غير جيد، منخفض، لكنهم يستفيدون من التكرار.",
+"pre_en": "HM had the left and the right hippocampus removed. In these patients, they had either the left or the right removed, either the left or the right.",
+"pre_ar": "فإتش إم استُؤصل حُصيناه الأيسر والأيمن. وهؤلاء استُئصل حُصينهم الأيسر أو الأيمن، أي إما الأيسر أو الأيمن.",
+"post_en": "partition, here's what happens for the patients with left hippocampal removals for the auditory-verbal things for the digits. Good at short-term, sorry, let me get this right.",
+"post_ar": "وفي المقابل، هذا ما يحدث لمرضى استئصال الحُصين الأيسر مع المواد السمعية اللفظية، أي مع الأرقام. هم جيدون في المدى القصير، عذرًا، دعوني أصحح هذا."
+},
+{
+"id": "BIO03_c099",
+"lec": "BIO03",
+"en": "So they're good for immediate memory for this stuff, but they're terrible at developing a long-term memory over here if it's verbal.",
+"ar": "إذن هم جيدون في الذاكرة الفورية لهذه المواد، لكنهم سيئون جدًا في تكوين ذاكرة طويلة المدى هنا إذا كانت المادة لفظية.",
+"pre_en": "partition, here's what happens for the patients with left hippocampal removals for the auditory-verbal things for the digits. Good at short-term, sorry, let me get this right.",
+"pre_ar": "وفي المقابل، هذا ما يحدث لمرضى استئصال الحُصين الأيسر مع المواد السمعية اللفظية، أي مع الأرقام. هم جيدون في المدى القصير، عذرًا، دعوني أصحح هذا.",
+"post_en": "But the patients with the right temporal ones are just fine. For spatial things, it's exactly the opposite. The group that's really impaired are the patients",
+"post_ar": "أما مرضى الاستئصال الصدغي الأيمن، فأداؤهم سليم تمامًا. أما المواد المكانية، فالعكس تمامًا. فالضعف الحقيقي لدى المرضى"
+},
+{
+"id": "BIO03_c112",
+"lec": "BIO03",
+"en": "The left is important for verbal long-term memories, and the right is important for long-term spatial memories, which is very consistent with what we know about left and and right hemispheres for verbal and spatial knowledge.",
+"ar": "الأيسر مهم للذكريات اللفظية طويلة المدى، و الأيمن مهم للذكريات المكانية طويلة المدى، وهذا يوافق تمامًا ما نعرفه عن النصف الأيسر والأيمن في المعرفة اللفظية والمكانية.",
+"pre_en": "in the medial temporal lobes. Neither the left nor the right are involved in short-term memory, short-term memory lasting only seconds.",
+"pre_ar": "داخل الفصّين الصدغيين الإنسيين. لا يشارك أيٌّ منهما في الذاكرة قصيرة المدى، وهي ذاكرة لا تدوم إلا ثوانيَ.",
+"post_en": "So let me say a word more about how we think about the organization of memory. And we'll come back to this chart.",
+"post_ar": "إذن دعوني أضيف كلمة عن طريقة تفكيرنا في تنظيم الذاكرة. وسنعود إلى هذا المخطط."
+},
+{
+"id": "BIO04_c000",
+"lec": "BIO04",
+"en": "And unregulated synapses will not do that for you.",
+"ar": "والمشابك غير المنظَّمة لن تقدّم لكم ذلك.",
+"pre_en": "",
+"pre_ar": "",
+"post_en": "So the flip of those are chemical synapses. They are slow. They're diffusion limited. And they're diffusion limited of chemicals",
+"post_ar": "إذن فالجهة المقابلة لها هي المشابك الكيميائية. إنها بطيئة. إنها محدودة بالانتشار. وهي محدودة بانتشار مواد كيميائية"
+},
+{
+"id": "BIO04_c001",
+"lec": "BIO04",
+"en": "So the flip of those are chemical synapses.",
+"ar": "إذن فالجهة المقابلة لها هي المشابك الكيميائية.",
+"pre_en": "And unregulated synapses will not do that for you.",
+"pre_ar": "والمشابك غير المنظَّمة لن تقدّم لكم ذلك.",
+"post_en": "They are slow. They're diffusion limited. And they're diffusion limited of chemicals that we'll discuss in detail that are called neurotransmitters.",
+"post_ar": "إنها بطيئة. إنها محدودة بالانتشار. وهي محدودة بانتشار مواد كيميائية سنناقشها بالتفصيل، وتُسمّى النواقل العصبية."
+},
+{
+"id": "BIO04_c004",
+"lec": "BIO04",
+"en": "And they're diffusion limited of chemicals that we'll discuss in detail that are called neurotransmitters.",
+"ar": "وهي محدودة بانتشار مواد كيميائية سنناقشها بالتفصيل، وتُسمّى النواقل العصبية.",
+"pre_en": "And unregulated synapses will not do that for you. So the flip of those are chemical synapses. They are slow. They're diffusion limited.",
+"pre_ar": "والمشابك غير المنظَّمة لن تقدّم لكم ذلك. إذن فالجهة المقابلة لها هي المشابك الكيميائية. إنها بطيئة. إنها محدودة بالانتشار.",
+"post_en": "But they have the wonderful property of being highly regulatable. and so the majority of synapses in higher animals are these chemical",
+"post_ar": "لكن لها خاصية رائعة، وهي أنها قابلة للتنظيم بدرجة عالية. ولذلك فإن معظم المشابك في الحيوانات الراقية هي هذه المشابك"
+},
+{
+"id": "BIO04_c007",
+"lec": "BIO04",
+"en": "But they have the wonderful property of being highly regulatable.",
+"ar": "لكن لها خاصية رائعة، وهي أنها قابلة للتنظيم بدرجة عالية.",
+"pre_en": "They are slow. They're diffusion limited. And they're diffusion limited of chemicals that we'll discuss in detail that are called neurotransmitters.",
+"pre_ar": "إنها بطيئة. إنها محدودة بالانتشار. وهي محدودة بانتشار مواد كيميائية سنناقشها بالتفصيل، وتُسمّى النواقل العصبية.",
+"post_en": "and so the majority of synapses in higher animals are these chemical synapses and that's what we'll talk about today this is a picture which I",
+"post_ar": "ولذلك فإن معظم المشابك في الحيوانات الراقية هي هذه المشابك الكيميائية، وهي ما سنتحدث عنه اليوم. هذه صورة"
+},
+{
+"id": "CHE03_c002",
+"lec": "CHE03",
+"en": "What I am going to do to get the overlap is I am going to take the product of the wave function of the initial state times that of the final state. And, essentially, I am going to integrate that resulting function.",
+"ar": "وللحصول على التداخل، سآخذ حاصل ضرب الدالة الموجية للحالة الابتدائية في الدالة الموجية للحالة النهائية. وفي الأساس، سأكامل الدالة الناتجة.",
+"pre_en": "function. And that hydrogen atom is going to be relaxing to the n equal one state.",
+"pre_ar": "الدالة. وذرة الهيدروجين هذه ستسترخي إلى الحالة n تساوي واحدًا.",
+"post_en": "I am going to multiply these two wave functions together. And I am going to integrate over all r the resulting",
+"post_ar": "سأضرب هاتين الدالتين الموجيتين معًا. ثم أكامل على جميع قيم r الدالة"
+},
+{
+"id": "CHE03_c006",
+"lec": "CHE03",
+"en": "I am going to multiply these two wave functions together.",
+"ar": "سأضرب هاتين الدالتين الموجيتين معًا.",
+"pre_en": "the product of the wave function of the initial state times that of the final state. And, essentially, I am going to integrate that resulting function.",
+"pre_ar": "حاصل ضرب الدالة الموجية للحالة الابتدائية في الدالة الموجية للحالة النهائية. وفي الأساس، سأكامل الدالة الناتجة.",
+"post_en": "And I am going to integrate over all r the resulting function. That is what I mean by overlap. But there is another term",
+"post_ar": "ثم أكامل على جميع قيم r الدالة الناتجة. هذا ما أقصده بـ التداخل. لكن هناك حدًّا آخر"
+},
+{
+"id": "CHE03_c017",
+"lec": "CHE03",
+"en": "And then we integrate this whole thing from r equals zero to infinity and then square it. And that quantity is proportional to the intensity of some transition.",
+"ar": "ثم نكامل هذا كله من r تساوي صفرًا إلى ما لا نهاية، ثم نربّعه. وهذه الكمية تتناسب مع شدة انتقالٍ ما.",
+"pre_en": "But it won't affect the argument I am going to make for you right now. We take the wave function of state, multiply it by the final state times r.",
+"pre_ar": "لكنه لن يؤثر في الفكرة التي سأعرضها عليكم الآن. نأخذ الدالة الموجية للحالة، ونضربها في الحالة النهائية مضروبةً في r.",
+"post_en": "Let's do that. Here is psi, n equals 235. We are multiplying it by psi of and actually multiplying it by r.",
+"post_ar": "لنطبّق ذلك. هذه هي psi عند n تساوي 235. ونضربها في psi ونضربها فعليًا في r."
+},
+{
+"id": "CHE03_c020",
+"lec": "CHE03",
+"en": "Let's do that. Here is psi, n equals 235. We are multiplying it by psi of and actually multiplying it by r.",
+"ar": "لنطبّق ذلك. هذه هي psi عند n تساوي 235. ونضربها في psi ونضربها فعليًا في r.",
+"pre_en": "And then we integrate this whole thing from r equals zero to infinity and then square it. And that quantity is proportional to the intensity of some transition.",
+"pre_ar": "ثم نكامل هذا كله من r تساوي صفرًا إلى ما لا نهاية، ثم نربّعه. وهذه الكمية تتناسب مع شدة انتقالٍ ما.",
+"post_en": "And what we are going to see if we just look at this product here, or if we just looked at psi n equals 235 and psi n equals",
+"post_ar": "وما سنراه إذا نظرنا فقط إلى حاصل الضرب هذا هنا، أو إلى psi عند n تساوي 235 وpsi عند n تساوي"
+},
+{
+"id": "CHE03_c053",
+"lec": "CHE03",
+"en": "Let's multiply n equal three times n equal two here.",
+"ar": "لنضرب n يساوي ثلاثة في n يساوي اثنين هنا.",
+"pre_en": "wave function. Here is the n equal two wave And our intensity expression says that, hey, we have to multiply these two. Let's do that.",
+"pre_ar": "الموجية لـ n يساوي ثلاثة. وهذه هي الدالة الموجية لـ n يساوي اثنين. وتعبير الشدة يقول لنا إنه علينا أن نضرب هاتين الدالتين. لنفعل ذلك.",
+"post_en": "Well, the result, if you excuse my not-so-great drawing, the result is we start out with a very positive function here, but then we have two negatives",
+"post_ar": "حسنًا، النتيجة، واعذروني على رسمي غير المتقن كثيرًا، النتيجة أننا نبدأ بدالة موجبة جدًا هنا، لكن بعد ذلك لدينا قيمتان سالبتان"
+},
+{
+"id": "CHE03_c054",
+"lec": "CHE03",
+"en": "Well, the result, if you excuse my not-so-great drawing, the result is we start out with a very positive function here, but then we have two negatives here, which make it a little bit less, But then we have a positive here times a negative.",
+"ar": "حسنًا، النتيجة، واعذروني على رسمي غير المتقن كثيرًا، النتيجة أننا نبدأ بدالة موجبة جدًا هنا، لكن بعد ذلك لدينا قيمتان سالبتان هنا، تجعلانها أقل قليلًا، لكن بعد ذلك لدينا قيمة موجبة هنا مضروبة في قيمة سالبة.",
+"pre_en": "And our intensity expression says that, hey, we have to multiply these two. Let's do that. Let's multiply n equal three times n equal two here.",
+"pre_ar": "وتعبير الشدة يقول لنا إنه علينا أن نضرب هاتين الدالتين. لنفعل ذلك. لنضرب n يساوي ثلاثة في n يساوي اثنين هنا.",
+"post_en": "And so what that makes is a large area here, or a large area that is negative. And if we go and integrate that, well, now we don't have",
+"post_ar": "وما ينتج عن ذلك هو مساحة كبيرة هنا، أو مساحة كبيرة سالبة. وإذا كاملنا ذلك، فإننا الآن لا نحصل على"
+},
+{
+"id": "CHE03_c061",
+"lec": "CHE03",
+"en": "And if we go and integrate that, well, now we don't have the same cancellation of positive and negative areas.",
+"ar": "وإذا كاملنا ذلك، فإننا الآن لا نحصل على التلاشي نفسه بين المساحات الموجبة والسالبة.",
+"pre_en": "But then we have a positive here times a negative. And so what that makes is a large area here, or a large area that is negative.",
+"pre_ar": "لكن بعد ذلك لدينا قيمة موجبة هنا مضروبة في قيمة سالبة. وما ينتج عن ذلك هو مساحة كبيرة هنا، أو مساحة كبيرة سالبة.",
+"post_en": "So when we integrate that, that transition intensity is large. Or that area is large, therefore the intensity of that transition is large.",
+"post_ar": "لذا عندما نكامل ذلك، تكون شدة هذا الانتقال كبيرة. أو بعبارة أخرى، تكون هذه المساحة كبيرة، وبالتالي تكون شدة هذا الانتقال كبيرة."
+},
+{
+"id": "CHE03_c066",
+"lec": "CHE03",
+"en": "Bottom line, that is one of the elements that dictates the intensity of a transition. It is also one of the elements that dictates the intensity of your photoelectron spectra.",
+"ar": "خلاصة القول، هذا أحد العوامل التي تحدد شدة الانتقال. وهو أيضًا أحد العوامل التي تحدد شدة أطياف الإلكترونات الضوئية عندكم.",
+"pre_en": "So when we integrate that, that transition intensity is large. Or that area is large, therefore the intensity of that transition is large.",
+"pre_ar": "لذا عندما نكامل ذلك، تكون شدة هذا الانتقال كبيرة. أو بعبارة أخرى، تكون هذه المساحة كبيرة، وبالتالي تكون شدة هذا الانتقال كبيرة.",
+"post_en": "Somebody asked me about it the other day. I had drawn lines in the photoelectron spectra that were of the same intensity, 1s, 2s, 2p6.",
+"post_ar": "سألني أحدكم عن ذلك قبل أيام. كنت قد رسمت في أطياف الإلكترونات الضوئية خطوطًا بالشدة نفسها، 1s و2s و2p6."
+},
+{
+"id": "CHE03_c072",
+"lec": "CHE03",
+"en": "Somebody said, well, you have more electrons in Why don't you have a larger number of electrons coming off?",
+"ar": "فقال أحدهم: لكن عندك إلكترونات أكثر في فلماذا لا يكون عندك عدد أكبر من الإلكترونات المنبعثة؟",
+"pre_en": "Somebody asked me about it the other day. I had drawn lines in the photoelectron spectra that were of the same intensity, 1s, 2s, 2p6.",
+"pre_ar": "سألني أحدكم عن ذلك قبل أيام. كنت قد رسمت في أطياف الإلكترونات الضوئية خطوطًا بالشدة نفسها، 1s و2s و2p6.",
+"post_en": "And the answer is that is part of what goes into determining the intensity of the transition, but there is more to it.",
+"post_ar": "والجواب أن ذلك جزء مما يدخل في تحديد شدة الانتقال، لكن الأمر لا يقتصر على ذلك."
+},
+{
+"id": "CHE03_c074",
+"lec": "CHE03",
+"en": "And the answer is that is part of what goes into determining the intensity of the transition, but there is more to it.",
+"ar": "والجواب أن ذلك جزء مما يدخل في تحديد شدة الانتقال، لكن الأمر لا يقتصر على ذلك.",
+"pre_en": "of the same intensity, 1s, 2s, 2p6. Somebody said, well, you have more electrons in Why don't you have a larger number of electrons coming off?",
+"pre_ar": "بالشدة نفسها، 1s و2s و2p6. فقال أحدهم: لكن عندك إلكترونات أكثر في فلماذا لا يكون عندك عدد أكبر من الإلكترونات المنبعثة؟",
+"post_en": "It is not just the number of electrons.",
+"post_ar": "ليس عدد الإلكترونات فقط."
+},
+{
+"id": "CHE04_c015",
+"lec": "CHE04",
+"en": "If you want to write a function that describes this line here, it's pressure as a function of volume related to each other with this constant.",
+"ar": "فإذا أردت أن تكتب دالة تصف هذا الخط هنا، فهي الضغط كدالة في الحجم، وهما مرتبطان ببعضهما بهذا الثابت.",
+"pre_en": "T is constant, so the functional form here is PV is equal to a constant. Or p, p is equal to a constant divided by volume.",
+"pre_ar": "وبما أن T ثابتة، فالصيغة الدالية هنا هي أن PV يساوي ثابتًا. أو p، أي أن p يساوي ثابتًا مقسومًا على الحجم.",
+"post_en": "So we know how to do this. So this allows us to calculate all sorts of things to get these functional forms.",
+"post_ar": "إذن نعرف كيف نفعله. وهذا يسمح لنا بحساب أشياء كثيرة للحصول على هذه الصيغ الدالية."
+},
+{
+"id": "CHE04_c026",
+"lec": "CHE04",
+"en": "It's an expansion, so we're doing work against the environment, or to the environment.",
+"ar": "إنه تمدد، إذن نحن نبذل شغلًا ضد الوسط المحيط، أو عليه.",
+"pre_en": "If it's a reversible process, we know the work is the area under the curve, W reversible, in this case here. Let's see, this is a, pressure is going down.",
+"pre_ar": "فإذا كانت العملية عكوسة، فنحن نعلم أن الشغل هو المساحة تحت المنحنى، أي W العكوس، في هذه الحالة. لنرَ، هنا الضغط يتناقص.",
+"post_en": "So work is leaving the system. So minus W reversible is going to be a positive number. v1 to v2, nRT.",
+"post_ar": "أي أن الشغل يخرج من النظام. إذن سالب W العكوس سيكون عددًا موجبًا. من v1 إلى v2، nRT."
+},
+{
+"id": "CHE04_c036",
+"lec": "CHE04",
+"en": "Log of something less than one is negative, times negative.",
+"ar": "ولوغاريتم ما دون الواحد سالب، في سالب.",
+"pre_en": "So minus W reversible, we're doing work to the environment. This should be a positive number. p2 is less than p1, so p2 over p1 is less than one.",
+"pre_ar": "إذن سالب W العكوس، لأننا نبذل شغلًا على الوسط المحيط. يجب أن يكون هذا عددًا موجبًا. p2 أقل من p1، فـp2 على p1 أقل من واحد.",
+"post_en": "So in fact, this is indeed a positive number. So we didn't make a mistake in our science. You always want to check your sign at the end.",
+"post_ar": "إذن هذا فعلًا عدد موجب. إذن لم نخطئ علميًا. تحققوا دائمًا من الإشارة في النهاية."
+},
+{
+"id": "CHE04_c041",
+"lec": "CHE04",
+"en": "And I was hoping that it was right here, because I wasn't sure, but it turned out to be right.",
+"ar": "وكنت آمل أن تكون صحيحة هنا، لأنني لم أكن متأكدًا، لكن تبيّن أنها صحيحة.",
+"pre_en": "So we didn't make a mistake in our science. You always want to check your sign at the end. Because it's so easy to get the sign wrong.",
+"pre_ar": "إذن لم نخطئ علميًا. تحققوا دائمًا من الإشارة في النهاية. لأن الخطأ في الإشارة سهل جدًا.",
+"post_en": "Always check your sign at the end. So we know how to do this. Now we're going to do the same thing with a",
+"post_ar": "تحققوا دائمًا من الإشارة في النهاية. إذن نحن نعرف كيف نحسب هذا. والآن نكرر ذلك مع"
+},
+{
+"id": "CHE04_c047",
+"lec": "CHE04",
+"en": "Our constraint is going to be an adiabatic expansion or compression.",
+"ar": "سيكون القيد هنا تمددًا أو انضغاطًا كاظمًا.",
+"pre_en": "Always check your sign at the end. So we know how to do this. Now we're going to do the same thing with a different constraint.",
+"pre_ar": "تحققوا دائمًا من الإشارة في النهاية. إذن نحن نعرف كيف نحسب هذا. والآن نكرر ذلك مع قيد مختلف.",
+"post_en": "Adiabatic means there's no heat involved. And we're going to see how that differs from the isothermal expansion or compression.",
+"post_ar": "كاظم للحرارة يعني عدم دخول حرارة. وسنرى كيف يختلف ذلك عن التمدد أو الانضغاط المتساوي درجة الحرارة."
+},
+{
+"id": "CHE04_c064",
+"lec": "CHE04",
+"en": "So that's going to result in an expansion with a new volume, new temperature, new pressure, and an external pressure, which is p2, which is a smaller pressure.",
+"ar": "وهذا سيؤدي إذن إلى تمدد، فيصبح لدينا حجم جديد، ودرجة حرارة جديدة، وضغط جديد، وضغط خارجي يساوي p2، وهو ضغط أصغر.",
+"pre_en": "slightly at a time. So that at every point we're basically in equilibrium. Until a pressure reaches a new, smaller pressure, p2.",
+"pre_ar": "في كل مرة. بحيث نكون عمليًا في حالة اتزان عند كل نقطة. إلى أن يصل الضغط إلى ضغط جديد أصغر، هو p2.",
+"post_en": "It's really important that you remember that this is the reversible case. We're going to also look at the irreversible case briefly.",
+"post_ar": "ومن المهم جدًا أن تتذكروا أن هذه هي حالة عكوسة. وسننظر أيضًا باختصار في الحالة غير العكوسة."
+},
+{
+"id": "CHE04_c070",
+"lec": "CHE04",
+"en": "So on the PV diagram, then, there's our V1 here, our V2 here, our P1 here, our P2 here.",
+"ar": "إذن على مخطط PV، لدينا V1 هنا، وV2 هنا، وP1 هنا، وP2 هنا.",
+"pre_en": "It's really important that you remember that this is the reversible case. We're going to also look at the irreversible case briefly.",
+"pre_ar": "ومن المهم جدًا أن تتذكروا أن هذه هي حالة عكوسة. وسننظر أيضًا باختصار في الحالة غير العكوسة.",
+"post_en": "This V2 is going to be different than this one here. A priori, we don't know what it is. We don't know if it's bigger or smaller.",
+"post_ar": "وهذا الـ V2 سيختلف عن هذا الذي هنا. ولا نعرف مسبقًا ما قيمته. لا نعرف أأكبر أم أصغر."
+},
+{
+"id": "CHE04_c074",
+"lec": "CHE04",
+"en": "We don't know if it's bigger or smaller.",
+"ar": "لا نعرف أأكبر أم أصغر.",
+"pre_en": "here, our P1 here, our P2 here. This V2 is going to be different than this one here. A priori, we don't know what it is.",
+"pre_ar": "هنا، وP1 هنا، وP2 هنا. وهذا الـ V2 سيختلف عن هذا الذي هنا. ولا نعرف مسبقًا ما قيمته.",
+"post_en": "We kind of feel like it's going to be different, because it's a different constraint. This is isothermal. This is adiabatic, no heat.",
+"post_ar": "لكننا نشعر أنه سيختلف، لأن القيد مختلف. هذا بدرجة حرارة ثابتة. وهذا كاظم، أي بلا حرارة."
+},
+{
+"id": "CHE04_c075",
+"lec": "CHE04",
+"en": "We kind of feel like it's going to be different, because it's a different constraint.",
+"ar": "لكننا نشعر أنه سيختلف، لأن القيد مختلف.",
+"pre_en": "This V2 is going to be different than this one here. A priori, we don't know what it is. We don't know if it's bigger or smaller.",
+"pre_ar": "وهذا الـ V2 سيختلف عن هذا الذي هنا. ولا نعرف مسبقًا ما قيمته. لا نعرف أأكبر أم أصغر.",
+"post_en": "This is isothermal. This is adiabatic, no heat. So there's going to be a line that's going to connect the",
+"post_ar": "هذا بدرجة حرارة ثابتة. وهذا كاظم، أي بلا حرارة. إذن سيكون هناك خط يصل"
+},
+{
+"id": "CHE04_c083",
+"lec": "CHE04",
+"en": "And our job is to find out what is the mathematical description of this path.",
+"ar": "ومهمتنا أن نجد الوصف الرياضي لهذا المسار.",
+"pre_en": "initial point to the final point. And that line, mathematically, is not going to be the same as this one here.",
+"pre_ar": "النقطة الابتدائية بالنقطة النهائية. وهذا الخط، من الناحية الرياضية، لن يكون هو نفسه الخط الذي هنا.",
+"post_en": "This line in PV's case that connects these two points. And again, I want to stress this is a reversible path.",
+"post_ar": "أي هذا الخط على مخطط PV الذي يصل بين هاتين النقطتين. ومرة أخرى، أريد أن أؤكد أن هذا مسار عكوس."
+},
+{
+"id": "CHE04_c085",
+"lec": "CHE04",
+"en": "This line in PV's case that connects these two points.",
+"ar": "أي هذا الخط على مخطط PV الذي يصل بين هاتين النقطتين.",
+"pre_en": "And that line, mathematically, is not going to be the same as this one here. And our job is to find out what is the mathematical description of this path.",
+"pre_ar": "وهذا الخط، من الناحية الرياضية، لن يكون هو نفسه الخط الذي هنا. ومهمتنا أن نجد الوصف الرياضي لهذا المسار.",
+"post_en": "And again, I want to stress this is a reversible path. If it was not reversible, I would be allowed to put an",
+"post_ar": "ومرة أخرى، أريد أن أؤكد أن هذا مسار عكوس. فلو لم يكن عكوسًا، لكان بإمكاني أن أضع"
+},
+{
+"id": "CS01_c012",
+"lec": "CS01",
+"en": "Right before we call DFS visit, we set its parent for the first time.",
+"ar": "فقبل أن نستدعي DFS visit مباشرةً، نعيّن أباه للمرة الأولى.",
+"pre_en": "But we know that whenever we call DFS visit on a vertex, that it did not have a parent before.",
+"pre_ar": "لكننا نعلم أنه كلما استدعينا DFS visit على رأس ما، فإنه لم يكن له أب من قبل.",
+"post_en": "Right before we call DFS visit on v here, we set its parent for the first time, because it wasn't set before.",
+"post_ar": "فقبل أن نستدعي DFS visit على v هنا مباشرةً، نعيّن أباه للمرة الأولى، لأنه لم يكن معيَّنًا من قبل."
+},
+{
+"id": "CS01_c017",
+"lec": "CS01",
+"en": "So DFS visit, I'm going to just write of v, v, meaning the last argument here, is called once, at most once, per vertex v.",
+"ar": "إذن DFS visit، وسأكتب فقط لـ v، v، أي الوسيط الأخير هنا، تُستدعى مرة واحدة، بل مرة واحدة على الأكثر، لكل رأس v.",
+"pre_en": "Right before we call DFS visit on v here, we set its parent for the first time, because it wasn't set before.",
+"pre_ar": "فقبل أن نستدعي DFS visit على v هنا مباشرةً، نعيّن أباه للمرة الأولى، لأنه لم يكن معيَّنًا من قبل.",
+"post_en": "But it does not take constant time. This takes constant time per vertex plus a recursive call. This thing, this takes constant time,",
+"post_ar": "لكنها لا تستغرق زمنًا ثابتًا. هذا يستغرق زمنًا ثابتًا لكل رأس، زائد استدعاء ذاتي. وهذا الجزء يستغرق زمنًا ثابتًا،"
+},
+{
+"id": "CS01_c021",
+"lec": "CS01",
+"en": "This takes constant time per vertex plus a recursive call.",
+"ar": "هذا يستغرق زمنًا ثابتًا لكل رأس، زائد استدعاء ذاتي.",
+"pre_en": "v, meaning the last argument here, is called once, at most once, per vertex v. But it does not take constant time.",
+"pre_ar": "v، أي الوسيط الأخير هنا، تُستدعى مرة واحدة، بل مرة واحدة على الأكثر، لكل رأس v. لكنها لا تستغرق زمنًا ثابتًا.",
+"post_en": "This thing, this takes constant time, but there's a for loop here. We have to pay for however many outgoing edges",
+"post_ar": "وهذا الجزء يستغرق زمنًا ثابتًا، لكن هنا حلقة for. فندفع كلفة كل الحواف الخارجة"
+},
+{
+"id": "CS01_c027",
+"lec": "CS01",
+"en": "So the total, in addition to this v, is going to be order sum over all vertices, v in capital V, of length of the adjacency list for v, which is e.",
+"ar": "إذن المجموع الكلي، بالإضافة إلى هذا الـ v، سيكون من رتبة المجموع على جميع الرؤوس، v في V الكبيرة، لطول قائمة التجاور لـ v، وهو e.",
+"pre_en": "there are from v. That's the part you're missing. thing, and we pay length of adjacency v for that vertex.",
+"pre_ar": "من v. وهذا هو الجزء الذي يفوتك. الشيء، فندفع طول قائمة تجاور v لذلك الرأس.",
+"post_en": "E. This is the handshaking lemma from last time. It's twice E for undirected graphs. It's E for directed graphs.",
+"post_ar": "E. وهذه هي مبرهنة المصافحة من المحاضرة السابقة. فالمجموع ضعف E في المخططات غير الموجّهة، وهو E في المخططات الموجّهة."
+},
+{
+"id": "CS01_c037",
+"lec": "CS01",
+"en": "But DFS offers a lot of different properties than BFS.",
+"ar": "لكن DFS له خصائص تختلف كثيرًا عن BFS.",
+"pre_en": "I've drawn directed graphs here. It's a little more interesting. OK, so it's linear time, just like BFS. So you could say, who cares?",
+"pre_ar": "وقد رسمت هنا مخططات موجّهة، لأنها أكثر إثارة للاهتمام قليلاً. حسنًا، إذن هو زمن خطي، تمامًا مثل BFS. فقد تقول: وما الفائدة إذن؟",
+"post_en": "They each have their niche. BFS is great for shortest paths. You want to know the fastest way to solve the Rubik's cube?",
+"post_ar": "فلكلٍّ منهما مجاله الخاص. BFS ممتاز لأقصر المسارات. أتريد أسرع طريقة لحل مكعب روبيك؟"
+},
+{
+"id": "CS01_c045",
+"lec": "CS01",
+"en": "Like going from a to d, we used a path of length 3.",
+"ar": "مثلاً من a إلى d استخدمنا مسارًا طوله 3.",
+"pre_en": "You want to find the fastest way to solve the Rubik's cube, DFS will not find it. It's not following shortest paths here.",
+"pre_ar": "أما إذا أردت أسرع طريقة لحل مكعب روبيك، فإن DFS لن يجدها. فهو لا يتبع أقصر المسارات هنا.",
+"post_en": "That's the bold edges. We could have gone directly from a to d. So it's a different kind of search, sort of the inverse.",
+"post_ar": "الحواف العريضة. مع أنه كان بإمكاننا الذهاب مباشرةً من a إلى d. إذن هو نوع مختلف من البحث، بل عكسه تقريبًا."
+},
+{
+"id": "CS01_c047",
+"lec": "CS01",
+"en": "We could have gone directly from a to d.",
+"ar": "مع أنه كان بإمكاننا الذهاب مباشرةً من a إلى d.",
+"pre_en": "It's not following shortest paths here. Like going from a to d, we used a path of length 3. That's the bold edges.",
+"pre_ar": "فهو لا يتبع أقصر المسارات هنا. مثلاً من a إلى d استخدمنا مسارًا طوله 3. الحواف العريضة.",
+"post_en": "So it's a different kind of search, sort of the inverse. But it's extremely useful, in particular in the way",
+"post_ar": "إذن هو نوع مختلف من البحث، بل عكسه تقريبًا. لكنه مفيد جدًا، خصوصًا في الطريقة"
+},
+{
+"id": "CS01_c054",
+"lec": "CS01",
+"en": "In a directed graph, every edge gets visited once.",
+"ar": "في المخطط الموجّه تُزار كل حافة مرة.",
+"pre_en": "that it classifies edges. So let me talk about edge classification. specification, you can check every edge in this graph gets visited.",
+"pre_ar": "التي يصنّف بها الحواف. لذا دعوني أتحدث عن تصنيف الحواف. التحديد، يمكنك أن تتحقق من أن كل حافة في هذا المخطط تُزار.",
+"post_en": "In an undirected graph, every edge gets visited twice, once from each side. And when you visit that edge, there's",
+"post_ar": "وفي غير الموجّه، تُزار كل حافة مرتين، مرة من كل طرف. وعندما تزور تلك الحافة، هناك"
+},
+{
+"id": "CS01_c055",
+"lec": "CS01",
+"en": "In an undirected graph, every edge gets visited twice, once from each side.",
+"ar": "وفي غير الموجّه، تُزار كل حافة مرتين، مرة من كل طرف.",
+"pre_en": "specification, you can check every edge in this graph gets visited. In a directed graph, every edge gets visited once.",
+"pre_ar": "التحديد، يمكنك أن تتحقق من أن كل حافة في هذا المخطط تُزار. في المخطط الموجّه تُزار كل حافة مرة.",
+"post_en": "And when you visit that edge, there's sort of different categories of what could happen to it. Maybe the edge led to something unvisited, then you went there.",
+"post_ar": "وعندما تزور تلك الحافة، هناك عدة فئات مختلفة لما قد يحدث لها. فربما أدّت الحافة إلى شيء لم تزره بعد، فذهبت إليه."
+},
+{
+"id": "CS01_c071",
+"lec": "CS01",
+"en": "We have a path A, B, E, D. And we have an edge C, F.",
+"ar": "لدينا مسار A، B، E، D. ولدينا حافة C، F.",
+"pre_en": "That's a lemma you can prove. You can see in here we just have a path. Actually, a forest would be more accurate.",
+"pre_ar": "وهي مبرهنة تمهيدية تثبتونها. وترون هنا أن لدينا مسارًا فقط. في الواقع، الأدق أن نقول غابة.",
+"post_en": "But in general, it's a forest. So for example, if there was another thing coming from E here, modify my graph, we would at some point visit that edge",
+"post_ar": "لكنها بوجه عام غابة. فمثلًا، لو كان هناك شيء آخر خارج من E هنا، أي لو عدّلتُ المخطط، فسنزور تلك الحافة في مرحلة ما"
+},
+{
+"id": "CS01_c073",
+"lec": "CS01",
+"en": "So for example, if there was another thing coming from E here, modify my graph, we would at some point visit that edge and say, oh, here's a new way to go.",
+"ar": "فمثلًا، لو كان هناك شيء آخر خارج من E هنا، أي لو عدّلتُ المخطط، فسنزور تلك الحافة في مرحلة ما ونقول: هذا طريق جديد.",
+"pre_en": "We have a path A, B, E, D. And we have an edge C, F. But in general, it's a forest.",
+"pre_ar": "لدينا مسار A، B، E، D. ولدينا حافة C، F. لكنها بوجه عام غابة.",
+"post_en": "And now that bold structure forms an actual tree. These we call tree edges. You can call them forest edges if you feel like it.",
+"post_ar": "وعندها تشكّل تلك البنية المكتوبة بخط عريض شجرة فعلية. هذه نسمّيها حوافَّ الشجرة. ويمكنكم أن تسمّوها حوافَّ الغابة إن شئتم."
+},
+{
+"id": "CS02_c000",
+"lec": "CS02",
+"en": "All right, you can pass it up to four arguments.",
+"ar": "حسنًا، يمكنكم أن تمرّروا إليها حتى أربعة وسائط.",
+"pre_en": "",
+"pre_ar": "",
+"post_en": "You must pass it the function to be integrated. That makes sense. A number representing the lower limit of the integration,",
+"post_ar": "يجب أن تمرّروا إليها الدالة التي نريد تكاملها. وهذا منطقي. وعددًا يمثّل الحد الأدنى للتكامل،"
+},
+{
+"id": "CS02_c005",
+"lec": "CS02",
+"en": "A number representing the upper limit, you need to give it that.",
+"ar": "وعددًا يمثّل الحد الأعلى، عليكم أن تعطوها إيّاه.",
+"pre_en": "You must pass it the function to be integrated. That makes sense. A number representing the lower limit of the integration, you need to give it that.",
+"pre_ar": "يجب أن تمرّروا إليها الدالة التي نريد تكاملها. وهذا منطقي. وعددًا يمثّل الحد الأدنى للتكامل، وهذا عليكم أن تعطوها إيّاه.",
+"post_en": "And then the fourth argument is a tuple, supplying all values for the arguments to accept the first of the function you're integrating.",
+"post_ar": "ثم الوسيط الرابع هو صفّ مرتّب (tuple)، يعطي قيم جميع الوسائط ما عدا الوسيط الأول للدالة التي تكاملونها."
+},
+{
+"id": "CS02_c007",
+"lec": "CS02",
+"en": "And then the fourth argument is a tuple, supplying all values for the arguments to accept the first of the function you're integrating.",
+"ar": "ثم الوسيط الرابع هو صفّ مرتّب (tuple)، يعطي قيم جميع الوسائط ما عدا الوسيط الأول للدالة التي تكاملونها.",
+"pre_en": "A number representing the lower limit of the integration, you need to give it that. A number representing the upper limit, you need to give it that.",
+"pre_ar": "وعددًا يمثّل الحد الأدنى للتكامل، وهذا عليكم أن تعطوها إيّاه. وعددًا يمثّل الحد الأعلى، عليكم أن تعطوها إيّاه.",
+"post_en": "I'll show you an example of that on the next slide. And we'll see that it returns a tuple, an approximation",
+"post_ar": "وسأريكم مثالًا على ذلك في الشريحة التالية. وسنرى أنها تُرجع صفًّا مرتّبًا فيه تقريب"
+},
+{
+"id": "CS02_c010",
+"lec": "CS02",
+"en": "I'll show you an example of that on the next slide.",
+"ar": "وسأريكم مثالًا على ذلك في الشريحة التالية.",
+"pre_en": "And then the fourth argument is a tuple, supplying all values for the arguments to accept the first of the function you're integrating.",
+"pre_ar": "ثم الوسيط الرابع هو صفّ مرتّب (tuple)، يعطي قيم جميع الوسائط ما عدا الوسيط الأول للدالة التي تكاملونها.",
+"post_en": "And we'll see that it returns a tuple, an approximation to the result, what it thinks the integral is, and an estimate of how much error there might be in that one.",
+"post_ar": "وسنرى أنها تُرجع صفًّا مرتّبًا فيه تقريب للنتيجة، أي ما تظنّ أنه قيمة التكامل، وتقدير لمقدار الخطأ الذي قد يكون في هذه القيمة."
+},
+{
+"id": "CS02_c011",
+"lec": "CS02",
+"en": "And we'll see that it returns a tuple, an approximation to the result, what it thinks the integral is, and an estimate of how much error there might be in that one.",
+"ar": "وسنرى أنها تُرجع صفًّا مرتّبًا فيه تقريب للنتيجة، أي ما تظنّ أنه قيمة التكامل، وتقدير لمقدار الخطأ الذي قد يكون في هذه القيمة.",
+"pre_en": "to accept the first of the function you're integrating. I'll show you an example of that on the next slide.",
+"pre_ar": "ما عدا الوسيط الأول للدالة التي تكاملونها. وسأريكم مثالًا على ذلك في الشريحة التالية.",
+"post_en": "We'll ignore the error for the moment. All right, let's look at the code. So we start by importing thi-pi.integrate. That gives us all the",
+"post_ar": "وسنتجاهل الخطأ الآن. حسنًا، لننظر إلى الشيفرة. نبدأ إذن باستيراد scipy.integrate، وهذا يعطينا كل"
+},
+{
+"id": "CS02_c031",
+"lec": "CS02",
+"en": "And I'm going to integrate over values of x, so I have to fix mu and sigma to constants, which is what I'm doing down here.",
+"ar": "وسأُكامل على قيم x، لذا عليّ أن أثبّت μ وσ على قيم ثابتة، وهذا ما أفعله هنا في الأسفل.",
+"pre_en": "Why do I need to pass that in? in, because Gaussian is a ternary argument, a function that takes three values.",
+"pre_ar": "لماذا أحتاج إلى تمريره؟ لأن Gaussian ثلاثية الوسائط، أي دالة تأخذ ثلاث قيم.",
+"post_en": "And then I'll take the 0-th value, which is its estimate of the integral. All right, so that's the new thing.",
+"post_ar": "ثم سآخذ القيمة رقم 0، وهي تقديرها للتكامل. حسنًا، هذا هو الجديد."
+},
+{
+"id": "CS02_c037",
+"lec": "CS02",
+"en": "The rest of the code is all stuff stuff you've seen.",
+"ar": "أما بقية الشيفرة فكلها أشياء سبق أن رأيتموها.",
+"pre_en": "And then I'll take the 0-th value, which is its estimate of the integral. All right, so that's the new thing.",
+"pre_ar": "ثم سآخذ القيمة رقم 0، وهي تقديرها للتكامل. حسنًا، هذا هو الجديد.",
+"post_en": "For t and range number of trials, I'm going to choose a random mu between minus 10 and 10 and a random sigma between 1 and 10.",
+"post_ar": "لكل t في range لعدد المحاولات، سأختار قيمة عشوائية لـ μ بين سالب 10 و10 وقيمة عشوائية لـ σ بين 1 و10."
+},
+{
+"id": "CS02_c043",
+"lec": "CS02",
+"en": "And then for the number of standard deviations in 1, 1.96, and 3, I'm going to integrate Gaussian over that range.",
+"ar": "ثم لكل عدد من الانحرافات المعيارية في 1 و1.96 و3، سأُكامل دالة غاوس على ذلك النطاق.",
+"pre_en": "I'm going to choose a random mu between minus 10 and 10 and a random sigma between 1 and 10. Doesn't matter what those constants are.",
+"pre_ar": "سأختار قيمة عشوائية لـ μ بين سالب 10 و10 وقيمة عشوائية لـ σ بين 1 و10. ولا تهم قيم هذه الثوابت.",
+"post_en": "and then we're just gonna see how many of them fall within that range. In some sense what we're doing is we're checking the empirical rule. We're saying take a",
+"post_ar": "ثم سنرى كم منها يقع ضمن ذلك النطاق. بمعنى ما، نحن نتحقق من القاعدة التجريبية. نقول: خذ"
+},
+{
+"id": "CS02_c058",
+"lec": "CS02",
+"en": "So why am I making such a big deal of normal distributions?",
+"ar": "فلماذا أُولي التوزيعات الطبيعية كل هذا الاهتمام؟",
+"pre_en": "One of those beautiful cases where you can test the theory and see that the theory really is sound. So there we go.",
+"pre_ar": "إنها من تلك الحالات الجميلة التي يمكنك فيها اختبار النظرية فترى أنها سليمة حقًا. إذن ها نحن ذا.",
+"post_en": "They have lots of nice mathematical properties, some of which we've already talked about, but all that would be irrelevant if we didn't see them.",
+"post_ar": "لها خصائص رياضية جميلة كثيرة، بعضها وقد تحدثنا عن بعضها من قبل، لكن كل ذلك لن يكون له أهمية لو لم نكن نراها."
+},
+{
+"id": "CS02_c066",
+"lec": "CS02",
+"en": "I would never show that to high school students, or GREs to you guys.",
+"ar": "لن أعرض هذا أبدًا على طلاب الثانوية، ولن أعرض درجات GRE عليكم أنتم.",
+"pre_en": "The good news is they're all over the place. I've just taken a few here. Up here, we'll see SAT scores.",
+"pre_ar": "والخبر السار أنها موجودة في كل مكان. وقد أخذت هنا بعض الأمثلة فقط. هنا في الأعلى نرى درجات اختبار SAT.",
+"post_en": "But you can see that they're amazingly well distributed, as long as normal distribution. distribution. On down here, this is plotting percent change in oil prices, and again, we see something",
+"post_ar": "لكن ترون أنها موزعة توزيعًا جيدًا بشكل مدهش، كتوزيع طبيعي. توزيع. وهنا في الأسفل رسم للنسبة المئوية للتغير في أسعار النفط، ومرة أخرى نرى شيئًا"
+},
+{
+"id": "ECO01_c003",
+"lec": "ECO01",
+"en": "They knew that at some point someone was going to cheat.",
+"ar": "كانوا يعلمون أن أحدًا ما سيغشّ في مرحلة ما.",
+"pre_en": "So what did they do? They went to the regulators. Because it's a repeated game with an end.",
+"pre_ar": "إذن ماذا فعلوا؟ ذهبوا إلى الجهات التنظيمية. لأنها لعبة متكررة لها نهاية.",
+"post_en": "So someone was going to break it up. It might as well be them. They did. They went to the regulators, reported the scheme,",
+"post_ar": "أي أن أحدًا ما سيفكّ هذا الاتفاق. فليكونوا هم إذن. وهذا ما فعلوه. أبلغوا المنظمين بالخطة،"
+},
+{
+"id": "ECO01_c014",
+"lec": "ECO01",
+"en": "It's just generally a feature of why cooperation's hard.",
+"ar": "بل هو عمومًا سمة تفسّر صعوبة التعاون.",
+"pre_en": "and British Airways got an enormous fine. Virgin Airways paid nothing. British Airways paid $500 million. Okay? So this instability is not just mathematical.",
+"pre_ar": "أما الخطوط الجوية البريطانية فتلقّت غرامة هائلة. فيرجن إيرويز لم تدفع. والخطوط الجوية البريطانية دفعت 500 مليون دولار. حسنًا؟ فعدم الاستقرار هذا ليس رياضيًا فقط.",
+"post_en": "Cooperation requires trust and consistency, and that's hard between natural competitors. It's hard to make that happen. So that's, you know, cartel instability.",
+"post_ar": "فالتعاون يحتاج إلى الثقة والثبات، وهذا صعب بين متنافسين بطبيعتهم. من الصعب تحقيق ذلك. إذن هذا، كما تعلمون، هو عدم استقرار الكارتل."
+},
+{
+"id": "ECO01_c025",
+"lec": "ECO01",
+"en": "Now, there's a third example which is quite interesting, which is sometimes cartels can operate in the open and get away with it.",
+"ar": "والآن، هناك مثال ثالث مثير للاهتمام جدًا، فالكارتلات قد تعمل أحيانًا علنًا وتفلت من العقاب.",
+"pre_en": "What broke it up was not the law. What broke it up was incentives. So economists trust incentives over the law. Okay?",
+"pre_ar": "الذي فكّ الكارتل لم يكن القانون. الذي فكّه هو الحوافز. لذلك يثق الاقتصاديون بالحوافز أكثر من القانون. حسنًا؟",
+"post_en": "Let's talk about the National Football League, the NFL. The NFL is the most important football organization in America, the most profitable important football organization in America.",
+"post_ar": "لنتحدث عن الرابطة الوطنية لكرة القدم الأمريكية، NFL. الـNFL هي أهم منظمة لكرة القدم الأمريكية في أمريكا، أربح منظمات كرة القدم وأهمها بأمريكا."
+},
+{
+"id": "ECO01_c028",
+"lec": "ECO01",
+"en": "Let's talk about the National Football League, the NFL.",
+"ar": "لنتحدث عن الرابطة الوطنية لكرة القدم الأمريكية، NFL.",
+"pre_en": "Now, there's a third example which is quite interesting, which is sometimes cartels can operate in the open and get away with it.",
+"pre_ar": "والآن، هناك مثال ثالث مثير للاهتمام جدًا، فالكارتلات قد تعمل أحيانًا علنًا وتفلت من العقاب.",
+"post_en": "The NFL is the most important football organization in America, the most profitable important football organization in America. Football is the most profitable sport in the country.",
+"post_ar": "الـNFL هي أهم منظمة لكرة القدم الأمريكية في أمريكا، أربح منظمات كرة القدم وأهمها بأمريكا. فكرة القدم الأمريكية هي أكثر رياضة تحقق الأرباح في البلاد."
+},
+{
+"id": "ECO01_c062",
+"lec": "ECO01",
+"en": "Otherwise, there may be one other game on.",
+"ar": "وإلا، فقد تُعرض مباراة واحدة أخرى.",
+"pre_en": "quite frankly, watching football is a bit of a pain in the ass at this point. So you've You've got network TV, which if the local team is on, you can only watch the local team.",
+"pre_ar": "وبصراحة، صارت مشاهدة كرة القدم الأمريكية مزعجة الآن. فلديك القنوات التلفزيونية العامة، وإذا لعب الفريق المحلي فلن تشاهد سواه.",
+"post_en": "You've got Sunday night football, which is on network TV. You've got Thursday night football, which I think is on Amazon or ESPN.",
+"post_ar": "ولديك مباريات ليلة الأحد على القنوات العامة. ولديك مباريات ليلة الخميس، أظنها على أمازون أو ESPN."
+},
+{
+"id": "ECO01_c069",
+"lec": "ECO01",
+"en": "Then you can do what I did and pony up $350 to buy a Sunday ticket.",
+"ar": "ثم يمكنك مثلي دفع 350 دولارًا لصنداي تيكت.",
+"pre_en": "You've got Thursday night football, which I think is on Amazon or ESPN. Amazon, Thursday night? Who's got Thursday night football? Amazon. You've got Sunday morning football from London, which is ESPN+.",
+"pre_ar": "ولديك مباريات ليلة الخميس، أظنها على أمازون أو ESPN. أمازون، ليلة الخميس؟ من لديه مباريات ليلة الخميس؟ أمازون. ولديك مباريات صباح الأحد من لندن، التي تُعرض على ESPN+.",
+"post_en": "it. If you like an out-of-town team, you'll want to watch your team, which lets you watch any game you want on Sunday, except",
+"post_ar": "ذلك. إن أحببت فريقًا خارجيًا، فستريد متابعته، وهي تتيح لك مشاهدة كل مباريات الأحد، عدا"
+},
+{
+"id": "ECO01_c070",
+"lec": "ECO01",
+"en": "it. If you like an out-of-town team, you'll want to watch your team, which lets you watch any game you want on Sunday, except the Sunday morning games, where you still have to buy ESPN+.",
+"ar": "ذلك. إن أحببت فريقًا خارجيًا، فستريد متابعته، وهي تتيح لك مشاهدة كل مباريات الأحد، عدا مباريات الصباح، فتلزمك ESPN+ أيضًا.",
+"pre_en": "You've got Sunday morning football from London, which is ESPN+. Then you can do what I did and pony up $350 to buy a Sunday ticket.",
+"pre_ar": "ولديك مباريات صباح الأحد من لندن، التي تُعرض على ESPN+. ثم يمكنك مثلي دفع 350 دولارًا لصنداي تيكت.",
+"post_en": "As I learned much to my chagrin. So it's incredibly expensive to watch football. If you want to see all the football games, it costs you a pretty penny.",
+"post_ar": "كما اكتشفتُ ذلك لشديد أسفي. مكلفٌ جدًا أن تشاهد كرة القدم الأمريكية. مشاهدة كل المباريات تكلفك مبلغًا باهظًا."
+},
+{
+"id": "ECO01_c082",
+"lec": "ECO01",
+"en": "I'm going to go strike a separate deal.",
+"ar": "سأذهب لأبرم صفقة منفصلة.",
+"pre_en": "where basically firms can't undercut each other. Otherwise, firms would say, look, a lot of people want to watch my team.",
+"pre_ar": "يمنع تنافس الشركات سعريًا. وإلا لقالوا: فريقي مطلوب جدًا.",
+"post_en": "Indeed, in 1957, 1957, the Supreme Court, 1957, even before I was born, that's how long ago it was. The Supreme Court ruled that this was anti-competitive and they couldn't do it.",
+"post_ar": "وبالفعل، 1957، 1957، المحكمة العليا، 1957، حتى قبل مولدي، منذ زمن بعيد. قضت المحكمة العليا بأن هذا مناهض للمنافسة وأنه لا يجوز لهم فعله."
+},
+{
+"id": "ECO01_c090",
+"lec": "ECO01",
+"en": "Because Congress stepped in and said, well, we're going to grant them an antitrust exemption.",
+"ar": "لأن الكونغرس تدخّل وقال: حسنًا، سنمنحهم إعفاءً من قوانين مكافحة الاحتكار.",
+"pre_en": "They did, yet it's still done. And the NFL will make $40 billion this year off their collusive cartel. Why?",
+"pre_ar": "لقد قضت بذلك، ومع ذلك لا يزال هذا يُمارَس. وستجني رابطة NFL ‏40 مليار دولار هذا العام من كارتلها التواطئي. لماذا؟",
+"post_en": "We're going to say football is such a national important priority that we're going to actually exempt football from our nation's antitrust laws.",
+"post_ar": "سنقول إن كرة القدم الأمريكية أولوية وطنية حتى إننا سنقوم بإعفائها من قوانين مكافحة الاحتكار في بلادنا."
+},
+{
+"id": "ECO01_c095",
+"lec": "ECO01",
+"en": "They cared more about the football league than actually making football affordable for us to watch.",
+"ar": "لقد اهتموا بدوري كرة القدم أكثر من جعلها ميسورة التكلفة بالنسبة لنا.",
+"pre_en": "So I said last time, in my previous lecture, I'd prove to you that Congress cares more about football than economics.",
+"pre_ar": "لذا قلتُ في محاضرتي السابقة إنني سأثبت لكم أن الكونغرس يهتم بكرة القدم أكثر من اهتمامه بالاقتصاد.",
+"post_en": "So by granting them antitrust exemption, they allowed them to collude.",
+"post_ar": "بمنحهم إعفاءً من مكافحة الاحتكار، سمحوا بتواطئهم."
+},
+{
+"id": "ECO01_c097",
+"lec": "ECO01",
+"en": "So by granting them antitrust exemption, they allowed them to collude.",
+"ar": "بمنحهم إعفاءً من مكافحة الاحتكار، سمحوا بتواطئهم.",
+"pre_en": "about football than economics. They cared more about the football league than actually making football affordable for us to watch.",
+"pre_ar": "بكرة القدم أكثر من اهتمامه بالاقتصاد. لقد اهتموا بدوري كرة القدم أكثر من جعلها ميسورة التكلفة بالنسبة لنا.",
+"post_en": "",
+"post_ar": ""
+},
+{
+"id": "ENG02_c000",
+"lec": "ENG02",
+"en": "I have a quick question. Sorry. Is there a reason why we write the bar for entropy, enthalpy, et cetera, but then we don't write the bar for the mu for the chemical potential?",
+"ar": "لديّ سؤال سريع، عذرًا. هل هناك سبب يجعلنا نكتب الشَّرطة العلوية للإنتروبيا، والإنثالبي، وما إلى ذلك، بينما لا نكتب الشَّرطة العلوية فوق mu في الجهد الكيميائي؟",
+"pre_en": "",
+"pre_ar": "",
+"post_en": "Yeah, Gibbs is special. And the reason, the chemical potential is the partial molar Gibbs free energy. We don't have a special term for partial molar entropy, partial molar volume,",
+"post_ar": "نعم، جيبس حالة خاصة. والسبب أن الجهد الكيميائي هو طاقة جيبس الحرة المولية الجزئية. وليس لدينا مصطلح خاص للإنتروبيا المولية الجزئية، أو للحجم المولي الجزئي،"
+},
+{
+"id": "ENG02_c009",
+"lec": "ENG02",
+"en": "What happens if we're not mixing ideal gases, right?",
+"ar": "ماذا يحدث لو لم نكن نخلط غازات مثالية، صحيح؟",
+"pre_en": "special. Good question. Okay. Thank you. Yeah. Gibbs is special. All right. So what happens what happens if the molecules do interact?",
+"pre_ar": "خاصة. سؤال جيد. حسنًا. شكرًا لك. نعم. جيبس حالة خاصة. حسنًا. إذن ماذا يحدث ماذا يحدث لو كانت الجزيئات تتفاعل فعلًا؟",
+"post_en": "Well, we want to capture the deviation. We want to capture the deviation from the ideal model. And what you're about to see is a very",
+"post_ar": "حسنًا، نريد أن نرصد الانحراف. نريد أن نرصد الانحراف عن النموذج المثالي. وما ستشاهدونه الآن هو أمر"
+},
+{
+"id": "ENG02_c012",
+"lec": "ENG02",
+"en": "And what you're about to see is a very familiar thermal thing, which is more bookkeeping.",
+"ar": "وما ستشاهدونه الآن هو أمر مألوف جدًا في الديناميكا الحرارية، وهو مزيد من ضبط الحسابات.",
+"pre_en": "What happens if we're not mixing ideal gases, right? Well, we want to capture the deviation. We want to capture the deviation from the ideal model.",
+"pre_ar": "ماذا يحدث لو لم نكن نخلط غازات مثالية، صحيح؟ حسنًا، نريد أن نرصد الانحراف. نريد أن نرصد الانحراف عن النموذج المثالي.",
+"post_en": "your pattern recognition might start kicking in soon that this is a thermal thing this is what thermodynamics does we let delta mu equals rt log of a of i i'm going to introduce that in a second",
+"post_ar": "وقد تبدأ قدرتكم على تمييز الأنماط بالعمل قريبًا فتدركون أن هذا من أمور الديناميكا الحرارية، هذا ما تفعله الديناميكا الحرارية: نجعل دلتا mu تساوي RT log لـ a of i، وسأشرح ذلك بعد لحظة،"
+},
+{
+"id": "ENG02_c021",
+"lec": "ENG02",
+"en": "Let me just pull what we know to be the case.",
+"ar": "دعوني أستحضر ما نعرف أنه صحيح.",
+"pre_en": "this to us what is with all these terms if we rewrite delta g of mixing in terms of these these activities and activity coefficients.",
+"pre_ar": "بنا هذا؟ ما قصة كل هذه الحدود؟ إذا أعدنا كتابة دلتا G للخلط بدلالة هذه النشاطيات ومعاملاتها.",
+"post_en": "This is x of i delta mu of i equals product by x of i R T log gamma by x of i.",
+"post_ar": "هذا x of i في دلتا mu of i يساوي حاصل ضرب x of i في RT في log لـ gamma في x of i."
+},
+{
+"id": "ENG02_c022",
+"lec": "ENG02",
+"en": "This is x of i delta mu of i equals product by x of i R T log gamma by x of i.",
+"ar": "هذا x of i في دلتا mu of i يساوي حاصل ضرب x of i في RT في log لـ gamma في x of i.",
+"pre_en": "this to us what is with all these terms if we rewrite delta g of mixing in terms of these these activities and activity coefficients. Let me just pull what we know to be the case.",
+"pre_ar": "بنا هذا؟ ما قصة كل هذه الحدود؟ إذا أعدنا كتابة دلتا G للخلط بدلالة هذه النشاطيات ومعاملاتها. دعوني أستحضر ما نعرف أنه صحيح.",
+"post_en": "And we're going to use the property of the log function. And we're gonna see that this turns into to X of I RT log X of I plus X of I RT log gamma of I.",
+"post_ar": "وسنستخدم خاصية دالة اللوغاريتم. وسنرى أن هذا يتحول إلى X of I RT log X of I زائد X of I RT log gamma of I."
+},
+{
+"id": "ENG02_c025",
+"lec": "ENG02",
+"en": "And we're going to use the property of the log function.",
+"ar": "وسنستخدم خاصية دالة اللوغاريتم.",
+"pre_en": "This is x of i delta mu of i equals product by x of i R T log gamma by x of i.",
+"pre_ar": "هذا x of i في دلتا mu of i يساوي حاصل ضرب x of i في RT في log لـ gamma في x of i.",
+"post_en": "And we're gonna see that this turns into to X of I RT log X of I plus X of I RT log gamma of I.",
+"post_ar": "وسنرى أن هذا يتحول إلى X of I RT log X of I زائد X of I RT log gamma of I."
+},
+{
+"id": "ENG02_c026",
+"lec": "ENG02",
+"en": "And we're gonna see that this turns into to X of I RT log X of I plus X of I RT log gamma of I.",
+"ar": "وسنرى أن هذا يتحول إلى X of I RT log X of I زائد X of I RT log gamma of I.",
+"pre_en": "equals product by x of i R T log gamma by x of i. And we're going to use the property of the log function.",
+"pre_ar": "يساوي حاصل ضرب x of i في RT في log لـ gamma في x of i. وسنستخدم خاصية دالة اللوغاريتم.",
+"post_en": "So the reason why they do this to us is because when we model solutions in this particular way, we have this neat separation",
+"post_ar": "إذن السبب الذي يجعلهم يفعلون بنا هذا هو أننا عندما ننمذج المحاليل بهذه الطريقة تحديدًا، نحصل على هذا الفصل الأنيق"
+},
+{
+"id": "ENG02_c034",
+"lec": "ENG02",
+"en": "And we can see that non-ideal behavior is captured by gamma of I not equal to one.",
+"ar": "ونرى أن السلوك غير المثالي يظهر في أن γ_i لا تساوي واحدًا.",
+"pre_en": "is because when we model solutions in this particular way, we have this neat separation between the ideal case and deviations from ideal. Deviations from ideal.",
+"pre_ar": "هو أننا عندما ننمذج المحاليل بهذه الطريقة تحديدًا، نحصل على هذا الفصل الأنيق بين الحالة المثالية والانحرافات عن المثالية. الانحرافات عن المثالية.",
+"post_en": "So if you have ideal solution, ideal behavior, the activity coefficients of all the components is one. And this thing which we call the activity is just equal to the mole fraction.",
+"post_ar": "فإذا كان لديك محلول مثالي، أي سلوك مثالي، فإن معاملات النشاطية لجميع المكونات تساوي واحدًا. وهذا المقدار الذي نسميه النشاطية يساوي ببساطة الكسر المولي."
+},
+{
+"id": "ENG02_c039",
+"lec": "ENG02",
+"en": "And if the solution does not behave ideally, if it deviates, we just dump that deviation into this term over here.",
+"ar": "أما إذا لم يسلك المحلول سلوكًا مثاليًا، أي إذا انحرف، فإننا ببساطة نضع ذلك الانحراف في هذا الحدّ هنا.",
+"pre_en": "So if you have ideal solution, ideal behavior, the activity coefficients of all the components is one. And this thing which we call the activity is just equal to the mole fraction.",
+"pre_ar": "فإذا كان لديك محلول مثالي، أي سلوك مثالي، فإن معاملات النشاطية لجميع المكونات تساوي واحدًا. وهذا المقدار الذي نسميه النشاطية يساوي ببساطة الكسر المولي.",
+"post_en": "And we say it's captured by these activity coefficients being not equal to one. And we can figure out what they are later.",
+"post_ar": "ونقول إنه يظهر في أن معاملات النشاطية هذه لا تساوي واحدًا. ويمكننا أن نحدد قيمها لاحقًا."
+},
+{
+"id": "ENG02_c041",
+"lec": "ENG02",
+"en": "And we say it's captured by these activity coefficients being not equal to one.",
+"ar": "ونقول إنه يظهر في أن معاملات النشاطية هذه لا تساوي واحدًا.",
+"pre_en": "And if the solution does not behave ideally, if it deviates, we just dump that deviation into this term over here.",
+"pre_ar": "أما إذا لم يسلك المحلول سلوكًا مثاليًا، أي إذا انحرف، فإننا ببساطة نضع ذلك الانحراف في هذا الحدّ هنا.",
+"post_en": "And we can figure out what they are later. later, right?",
+"post_ar": "ويمكننا أن نحدد قيمها لاحقًا. لاحقًا، صح؟"
+},
+{
+"id": "MAT02_c012",
+"lec": "MAT02",
+"en": "Let's look at the undamped case, which is simpler, or undamped spring or undamped anything because it doesn't have that extra term which requires extra calculations.",
+"ar": "لننظر في الحالة غير المخمَّدة، فهي أبسط، أو النابض غير المخمَّد أو أي شيء غير مخمَّد، لأنها لا تحتوي على ذلك الحد الإضافي الذي يتطلب حسابات إضافية.",
+"pre_en": "which I don't want to do since you won't learn a lot from them anyway. I think you'll find you've had enough calculation by the time Friday morning rolls around.",
+"pre_ar": "ولا أريد ذلك، لأنكم لن تتعلموا منها الكثير على أي حال. أظنكم ستجدون أنكم أخذتم ما يكفي من الحسابات بحلول صباح يوم الجمعة.",
+"post_en": "So, I'll follow the book now and some of the notes and the visuals and call the dependent variable, I'm going to call x",
+"post_ar": "لذلك سأتبع الآن الكتاب وبعض الملاحظات و المواد المرئية، وسأسمي المتغير التابع x"
+},
+{
+"id": "MAT02_c027",
+"lec": "MAT02",
+"en": "So, all our work has been this past couple of weeks in how you find this particular solution. How do you find a particular Now, the case in which we know what to do is, so we can find our particular solution.",
+"ar": "ولذلك، كان كل عملنا خلال الأسبوعين الماضيين حول كيفية إيجاد هذا الحل الخاص. كيف نجد حلًا خاصًا والآن، الحالة التي نعرف فيها ما يجب فعله هي، بحيث نستطيع إيجاد الحل الخاص.",
+"pre_en": "because we already know how from that to get the general solution by adding the solution to the reduced equation, the associated homogeneous equation.",
+"pre_ar": "لأننا نعرف من قبل كيف نحصل منه على الحل العام بإضافة حل المعادلة المختزلة، أي المعادلة المتجانسة المرافقة.",
+"post_en": "Let's call that x of p. We could find x of p if the right-hand side is cosine omega, well, in general,",
+"post_ar": "لنسمِّه x_p. ونستطيع إيجاد x_p إذا كان الطرف الأيمن جيب تمام ω، أو بشكل عام،"
+},
+{
+"id": "MAT02_c031",
+"lec": "MAT02",
+"en": "Let's call that x of p. We could find x of p if the right-hand side is cosine omega, well, in general, an exponential. But, since we're not going to use complex exponentials today, all these things are real.",
+"ar": "لنسمِّه x_p. ونستطيع إيجاد x_p إذا كان الطرف الأيمن جيب تمام ω، أو بشكل عام، دالة أسية. لكن بما أننا لن نستخدم الأسيات المركبة اليوم، فكل هذه الأشياء حقيقية.",
+"pre_en": "find this particular solution. How do you find a particular Now, the case in which we know what to do is, so we can find our particular solution.",
+"pre_ar": "إيجاد هذا الحل الخاص. كيف نجد حلًا خاصًا والآن، الحالة التي نعرف فيها ما يجب فعله هي، بحيث نستطيع إيجاد الحل الخاص.",
+"post_en": "and I'd like to keep them real, if it's either cosine omega t or sine omega t or some multiple of that by linearity is",
+"post_ar": "وأودّ أن تبقى حقيقية، فإذا كان الطرف الأيمن جيب تمام ωt أو جيب ωt أو أي مضاعف لهما، وهذا بحكم الخطية"
+},
+{
+"id": "MAT02_c035",
+"lec": "MAT02",
+"en": "and I'd like to keep them real, if it's either cosine omega t or sine omega t or some multiple of that by linearity is just as good, we already know how to find the thing and to find the particular solution.",
+"ar": "وأودّ أن تبقى حقيقية، فإذا كان الطرف الأيمن جيب تمام ωt أو جيب ωt أو أي مضاعف لهما، وهذا بحكم الخطية جيد بالقدر نفسه، فنحن نعرف مسبقًا كيف نجد ذلك وكيف نجد الحل الخاص.",
+"pre_en": "right-hand side is cosine omega, well, in general, an exponential. But, since we're not going to use complex exponentials today, all these things are real.",
+"pre_ar": "الطرف الأيمن جيب تمام ω، أو بشكل عام، دالة أسية. لكن بما أننا لن نستخدم الأسيات المركبة اليوم، فكل هذه الأشياء حقيقية.",
+"post_en": "So, the procedure is use complex exponentials and that magic formula I gave you. But right now, to save a little time, since I already did that in the",
+"post_ar": "إذن الطريقة هي أن نستخدم الأسيات المركبة وتلك الصيغة السحرية التي أعطيتكم إياها. لكن الآن، توفيرًا للوقت، إذ فعلت ذلك سابقًا في"
+},
+{
+"id": "MAT02_c039",
+"lec": "MAT02",
+"en": "So, the procedure is use complex exponentials and that magic formula I gave you. But right now, to save a little time, since I already did that in the lecture on resonance, I solved it explicitly.",
+"ar": "إذن الطريقة هي أن نستخدم الأسيات المركبة وتلك الصيغة السحرية التي أعطيتكم إياها. لكن الآن، توفيرًا للوقت، إذ فعلت ذلك سابقًا في المحاضرة عن الرنين، حيث حللتها صراحةً،",
+"pre_en": "or sine omega t or some multiple of that by linearity is just as good, we already know how to find the thing and to find the particular solution.",
+"pre_ar": "أو جيب ωt أو أي مضاعف لهما، وهذا بحكم الخطية جيد بالقدر نفسه، فنحن نعرف مسبقًا كيف نجد ذلك وكيف نجد الحل الخاص.",
+"post_en": "And, you had adequate practice, I think, in the problem sets. Let's simply write down the answer that comes out of that.",
+"post_ar": "وقد تدربتم عليها بما يكفي في مجموعات المسائل على ما أظن، فلنكتب ببساطة الجواب الناتج عن ذلك."
+},
+{
+"id": "MAT02_c043",
+"lec": "MAT02",
+"en": "And, you had adequate practice, I think, in the problem sets.",
+"ar": "وقد تدربتم عليها بما يكفي في مجموعات المسائل على ما أظن،",
+"pre_en": "magic formula I gave you. But right now, to save a little time, since I already did that in the lecture on resonance, I solved it explicitly.",
+"pre_ar": "الصيغة السحرية التي أعطيتكم إياها. لكن الآن، توفيرًا للوقت، إذ فعلت ذلك سابقًا في المحاضرة عن الرنين، حيث حللتها صراحةً،",
+"post_en": "Let's simply write down the answer that comes out of that. The answer for the particular solution is cosine omega t or",
+"post_ar": "فلنكتب ببساطة الجواب الناتج عن ذلك. الحل الخاص هو جيب تمام ωt أو"
+},
+{
+"id": "MAT02_c044",
+"lec": "MAT02",
+"en": "Let's simply write down the answer that comes out of that.",
+"ar": "فلنكتب ببساطة الجواب الناتج عن ذلك.",
+"pre_en": "to save a little time, since I already did that in the lecture on resonance, I solved it explicitly. And, you had adequate practice, I think, in the problem sets.",
+"pre_ar": "توفيرًا للوقت، إذ فعلت ذلك سابقًا في المحاضرة عن الرنين، حيث حللتها صراحةً، وقد تدربتم عليها بما يكفي في مجموعات المسائل على ما أظن،",
+"post_en": "The answer for the particular solution is cosine omega t or sine omega t. That's the top. And, it's over a constant. And, the constant is omega",
+"post_ar": "الحل الخاص هو جيب تمام ωt أو جيب ωt. هذا هو البسط. وهو مقسوم على ثابت. وهذا الثابت هو ω"
+},
+{
+"id": "MAT02_c045",
+"lec": "MAT02",
+"en": "The answer for the particular solution is cosine omega t or sine omega t. That's the top.",
+"ar": "الحل الخاص هو جيب تمام ωt أو جيب ωt. هذا هو البسط.",
+"pre_en": "And, you had adequate practice, I think, in the problem sets. Let's simply write down the answer that comes out of that.",
+"pre_ar": "وقد تدربتم عليها بما يكفي في مجموعات المسائل على ما أظن، فلنكتب ببساطة الجواب الناتج عن ذلك.",
+"post_en": "And, it's over a constant. And, the constant is omega nought squared. That's the natural frequency which comes from the system, minus the imposed frequency,",
+"post_ar": "وهو مقسوم على ثابت. وهذا الثابت هو ω صفر تربيع، وهو التردد الطبيعي الآتي من النظام، ناقص التردد المفروض،"
+},
+{
+"id": "MAT02_c052",
+"lec": "MAT02",
+"en": "You understand the notation. It is cosine this over that or sine, depending on whether you started driving it with cosine or sine. This is from the lecture, if you like, from lecture on resonance.",
+"ar": "أنتم تفهمون الترميز. إنه جيب تمام هذا مقسومًا على ذاك أو جيب، بحسب ما إذا بدأتم بدفعه بجيب تمام أو بجيب. هذا من المحاضرة، إن شئتم، من المحاضرة عن الرنين.",
+"pre_en": "which comes from the system, minus the imposed frequency, the driving frequency that the system, the spring or whatever it is, undamped spring, is being driven with.",
+"pre_ar": "الآتي من النظام، ناقص التردد المفروض، أي التردد الدافع الذي يُدفَع به النظام، النابض أو أيًّا كان، أي النابض غير المخمَّد.",
+"post_en": "But, again, I hope by now it is a familiar fact. Let me remind you what this had to do with resonance. Then the observation was that",
+"post_ar": "لكن مرة أخرى، آمل أنها صارت الآن حقيقة مألوفة لكم. دعوني أذكّركم بعلاقة هذا بالرنين. كانت الملاحظة حينها أنه"
+},
+{
+"id": "MAT02_c067",
+"lec": "MAT02",
+"en": "So, in general, I'll keep using the notation f of t even though I sort of used it for that.",
+"ar": "إذن، بشكل عام، سأستمر في استخدام الرمز f (t) مع أنني استخدمته نوعًا ما لتلك الدالة.",
+"pre_en": "resonance. OK, now what I would like to do formula is to finding out what happens for a general f of t, or, in particular, this one.",
+"pre_ar": "الرنين. حسنًا، ما أريد فعله الآن بهذه الصيغة هو أن نعرف ما يحدث لدالة f(t) عامة، أو لهذه الدالة بالتحديد.",
+"post_en": "But, in general, what's the situation? If,",
+"post_ar": "لكن، بشكل عام، ما الوضع؟ إذا،"
+},
+{
+"id": "MAT03_c002",
+"lec": "MAT03",
+"en": "But if sigma is a known, we have sigma hat squared as an estimator, right?",
+"ar": "لكن إذا كانت σ مجهولة، فلدينا σ̂² مقدِّرًا لها، أليس كذلك؟",
+"pre_en": "When I'm going to have to plug in some numbers, I'm going to be stuck.",
+"pre_ar": "عندما أضطر إلى التعويض ببعض الأعداد، سأقع في مأزق.",
+"post_en": "Let me write sigma squared here. So in particular, beta hat divided by sigma hat squared times rare root gamma j",
+"post_ar": "دعوني أكتب σ² هنا. إذن، بشكل خاص، β̂ مقسومةً على σ̂² مضروبةً في الجذر التربيعي لـ γ_j"
+},
+{
+"id": "MAT03_c005",
+"lec": "MAT03",
+"en": "So in particular, beta hat divided by sigma hat squared times rare root gamma j is something I can compute, right?",
+"ar": "إذن، بشكل خاص، β̂ مقسومةً على σ̂² مضروبةً في الجذر التربيعي لـ γ_j هي قابلة للحساب، صحيح؟",
+"pre_en": "But if sigma is a known, we have sigma hat squared as an estimator, right? Let me write sigma squared here.",
+"pre_ar": "لكن إذا كانت σ مجهولة، فلدينا σ̂² مقدِّرًا لها، أليس كذلك؟ دعوني أكتب σ² هنا.",
+"post_en": "Sorry, that's beta hat j, right? Right? I can compute that thing. Agreed? Now I have sigma hat j. What I need to do is to be able to compute",
+"post_ar": "عذرًا، بل β̂_j صحيح؟ أستطيع حساب هذا الشيء. متفقون؟ الآن لديّ σ̂_j. وما أحتاجه هو حساب"
+},
+{
+"id": "MAT03_c013",
+"lec": "MAT03",
+"en": "What I need to do is to be able to compute the distribution of this thing.",
+"ar": "وما أحتاجه هو حساب توزيع هذا الشيء.",
+"pre_en": "is something I can compute, right? Sorry, that's beta hat j, right? Right? I can compute that thing. Agreed? Now I have sigma hat j.",
+"pre_ar": "هي قابلة للحساب، صحيح؟ عذرًا، بل β̂_j صحيح؟ أستطيع حساب هذا الشيء. متفقون؟ الآن لديّ σ̂_j.",
+"post_en": "So I know the distribution of beta hat j over square root of gamma j. That's some Gaussian 0, 1.",
+"post_ar": "أنا أعرف توزيع β̂_j على الجذر التربيعي لـ γ_j. إنه توزيع غاوسي (0, 1)."
+},
+{
+"id": "MAT03_c026",
+"lec": "MAT03",
+"en": "That was part of your homework, where some of you were confused by the fact that if you're You're independent of some big thing.",
+"ar": "كان هذا جزءًا من واجبكم المنزلي، وقد التبس على بعضكم أنه إذا كنت مستقلًا عن شيء كبير،",
+"pre_en": "and that it's actually independent of beta hat j. It's independent of beta hat, so it's independent of each of its coordinates.",
+"pre_ar": "وأنه في الواقع مستقل عن β̂_j. إنه مستقل عن β̂، إذن عن كل إحداثية منها.",
+"post_en": "You're independent of all the smaller components of this big thing. That's basically what you need to know. And so now I can just write this as this is beta hat j divided",
+"post_ar": "مستقل عن كل المركبات الأصغر لهذا الكل. هذا أساسًا ما تحتاجون إلى معرفته. والآن يمكنني ببساطة أن أكتب هذا على أنه β̂j مقسومًا"
+},
+{
+"id": "MAT03_c032",
+"lec": "MAT03",
+"en": "And so now I can just write this as this is beta hat j divided by, so now I want to make this guy appear.",
+"ar": "والآن يمكنني ببساطة أن أكتب هذا على أنه β̂j مقسومًا على، إذن أريد الآن أن أُظهر هذا المقدار.",
+"pre_en": "You're independent of some big thing. You're independent of all the smaller components of this big thing. That's basically what you need to know.",
+"pre_ar": "مستقلًا عن شيء كبير، مستقل عن كل المركبات الأصغر لهذا الكل. هذا أساسًا ما تحتاجون إلى معرفته.",
+"post_en": "So it's beta hat j sigma squared over sigma squared, sigma hat squared over sigma squared times n minus p",
+"post_ar": "إذن هو β̂j، σ² على σ²، σ̂² على σ² مضروبًا في n ناقص p"
+},
+{
+"id": "MAT03_c034",
+"lec": "MAT03",
+"en": "So it's beta hat j sigma squared over sigma squared, sigma hat squared over sigma squared times n minus p p divided by square root gamma j.",
+"ar": "إذن هو β̂j، σ² على σ²، σ̂² على σ² مضروبًا في n ناقص p p مقسومًا على الجذر التربيعي لـ γj.",
+"pre_en": "And so now I can just write this as this is beta hat j divided by, so now I want to make this guy appear.",
+"pre_ar": "والآن يمكنني ببساطة أن أكتب هذا على أنه β̂j مقسومًا على، إذن أريد الآن أن أُظهر هذا المقدار.",
+"post_en": "So that's what I want to see, right? Yeah. Yeah, so I write this. I decide to write this. I could have put a Mickey Mouse here.",
+"post_ar": "إذن هذا ما أريد أن أراه، صحيح؟ نعم. نعم، إذن أكتب هذا. أقرر أن أكتب هذا. كان بإمكاني أن أضع ميكي ماوس هنا."
+},
+{
+"id": "MAT03_c047",
+"lec": "MAT03",
+"en": "Because if you don't know what sigma is, sorry, that's not sigma.",
+"ar": "لأنه إذا كنتم لا تعرفون قيمة σ، عذرًا، ليس σ.",
+"pre_en": "OK, so no. Let, OK, so I take this guy, and now I'm going to rewrite it as something I want.",
+"pre_ar": "حسنًا، إذن لا. لنفرض، حسنًا، إذن آخذ هذا المقدار، والآن سأعيد كتابته بالشكل الذي أريده.",
+"post_en": "You mean the square? Yeah. Oh, thank you. Yes, that's correct. OK, so you don't know what sigma is. You replace it by sigma hat.",
+"post_ar": "تقصد المربع؟ نعم. آه، شكرًا لك. نعم، هذا صحيح. إذن لا تعرفون قيمة σ. فتضعون σ̂."
+},
+{
+"id": "MAT03_c069",
+"lec": "MAT03",
+"en": "And to be able to get this guy, what I need is sigma over sigma hat square root.",
+"ar": "ولكي أحصل على هذا المقدار، فما أحتاجه هو الجذر التربيعي لـ sigma على sigma hat.",
+"pre_en": "And now I have that. Sorry, I should not write it like that. It's not what I want. What I want is this.",
+"pre_ar": "والآن حصلت على ذلك. عذرًا، لا ينبغي أن أكتبه هكذا. ليس هذا ما أريده. ما أريده هو هذا.",
+"post_en": "And then I need to have to make this thing show up, right? So I need to have this n minus p show up on the denominator.",
+"post_ar": "ثم أحتاج أن أُظهر هذا الشيء، صحيح؟ إذن أحتاج أن يظهر هذا n − p في المقام."
+},
+{
+"id": "MAT03_c071",
+"lec": "MAT03",
+"en": "And then I need to have to make this thing show up, right?",
+"ar": "ثم أحتاج أن أُظهر هذا الشيء، صحيح؟",
+"pre_en": "What I want is this. And to be able to get this guy, what I need is sigma over sigma hat square root.",
+"pre_ar": "ما أريده هو هذا. ولكي أحصل على هذا المقدار، فما أحتاجه هو الجذر التربيعي لـ sigma على sigma hat.",
+"post_en": "So I need to have this n minus p show up on the denominator. So to be able to get it, I need to multiply the entire thing",
+"post_ar": "إذن أحتاج أن يظهر هذا n − p في المقام. ولكي أحصل عليه، أحتاج أن أضرب المقدار كله"
+},
+{
+"id": "MAT03_c077",
+"lec": "MAT03",
+"en": "But now this whole thing here, this is actually of the form beta hat j divided by sigma over square root gamma j, j, and then divided by square root of sigma hat squared over sigma squared.",
+"ar": "لكن الآن هذا المقدار كله هنا، هذا هو في الواقع على الصورة beta hat j مقسومًا على sigma على الجذر التربيعي لـ gamma j، j، ثم مقسومًا على الجذر التربيعي لـ sigma hat تربيع على sigma تربيع.",
+"pre_en": "by square root of n minus p. So this is just a tautology. I just squeezed in what I wanted.",
+"pre_ar": "في الجذر التربيعي لـ n − p. إذن هذا مجرد تحصيل حاصل. كل ما فعلته أنني أدخلت ما أريده.",
+"post_en": "No, I don't want to divide it by square root n minus p. And now it's times n minus p divided by n minus p.",
+"post_ar": "لا، لا أريد قسمته على جذر n − p. والآن هو مضروب في n − p ومقسوم على n − p."
+},
+{
+"id": "MAT04_c009",
+"lec": "MAT04",
+"en": "The terms are decreasing by a factor of x, increasing by 1 in terms of the coefficient every time.",
+"ar": "فالحدود تتناقص بعامل x، والمعامل يزداد بمقدار 1 في كل مرة.",
+"pre_en": "In other words, we're adding up x plus 2x squared plus 3x cubed and so forth up to nx to the n. That's a little more complicated.",
+"pre_ar": "أي أننا نجمع x زائد 2x² زائد 3x³ وهكذا حتى nxⁿ. هذا أكثر تعقيدًا بعض الشيء.",
+"post_en": "A little trickier. So say we wanted to get a closed form expression for that. There's several ways we can do it.",
+"post_ar": "إنه أصعب قليلًا. لنفترض إذن أننا نريد صيغة مغلقة لهذا المجموع. هناك عدة طرق لفعل ذلك."
+},
+{
+"id": "MAT04_c012",
+"lec": "MAT04",
+"en": "So say we wanted to get a closed form expression for that.",
+"ar": "لنفترض إذن أننا نريد صيغة مغلقة لهذا المجموع.",
+"pre_en": "The terms are decreasing by a factor of x, increasing by 1 in terms of the coefficient every time. A little trickier.",
+"pre_ar": "فالحدود تتناقص بعامل x، والمعامل يزداد بمقدار 1 في كل مرة. إنه أصعب قليلًا.",
+"post_en": "There's several ways we can do it. The first would be to try to use perturbation, the perturbation method. So let's try that.",
+"post_ar": "هناك عدة طرق لفعل ذلك. الأولى أن نحاول استخدام الاضطراب، أي طريقة اضطراب. فلنجرّبها إذن."
+},
+{
+"id": "MAT04_c014",
+"lec": "MAT04",
+"en": "The first would be to try to use perturbation, the perturbation method.",
+"ar": "الأولى أن نحاول استخدام الاضطراب، أي طريقة اضطراب.",
+"pre_en": "A little trickier. So say we wanted to get a closed form expression for that. There's several ways we can do it.",
+"pre_ar": "إنه أصعب قليلًا. لنفترض إذن أننا نريد صيغة مغلقة لهذا المجموع. هناك عدة طرق لفعل ذلك.",
+"post_en": "So let's try that. So we write s equals x plus 2x squared plus 3x cubed plus nx to the n.",
+"post_ar": "فلنجرّبها إذن. نكتب s يساوي x زائد 2x² زائد 3x³ زائد nxⁿ."
+},
+{
+"id": "MAT04_c025",
+"lec": "MAT04",
+"en": "x plus x squared plus x cubed plus x to the n minus nx to the n plus 1.",
+"ar": "x زائد x² زائد x³ زائد xⁿ ناقص n x أُس n زائد 1.",
+"pre_en": "And then I subtract to try to get all the cancellation. So when I do that, I get 1 minus x times s. It didn't quite cancel everything.",
+"pre_ar": "ثم أطرح لأحاول حذف كل الحدود. وعندما أفعل ذلك، أحصل على (1 ناقص x) مضروبًا في s. لم يُحذف كل شيء تمامًا.",
+"post_en": "one. Ah, it didn't quite work. Anybody see a way that I can fix this up? What about this piece?",
+"post_ar": "واحد. آه، لم ينجح الأمر تمامًا. هل يرى أحدكم طريقة لإصلاح هذا؟ وماذا عن هذا الجزء؟"
+},
+{
+"id": "MAT04_c041",
+"lec": "MAT04",
+"en": "This equals 1 minus x to the n over 1 minus x minus the 1, because I'm missing the 1 here.",
+"ar": "هذا يساوي 1 ناقص x أس n على 1 ناقص x، ناقص الواحد، لغياب الواحد هنا.",
+"pre_en": "Yeah? That's a geometric series. That's a geometric series. We just got the formula for it. So that's easy. Easy.",
+"pre_ar": "نعم؟ هذه متسلسلة هندسية. هذه متسلسلة هندسية. وقد حصلنا للتوّ على صيغتها. إذن هذا سهل. سهل.",
+"post_en": "So we can rewrite this whole thing over here. Oops, yikes. What's that? Yes, it would. That's right. I've got to add 1 to there.",
+"post_ar": "إذن يمكننا أن نعيد كتابة هذا كلّه هنا. عفوًا، يا للهول. ماذا قلت؟ نعم، هذا صحيح. أصبت. يجب أن أضيف 1 هناك."
+},
+{
+"id": "MAT04_c043",
+"lec": "MAT04",
+"en": "So we can rewrite this whole thing over here.",
+"ar": "إذن يمكننا أن نعيد كتابة هذا كلّه هنا.",
+"pre_en": "This equals 1 minus x to the n over 1 minus x minus the 1, because I'm missing the 1 here.",
+"pre_ar": "هذا يساوي 1 ناقص x أس n على 1 ناقص x، ناقص الواحد، لغياب الواحد هنا.",
+"post_en": "Oops, yikes. What's that? Yes, it would. That's right. I've got to add 1 to there. OK, so that's good.",
+"post_ar": "عفوًا، يا للهول. ماذا قلت؟ نعم، هذا صحيح. أصبت. يجب أن أضيف 1 هناك. حسنًا، هذا جيد."
+},
+{
+"id": "MAT04_c051",
+"lec": "MAT04",
+"en": "So that says that 1 minus x times s equals 1 minus x to the n plus 1 over 1 minus x minus 1.",
+"ar": "إذن هذا يعني أن 1 ناقص x مضروبًا في s يساوي 1 ناقص x أس n زائد 1، على 1 ناقص x، ناقص 1.",
+"pre_en": "Oops, yikes. What's that? Yes, it would. That's right. I've got to add 1 to there. OK, so that's good. Good.",
+"pre_ar": "عفوًا، يا للهول. ماذا قلت؟ نعم، هذا صحيح. أصبت. يجب أن أضيف 1 هناك. حسنًا، هذا جيد. جيد.",
+"post_en": "And then I've got to remember to subtract that term, too. Minus n, x to the n plus 1. That means now I just divide through,",
+"post_ar": "ثم يجب ألّا أنسى أن أطرح ذلك الحدّ أيضًا. ناقص n في x أس n زائد 1. والآن ما عليّ إلا أن أقسم الطرفين،"
+},
+{
+"id": "MAT04_c054",
+"lec": "MAT04",
+"en": "Minus n, x to the n plus 1.",
+"ar": "ناقص n في x أس n زائد 1.",
+"pre_en": "equals 1 minus x to the n plus 1 over 1 minus x minus 1. And then I've got to remember to subtract that term, too.",
+"pre_ar": "يساوي 1 ناقص x أس n زائد 1، على 1 ناقص x، ناقص 1. ثم يجب ألّا أنسى أن أطرح ذلك الحدّ أيضًا.",
+"post_en": "That means now I just divide through, and I simplify, divide through by 1 minus x and simplify, and I get the following formula.",
+"post_ar": "والآن ما عليّ إلا أن أقسم الطرفين، وأبسّط، أي أقسم الطرفين على 1 ناقص x وأبسّط، فأجد هذه الصيغة."
+},
+{
+"id": "MAT04_c055",
+"lec": "MAT04",
+"en": "That means now I just divide through, and I simplify, divide through by 1 minus x and simplify, and I get the following formula.",
+"ar": "والآن ما عليّ إلا أن أقسم الطرفين، وأبسّط، أي أقسم الطرفين على 1 ناقص x وأبسّط، فأجد هذه الصيغة.",
+"pre_en": "equals 1 minus x to the n plus 1 over 1 minus x minus 1. And then I've got to remember to subtract that term, too. Minus n, x to the n plus 1.",
+"pre_ar": "يساوي 1 ناقص x أس n زائد 1، على 1 ناقص x، ناقص 1. ثم يجب ألّا أنسى أن أطرح ذلك الحدّ أيضًا. ناقص n في x أس n زائد 1.",
+"post_en": "I won't go through all the details, but it's not hard. Let's see if I got that right. Yeah, that looks right.",
+"post_ar": "لن أدخل في كل التفاصيل، لكن الأمر ليس صعبًا. لنرَ هل كتبته صحيحًا. نعم، يبدو هذا صحيحًا."
+},
+{
+"id": "MAT04_c071",
+"lec": "MAT04",
+"en": "So for x not equal to 1, we already know.",
+"ar": "إذن، عند x لا يساوي 1، نعلم مسبقًا أن:",
+"pre_en": "This method is called the derivative method. And the idea is to start with the geometric series, which it's close to, and then take a derivative.",
+"pre_ar": "تُسمّى هذه الطريقة طريقة الاشتقاق. والفكرة أن نبدأ بالمتسلسلة الهندسية، وهي قريبة من هذا المجموع، ثم نأخذ المشتقة.",
+"post_en": "",
+"post_ar": ""
+},
+{
+"id": "MAT05_c021",
+"lec": "MAT05",
+"en": "x. x is the one that's missing. So how am I going to get x? So x, well, I'm going to start it off with zero point, and then I'm going to fill out the rest of the places.",
+"ar": "x. العدد x هو المفقود. فكيف سأحصل على x؟ حسنًا، سأبدأ x بصفرٍ فاصلة، ثم أملأ بقية المنازل.",
+"pre_en": "and show you that there's that number. It's missing from the list. So here, it's going to be a number x.",
+"pre_ar": "وأبيّن لكم أن هذا العدد موجود. لكنه غير موجود في القائمة. إذن هنا، سيكون عددًا x.",
+"post_en": "And how am I going to get those places? I'm going to look at the table here. So I'm going",
+"post_ar": "وكيف سأحصل على تلك المنازل؟ سأنظر إلى الجدول هنا. إذن سأنظر"
+},
+{
+"id": "MAT05_c033",
+"lec": "MAT05",
+"en": "And for the second digit of x, I'm going to use something which is anything besides 4, 5.",
+"ar": "أما الرقم الثاني من x، فسأضع فيه أي رقم عدا 4، وليكن 5.",
+"pre_en": "keep saying that. I'm going to look at the second digit of the second number, which is is a 4 after the decimal point. There it is.",
+"pre_ar": "أكرر ذلك. سأنظر إلى الرقم الثاني من العدد الثاني، وهو 4 بعد الفاصلة العشرية. ها هو.",
+"post_en": "I have some flexibility here. I could have used 6. I could have used 7. For those of you who have seen this before, who",
+"post_ar": "لديّ بعض المرونة هنا. أمكنني استخدام 6. أو أن أستخدم 7. ولمن رأى هذا من قبل منكم، ممن"
+},
+{
+"id": "MAT05_c047",
+"lec": "MAT05",
+"en": "And then the argument is just going to work fine, OK?",
+"ar": "وعندها سينجح البرهان تمامًا، حسنًا؟",
+"pre_en": "But since I have some flexibility, I'm going to avoid 0's and 9's. Probably just 9's is all I really need.",
+"pre_ar": "ولكن بما أن لديّ بعض المرونة، فسأتجنب الأصفار والتسعات. وربما يكفي تجنب التسعات.",
+"post_en": "So the next digit is a 0. The third digit of the third number is a 0. The third digit of x is going to be anything except for 0,",
+"post_ar": "إذن الرقم التالي هو 0. الرقم الثالث من العدد الثالث هو 0. والرقم الثالث من x سيكون أي رقم عدا 0،"
+},
+{
+"id": "MAT05_c050",
+"lec": "MAT05",
+"en": "The third digit of x is going to be anything except for 0, be a 1.",
+"ar": "والرقم الثالث من x سيكون أي رقم عدا 0، وليكن 1.",
+"pre_en": "And then the argument is just going to work fine, OK? So the next digit is a 0. The third digit of the third number is a 0.",
+"pre_ar": "وعندها سينجح البرهان تمامًا، حسنًا؟ إذن الرقم التالي هو 0. الرقم الثالث من العدد الثالث هو 0.",
+"post_en": "Then I have a 2 here, anything except a 2, 6. Then a 5, anything except a 5, a 1.",
+"post_ar": "ثم لديّ 2 هنا، أي رقم عدا 2، وليكن 6. ثم 5، أي رقم عدا 5، وليكن 1."
+},
+{
+"id": "MAT05_c052",
+"lec": "MAT05",
+"en": "Then I have a 2 here, anything except a 2, 6.",
+"ar": "ثم لديّ 2 هنا، أي رقم عدا 2، وليكن 6.",
+"pre_en": "The third digit of the third number is a 0. The third digit of x is going to be anything except for 0, be a 1.",
+"pre_ar": "الرقم الثالث من العدد الثالث هو 0. والرقم الثالث من x سيكون أي رقم عدا 0، وليكن 1.",
+"post_en": "Then a 5, anything except a 5, a 1. A 9, anything except a 9, an 8, and so on, an 8.",
+"post_ar": "ثم 5، أي رقم عدا 5، وليكن 1. ثم 9، أي رقم عدا 9، وليكن 8، وهكذا، 8."
+},
+{
+"id": "MAT05_c053",
+"lec": "MAT05",
+"en": "Then a 5, anything except a 5, a 1.",
+"ar": "ثم 5، أي رقم عدا 5، وليكن 1.",
+"pre_en": "The third digit of x is going to be anything except for 0, be a 1. Then I have a 2 here, anything except a 2, 6.",
+"pre_ar": "والرقم الثالث من x سيكون أي رقم عدا 0، وليكن 1. ثم لديّ 2 هنا، أي رقم عدا 2، وليكن 6.",
+"post_en": "A 9, anything except a 9, an 8, and so on, an 8. There's a 2 and dot, dot, dot.",
+"post_ar": "ثم 9، أي رقم عدا 9، وليكن 8، وهكذا، 8. هنا 2، ثم نقطة، نقطة، نقطة."
+},
+{
+"id": "MAT05_c057",
+"lec": "MAT05",
+"en": "And I'm going to say, you missed that number, whatever it is.",
+"ar": "ثم سأقول: لقد فاتك هذا العدد، أيًّا كان.",
+"pre_en": "A 9, anything except a 9, an 8, and so on, an 8. There's a 2 and dot, dot, dot. I'm just going to keep doing that.",
+"pre_ar": "ثم 9، أي رقم عدا 9، وليكن 8، وهكذا، 8. هنا 2، ثم نقطة، نقطة، نقطة. وسأستمر في ذلك فحسب.",
+"post_en": "But that number, that's a number. number. After I'm all done, it's going to be the decimal representation of something.",
+"post_ar": "لكن هذا العدد هو فعلًا عدد. وعندما أنتهي تمامًا، سيكون التمثيلَ العشريَّ لعددٍ ما."
+},
+{
+"id": "MAT05_c060",
+"lec": "MAT05",
+"en": "After I'm all done, it's going to be the decimal representation of something.",
+"ar": "وعندما أنتهي تمامًا، سيكون التمثيلَ العشريَّ لعددٍ ما.",
+"pre_en": "I'm just going to keep doing that. And I'm going to say, you missed that number, whatever it is. But that number, that's a number. number.",
+"pre_ar": "وسأستمر في ذلك فحسب. ثم سأقول: لقد فاتك هذا العدد، أيًّا كان. لكن هذا العدد هو فعلًا عدد.",
+"post_en": "And that number, I claim, is absent from the table. And you might say, well, it's really there. It's just on the 23rd row.",
+"post_ar": "وأنا أقول إن هذا العدد غير موجود في الجدول. وقد تقولون: لا، إنه موجود فعلًا. كل ما في الأمر أنه في الصف الثالث والعشرين."
+},
+{
+"id": "MAT05_c062",
+"lec": "MAT05",
+"en": "And that number, I claim, is absent from the table.",
+"ar": "وأنا أقول إن هذا العدد غير موجود في الجدول.",
+"pre_en": "But that number, that's a number. number. After I'm all done, it's going to be the decimal representation of something.",
+"pre_ar": "لكن هذا العدد هو فعلًا عدد. وعندما أنتهي تمامًا، سيكون التمثيلَ العشريَّ لعددٍ ما.",
+"post_en": "And you might say, well, it's really there. It's just on the 23rd row. You just didn't get to it in your slide.",
+"post_ar": "وقد تقولون: لا، إنه موجود فعلًا. كل ما في الأمر أنه في الصف الثالث والعشرين. لكنك لم تصل إليه في شريحتك."
+},
+{
+"id": "MAT05_c063",
+"lec": "MAT05",
+"en": "And you might say, well, it's really there.",
+"ar": "وقد تقولون: لا، إنه موجود فعلًا.",
+"pre_en": "After I'm all done, it's going to be the decimal representation of something. And that number, I claim, is absent from the table.",
+"pre_ar": "وعندما أنتهي تمامًا، سيكون التمثيلَ العشريَّ لعددٍ ما. وأنا أقول إن هذا العدد غير موجود في الجدول.",
+"post_en": "It's just on the 23rd row. You just didn't get to it in your slide. But it's there. Well, I'm going to say I know it's not in the 23rd row",
+"post_ar": "كل ما في الأمر أنه في الصف الثالث والعشرين. لكنك لم تصل إليه في شريحتك. لكنه موجود. حسنًا، سأقول: أعلم أنه ليس في الصف الثالث والعشرين"
+},
+{
+"id": "PHY03_c002",
+"lec": "PHY03",
+"en": "And then plus, from here we have the partial of x with respect to phi.",
+"ar": "ثم زائد، ومن هنا لدينا المشتقة الجزئية لـ x بالنسبة إلى φ.",
+"pre_en": "The sine theta turns into cosine theta. So the first term becomes r cosine theta cosine phi d theta.",
+"pre_ar": "جيب θ يتحوّل إلى جيب تمام θ. إذن يصبح الحدّ الأول r جيب تمام θ جيب تمام φ dθ.",
+"post_en": "We just differentiate this expression with respect to phi. The derivative of cosine phi is minus sine phi. So the plus sign becomes a minus sign.",
+"post_ar": "نفاضل هذا التعبير بالنسبة إلى φ فقط. مشتقة جيب تمام φ هي سالب جيب φ. لذا تصبح إشارة الزائد إشارة ناقص."
+},
+{
+"id": "PHY03_c013",
+"lec": "PHY03",
+"en": "That's where we're starting, although in the end and we want to forget that Euclidean space.",
+"ar": "فمن هنا نبدأ، مع أننا في النهاية نريد أن ننسى هذا الفضاء الإقليدي.",
+"pre_en": "And once we have expressions for dx, dy, and dz, we can calculate ds squared using the fact, again, that all of this is embedded in the Euclidean space.",
+"pre_ar": "وعندما نحصل على تعابير لـ dx وdy وdz، يمكننا أن نحسب ds² مستفيدين مرة أخرى من أن كل هذا مُضمَّن في الفضاء الإقليدي.",
+"post_en": "But we could still make use of it here and write ds squared is equal to dx squared plus dy squared",
+"post_ar": "لكن ما زال بإمكاننا أن نستفيد منه هنا ونكتب أن ds² يساوي dx² زائد dy²"
+},
+{
+"id": "PHY03_c025",
+"lec": "PHY03",
+"en": "And after using that identity a number of times, what you get when you just put together this algebra is exactly what we had before.",
+"ar": "وبعد أن نستخدم هذه المتطابقة عدة مرات، فما تحصل عليه بجمع هذه العمليات الجبرية هو بالضبط ما حصلنا عليه من قبل.",
+"pre_en": "And when we put them in here, one makes lots of use of the identity that cosine squared plus sine squared equals 1.",
+"pre_ar": "وعندما نضعها هنا، نستخدم كثيرًا المتطابقة التي تقول إن مربع جيب التمام زائد مربع الجيب يساوي 1.",
+"post_en": "r squared times d theta squared plus sine squared theta d phi squared. So the important point is that once you",
+"post_ar": "r² مضروبًا في dθ² زائد مربع جيب θ مضروبًا في dφ تربيع. إذن، النقطة المهمة هي أنه بمجرد أن"
+},
+{
+"id": "PHY03_c028",
+"lec": "PHY03",
+"en": "r squared times d theta squared plus sine squared theta d phi squared.",
+"ar": "r² مضروبًا في dθ² زائد مربع جيب θ مضروبًا في dφ تربيع.",
+"pre_en": "And after using that identity a number of times, what you get when you just put together this algebra is exactly what we had before.",
+"pre_ar": "وبعد أن نستخدم هذه المتطابقة عدة مرات، فما تحصل عليه بجمع هذه العمليات الجبرية هو بالضبط ما حصلنا عليه من قبل.",
+"post_en": "So the important point is that once you have the identities that relate these two different coordinate systems, and if you know the distance function",
+"post_ar": "إذن، النقطة المهمة هي أنه بمجرد أن تملك المتطابقات الرابطة بين النظامين الإحداثيين المختلفين، وإذا عرفت دالة المسافة"
+},
+{
+"id": "PHY03_c038",
+"lec": "PHY03",
+"en": "OK, in that case, we are now ready to move on.",
+"ar": "حسنًا، إذن نحن الآن مستعدون للانتقال إلى ما بعده.",
+"pre_en": "One could just use calculus from there on if one wants to. Although usually the geometric pictures make things easier. OK, any questions about that?",
+"pre_ar": "وبعدها تستخدم التفاضل والتكامل إن شئت. مع أن الصور الهندسية عادةً تجعل الأمور أسهل. حسنًا، هل من أسئلة حول ذلك؟",
+"post_en": "Having discussed the two-dimensional service of a sphere embedded in three Euclidean dimensions, the next thing I'd like to do, and this really",
+"post_ar": "بعد أن ناقشنا السطح ثنائي الأبعاد لكرة مغمورة في ثلاثة أبعاد إقليدية، فخطوتي التالية، وهي حقًا"
+},
+{
+"id": "PHY03_c043",
+"lec": "PHY03",
+"en": "We're going to discuss the three-dimensional surface of a sphere in four Euclidean dimensions by analogy.",
+"ar": "سنناقش السطح ثلاثي الأبعاد لكرة في أربعة أبعاد إقليدية، بالقياس على ما سبق.",
+"pre_en": "of a sphere embedded in three Euclidean dimensions, the next thing I'd like to do, and this really really will be our closed universe cosmology.",
+"pre_ar": "لكرة مغمورة في ثلاثة أبعاد إقليدية، فخطوتي التالية، وهي حقًا ستكون فعلًا علم الكونيات لكوننا المغلق.",
+"post_en": "The previous exercise was a warm-up. Now we want to introduce a four-dimensional Euclidean space. So our sphere now will obey the equation x squared plus y",
+"post_ar": "كان التمرين السابق مجرد إحماء. والآن نريد أن نُدخل فضاءً إقليديًا رباعيَّ الأبعاد. إذن ستحقق كرتنا الآن المعادلة x² + y²"
+},
+{
+"id": "PHY03_c051",
+"lec": "PHY03",
+"en": "And I'm using w, x, y, z, and w.",
+"ar": "وأنا أستخدم w، أي x، y، z، وw.",
+"pre_en": "So our sphere now will obey the equation x squared plus y y squared plus z squared plus we need a new letter for our new dimension in our four-dimensional space.",
+"pre_ar": "إذن ستحقق كرتنا الآن المعادلة x² + y² + z² + ونحتاج هنا إلى حرف جديد للبُعد الجديد في فضائنا رباعي الأبعاد.",
+"post_en": "So that equation describes a three-dimensional sphere in a four-dimensional Euclidean space. And our goal is to do the same thing to that equation",
+"post_ar": "إذن هذه المعادلة تصف كرة ثلاثية الأبعاد في فضاء إقليدي رباعي الأبعاد. وهدفنا أن نفعل بهذه المعادلة الشيء نفسه"
+},
+{
+"id": "PHY03_c058",
+"lec": "PHY03",
+"en": "If you ask how do we visualize things in four dimensions, I think probably the best answer is that we usually don't.",
+"ar": "وإذا سألت: كيف نتصوّر الأشياء في أربعة أبعاد؟ فأظن أن أفضل إجابة على الأرجح هي أننا عادةً لا نتصوّرها.",
+"pre_en": "that we just did to the two-dimensional sphere embedded in a three-dimensional space. Now, of course, it becomes much harder to visualize anything.",
+"pre_ar": "الذي فعلناه للتو بالكرة ثنائية الأبعاد المغمورة في ثلاثة أبعاد. وبالطبع، يصبح الآن تصوّر أي شيء أصعب بكثير.",
+"post_en": "And what we're going to take advantage of mainly is that once you know how to write things in terms",
+"post_ar": "وما سنستفيد منه أساسًا هو أنك متى كتبت الأشياء بدلالة"
+},
+{
+"id": "PHY03_c060",
+"lec": "PHY03",
+"en": "And what we're going to take advantage of mainly is that once you know how to write things in terms of equations, you don't usually have to visualize things.",
+"ar": "وما سنستفيد منه أساسًا هو أنك متى كتبت الأشياء بدلالة معادلات، فلن تحتاج عادةً إلى تصوّرها.",
+"pre_en": "If you ask how do we visualize things in four dimensions, I think probably the best answer is that we usually don't.",
+"pre_ar": "وإذا سألت: كيف نتصوّر الأشياء في أربعة أبعاد؟ فأظن أن أفضل إجابة على الأرجح هي أننا عادةً لا نتصوّرها.",
+"post_en": "Or if you do, you can usually get by by visualizing subspaces of the full space. In this case, if you want to visualize the full sphere",
+"post_ar": "أو إن احتجت، فعادةً تكتفي بتصوّر فضاءات جزئية من الفضاء الكامل. وهنا، إن أردت أن تتصوّر الكرة كاملةً"
+},
+{
+"id": "PHY03_c063",
+"lec": "PHY03",
+"en": "Or if you do, you can usually get by by visualizing subspaces of the full space.",
+"ar": "أو إن احتجت، فعادةً تكتفي بتصوّر فضاءات جزئية من الفضاء الكامل.",
+"pre_en": "is that once you know how to write things in terms of equations, you don't usually have to visualize things.",
+"pre_ar": "هو أنك متى كتبت الأشياء بدلالة معادلات، فلن تحتاج عادةً إلى تصوّرها.",
+"post_en": "In this case, if you want to visualize the full sphere in some rational way, I think the crutch that I usually use",
+"post_ar": "وهنا، إن أردت أن تتصوّر الكرة كاملةً بطريقة معقولة، فأظن أن الوسيلة المساعدة التي أستخدمها عادةً"
+},
+{
+"id": "PHY03_c070",
+"lec": "PHY03",
+"en": "Even though it's not really a time coordinate, it still gives you a way of .",
+"ar": "وإن لم يكن كذلك فعلًا، فيظل وسيلةً لـ...",
+"pre_en": "and that most people use is to, if you have just one extra dimension, in this case w, try to think of w as a time coordinate.",
+"pre_ar": "ويستخدمها معظم الناس هي، إن كان لديك بُعد واحد إضافي فقط، وهو هنا w، أن تحاول أن تعدّ w إحداثيَّ زمن.",
+"post_en": "",
+"post_ar": ""
+},
+{
+"id": "PHY04_c007",
+"lec": "PHY04",
+"en": "And there's the Roman n, which is the parameter that is the analog of the number of degrees of freedom.",
+"ar": "وهناك n بالخط العادي، وهو الوسيط الذي يناظر عدد درجات الحرية.",
+"pre_en": "Everybody's happy, obviously. Good. So yes? The n and the n? Yes. There's a script n, which is the number of terms.",
+"pre_ar": "الجميع راضٍ كما يبدو. جيد. نعم؟ تفضّل. الـ n والـ n؟ نعم. هناك n بالخط المزخرف، وهو عدد الحدود.",
+"post_en": "The one that we usually deal in statistical physics would be, say, the number of particles, number of measurements. So the script n is what?",
+"post_ar": "وما نتعامل معه عادةً في الفيزياء الإحصائية سيكون مثلًا عدد الجسيمات، أو عدد القياسات. إذن ما هو n المزخرف؟"
+},
+{
+"id": "PHY04_c013",
+"lec": "PHY04",
+"en": "The script n could be, for example, I'm summing over all pairs of interactions.",
+"ar": "يمكن أن يكون n المزخرف مثلًا حين أجمع على كل أزواج التفاعلات.",
+"pre_en": "The one that we usually deal in statistical physics would be, say, the number of particles, number of measurements. So the script n is what?",
+"pre_ar": "وما نتعامل معه عادةً في الفيزياء الإحصائية سيكون مثلًا عدد الجسيمات، أو عدد القياسات. إذن ما هو n المزخرف؟",
+"post_en": "So the number of pairs would go like n squared. Now in reality, practically in all cases that we will deal with, this p would be 1.",
+"post_ar": "فيتناسب عدد الأزواج مع n². لكن في الواقع، وعمليًا في كل الحالات التي سنتعامل معها، سيكون p هذا مساويًا لـ 1."
+},
+{
+"id": "PHY04_c016",
+"lec": "PHY04",
+"en": "Now in reality, practically in all cases that we will deal with, this p would be 1.",
+"ar": "لكن في الواقع، وعمليًا في كل الحالات التي سنتعامل معها، سيكون p هذا مساويًا لـ 1.",
+"pre_en": "The script n could be, for example, I'm summing over all pairs of interactions. So the number of pairs would go like n squared.",
+"pre_ar": "يمكن أن يكون n المزخرف مثلًا حين أجمع على كل أزواج التفاعلات. فيتناسب عدد الأزواج مع n².",
+"post_en": "So the number of terms that we would be dealing would be of the order of the number of degrees of freedom.",
+"post_ar": "أي أن عدد الحدود التي سنتعامل معها سيكون من رتبة عدد درجات الحرية."
+},
+{
+"id": "PHY04_c024",
+"lec": "PHY04",
+"en": "So this is something that goes like n squared over 2.",
+"ar": "أي أنه يتناسب مع n²/2.",
+"pre_en": "script n is n squared, I would say count the number of pairs. Number of pairs if I have n sites is nn minus 1 over 2.",
+"pre_ar": "يكون فيها n المزخرف مساويًا لـ n²، فسأقول: عُدّ الأزواج. فإذا كان لديّ n موقعًا، فعدد الأزواج هو n(n − 1)/2.",
+"post_en": "Can I come up with a physical situation where I am summing over the number of terms? Not obviously, but it could be something like that.",
+"post_ar": "هل يمكنني إيجاد حالة فيزيائية أجمع فيها على هذا العدد من الحدود؟ ليس بشكل واضح، لكن قد تكون شيئًا من هذا القبيل."
+},
+{
+"id": "PHY04_c039",
+"lec": "PHY04",
+"en": "So there is a continuous version of the summation procedure that we have that is then usually applied, which is in mathematics is called the saddle point integration.",
+"ar": "لذا توجد صيغة متصلة لعملية الجمع التي لدينا، وهي التي تُطبَّق عادةً حينئذٍ، وتُسمّى في الرياضيات تكامل نقطة السرج.",
+"pre_en": "like the energy of the gas in this room, the energy axis goes all the way from 0 to infinity.",
+"pre_ar": "مثل طاقة الغاز في هذه الغرفة، يمتد فيها محور الطاقة من 0 إلى ما لا نهاية.",
+"post_en": "So basically there, rather than having to deal with the sum, I deal with an integral. The integral, the integration is over some variable,",
+"post_ar": "ففيها، بدلًا من أن أتعامل مع مجموع، أتعامل مع تكامل. والتكامل يكون على متغير ما،"
+},
+{
+"id": "PHY04_c046",
+"lec": "PHY04",
+"en": "And then I have a quantity that has this exponential character.",
+"ar": "ثم لديّ كمية لها هذا الطابع الأسّي.",
+"pre_en": "I deal with an integral. The integral, the integration is over some variable, let's say x, could be energy, whatever.",
+"pre_ar": "أتعامل مع تكامل. والتكامل يكون على متغير ما، وليكن x، قد يكون الطاقة أو غيرها.",
+"post_en": "And then again, in some specific sense, I can just look at the largest value and replace this with e to the n phi evaluated at x max.",
+"post_ar": "ومرة أخرى، وبمعنى محدد، يمكنني أن أنظر فقط إلى القيمة الكبرى وأستبدل بهذا e أس nφ محسوبةً عند x max."
+},
+{
+"id": "PHY04_c050",
+"lec": "PHY04",
+"en": "I should really write this as a proportionality, but we'll see what that means shortly.",
+"ar": "والأصح أن أكتب هذا على شكل تناسب، لكننا سنرى معنى ذلك قريبًا.",
+"pre_en": "I can just look at the largest value and replace this with e to the n phi evaluated at x max.",
+"pre_ar": "يمكنني أن أنظر فقط إلى القيمة الكبرى وأستبدل بهذا e أس nφ محسوبةً عند x max.",
+"post_en": "So basically, it's the above picture. I have a continuous variable. And this continuous variable, let's say, say I have to sum a quantity that is e to the n phi.",
+"post_ar": "فهي في الأساس الصورة نفسها التي في الأعلى. لديّ متغير متصل. وهذا المتغير المتصل، لنقل، لنقل إن عليّ أن أجمع كمية هي e أس nφ."
+},
+{
+"id": "PHY04_c056",
+"lec": "PHY04",
+"en": "So maybe I will have to not sum, but integrate over a function such as this.",
+"ar": "فربما لن يكون عليّ أن أجمع، بل أن أكامل دالة مثل هذه.",
+"pre_en": "And this continuous variable, let's say, say I have to sum a quantity that is e to the n phi.",
+"pre_ar": "وهذا المتغير المتصل، لنقل، لنقل إن عليّ أن أجمع كمية هي e أس nφ.",
+"post_en": "And let's say this is the place where the maximum is occurred. So the procedure of saddle point is is to expand phi around its maximum.",
+"post_ar": "ولنقل إن هذا هو الموضع الذي تقع فيه القيمة العظمى. إذن فإجراء نقطة السرج هو هي أن نفكّ phi حول قيمتها العظمى."
+},
+{
+"id": "PHY04_c059",
+"lec": "PHY04",
+"en": "So the procedure of saddle point is is to expand phi around its maximum.",
+"ar": "إذن فإجراء نقطة السرج هو هي أن نفكّ phi حول قيمتها العظمى.",
+"pre_en": "So maybe I will have to not sum, but integrate over a function such as this. And let's say this is the place where the maximum is occurred.",
+"pre_ar": "فربما لن يكون عليّ أن أجمع، بل أن أكامل دالة مثل هذه. ولنقل إن هذا هو الموضع الذي تقع فيه القيمة العظمى.",
+"post_en": "And then I can write i as an integral over x, exponential of n phi evaluated at the maximum. Now if I'm doing a Taylor series,",
+"post_ar": "وبعدها أستطيع أن أكتب I على صورة تكامل على x، للدالة الأسية لـ n phi محسوبةً عند القيمة العظمى. والآن، إذا كنت أفكّ بمتسلسلة تايلور،"
+},
+{
+"id": "PHY04_c061",
+"lec": "PHY04",
+"en": "And then I can write i as an integral over x, exponential of n phi evaluated at the maximum.",
+"ar": "وبعدها أستطيع أن أكتب I على صورة تكامل على x، للدالة الأسية لـ n phi محسوبةً عند القيمة العظمى.",
+"pre_en": "And let's say this is the place where the maximum is occurred. So the procedure of saddle point is is to expand phi around its maximum.",
+"pre_ar": "ولنقل إن هذا هو الموضع الذي تقع فيه القيمة العظمى. إذن فإجراء نقطة السرج هو هي أن نفكّ phi حول قيمتها العظمى.",
+"post_en": "Now if I'm doing a Taylor series, the next term in the Taylor series typically would involve the first derivative.",
+"post_ar": "والآن، إذا كنت أفكّ بمتسلسلة تايلور، فالحدّ التالي فيها يتضمن عادةً المشتقة الأولى."
+},
+{
+"id": "PHY04_c068",
+"lec": "PHY04",
+"en": "Again, if it is a maximum, the second derivative phi double prime evaluated at this xm would be negative.",
+"ar": "ومرة أخرى، ما دامت قيمة عظمى، فإن المشتقة الثانية phi″ محسوبةً عند xm هذه ستكون سالبة.",
+"pre_en": "the next term in the Taylor series typically would involve the first derivative. derivative, but around the maximum, the first derivative is 0.",
+"pre_ar": "فالحدّ التالي فيها يتضمن عادةً المشتقة الأولى. لكن حول القيمة العظمى تكون المشتقة الأولى صفرًا.",
+"post_en": "And that's why I",
+"post_ar": "ولهذا السبب"
+}
+]
+}

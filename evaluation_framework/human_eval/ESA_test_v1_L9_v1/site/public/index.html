@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>تقييم ترجمة المحاضرات</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar" id="bar" hidden><div><span id="count"></span><progress id="prog" max="150" value="0" aria-label="التقدم"></progress><span id="sync" class="small soft" role="status"></span><button id="help">التعليمات</button></div></header>
+<main id="app"><p>جارٍ التحميل…</p></main>
+<dialog id="dlg" aria-label="التعليمات"><div id="guide"></div><button class="go" id="close">إغلاق</button></dialog>
+<template id="guideT">
+<h2 style="margin-top:0">المطلوب</h2>
+<p>أمامك جملة إنجليزية قالها محاضر، وترجمتها العربية المكتوبة للدبلجة. حدّد كل خطأ في الترجمة أولاً، ثم أعطِ الجملة درجة من 0 إلى 100.</p>
+<h2>تحديد الأخطاء</h2>
+<ul><li>اضغط على أول كلمة في الخطأ ثم على آخر كلمة فيه. إذا كان الخطأ كلمة واحدة فاضغط عليها مرتين.</li>
+<li><b class="minor">&nbsp;طفيف&nbsp;</b> خلل في الأسلوب أو الصياغة لا يمس المعنى الأساسي، مثل عبارة ركيكة.</li>
+<li><b class="major">&nbsp;جسيم&nbsp;</b> خطأ يربك المعنى أو يخالف الأصل، مثل معلومة خاطئة أو رقم خاطئ أو صياغة لا تُفهم.</li>
+<li>إذا غاب عن الترجمة شيء مهم من الأصل فاستعمل زر «نص محذوف».</li>
+<li>إذا أضافت الترجمة معلومة ليست في الأصل فهي خطأ جسيم.</li>
+<li>علّم كل خطأ وحده. لا يلزم أن يكون التحديد دقيقاً بالحرف.</li></ul>
+<h2>المحتوى التعليمي</h2>
+<p>يجب أن تكون الترجمة دقيقة وأن تحافظ على طابع الشرح، وأن تكون المصطلحات العلمية صحيحة وثابتة.</p>
+<h2>ما لا يُعدّ خطأً هنا</h2>
+<ul><li>حذف الحشو الشفهي مثل <bdi>so</bdi> و<bdi>you know</bdi> أو التكرار الناتج عن الكلام العفوي.</li>
+<li>تقصير الجملة إذا بقيت المعلومة كاملة، لأن النص مكتوب ليُنطق في زمن محدد.</li>
+<li>أخطاء الجملة الإنجليزية نفسها، فهي تفريغ لكلام عفوي. قيّم نقل المعنى المقصود.</li></ul>
+<h2>الدرجات</h2><ul class="scale" id="gscale"></ul>
+<h2>قواعد</h2>
+<ul><li>لا تستعمل ترجمة آلية ولا أدوات ذكاء اصطناعي أثناء التقييم. القاموس مسموح.</li><li>لا تناقش الجمل مع المقيّم الآخر قبل أن تنتهيا معاً.</li></ul>
+</template>
+<script type="module">
+const SCALE=[[85,'85–100','جيد جداً','المعنى كامل، والعربية طبيعية تماماً، ولا تحتاج إلى تدقيق أو تكاد.'],[65,'65–80','جيد','المعنى شبه كامل مع هفوات بسيطة، وتحتاج إلى تدقيق خفيف.'],[45,'45–60','مقبول','الأفكار الرئيسية وصلت مع أخطاء أو حذف ملحوظ، وتحتاج إلى مراجعة جدية.'],[25,'25–40','ضعيف','وصل جزء من المعنى فقط، والرسالة مشوشة، وتحتاج إلى إعادة كتابة واسعة.'],[0,'0–20','غير مقبول','المعنى مخالف للأصل أو مفقود، ويجب أن تُترجم من جديد.']];
+const TRAIN=[
+{id:'P1',en:'The cell membrane controls what enters and leaves the cell.',ar:'يتحكم غشاء الخلية في ما يدخل إلى الخلية وما يخرج منها.',why:'الترجمة صحيحة وطبيعية. لا يوجد ما يُعلَّم، والدرجة المتوقعة بين 85 و100.',ok:r=>!r.errors.length&&r.score>=85},
+{id:'P2',en:'If we double the mass, the force is also doubled.',ar:'إذا ضاعفنا الكتلة، فإن القوة تنقص إلى النصف.',why:'عبارة «تنقص إلى النصف» تعكس العلاقة العلمية، فهي خطأ جسيم. الدرجة المتوقعة 40 أو أقل.',ok:r=>r.errors.some(e=>e.sev==='major')&&r.score<=40},
+{id:'P3',en:'Acceleration is measured in meters per second squared, so always check your units at the end.',ar:'يُقاس التسارع بالمتر على مربع الثانية.',why:'سقطت النصيحة «تحقق دائماً من وحداتك في النهاية». تُسجَّل بزر «نص محذوف»، والدرجة المتوقعة أقل من 85.',ok:r=>r.errors.some(e=>e.missing)&&r.score<85}];
+const $=s=>document.querySelector(s),app=$('#app');
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p)){if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e&&a!=='list')e[a]=v;else e.setAttribute(a,v)}e.append(...k.filter(x=>x!=null));return e};
+const code=new URLSearchParams(location.hash.slice(1)).get('k')||'';
+let data,state,order,cur=0,dirty=new Set(),dirtyProfile=false,busy=false;
+const LS='esa:'+code.slice(0,8);
+const api=(m,b,keep)=>fetch('/api/state',{method:m,headers:{Authorization:'Bearer '+code,'Content-Type':'application/json'},body:b&&JSON.stringify(b),keepalive:!!keep});
+const keep=()=>localStorage.setItem(LS,JSON.stringify({profile:state.profile,ratings:state.ratings,dirty:[...dirty],dirtyProfile}));
+const done=()=>data.items.filter(i=>state.ratings[i.id]).length;
+function scale(ul,s){ul.replaceChildren(...SCALE.map(([m,r,n,t],i)=>el('li',{className:s!=null&&s>=m&&(i===0||s<SCALE[i-1][0])?'on':''},el('b',{textContent:r}),el('strong',{textContent:n}),el('span',{textContent:t}))))}
+function rng(a){return()=>{a=(a+0x6d2b79f5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+async function sync(keepalive){
+  if(busy||(!dirty.size&&!dirtyProfile))return true;busy=true;const ids=[...dirty],p=dirtyProfile,sent={};ids.forEach(i=>sent[i]=state.ratings[i]);
+  $('#sync').textContent='جارٍ الحفظ…';let ok=false;
+  try{const r=await api('POST',{profile:p?state.profile:undefined,ratings:sent},keepalive);ok=r.ok}catch{}
+  if(ok){ids.forEach(i=>{if(state.ratings[i]===sent[i])dirty.delete(i)});if(p)dirtyProfile=false;keep()}
+  busy=false;$('#sync').textContent=ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
+setInterval(()=>sync(),60000);addEventListener('online',()=>sync());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)sync(true)});
+function bar(){const d=done();$('#bar').hidden=false;$('#count').textContent=`${d} من ${data.items.length}`;$('#prog').max=data.items.length;$('#prog').value=d}
+$('#help').onclick=()=>$('#dlg').showModal();$('#close').onclick=()=>$('#dlg').close();
+$('#guide').append($('#guideT').content.cloneNode(true));scale($('#guide #gscale'));
+
+function welcome(){
+  const f=el('form',{onsubmit:e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));state.profile={...d,consent:true,at:new Date().toISOString()};dirtyProfile=true;keep();sync();guide()}});
+  const sel=(n,q,o)=>el('fieldset',{},el('label',{className:'q',htmlFor:n,textContent:q}),el('select',{id:n,name:n,required:true},el('option',{value:'',textContent:'اختر'}),...o.map(x=>el('option',{textContent:x}))));
+  const chk=(n,t)=>el('label',{className:'opt'},el('input',{type:'checkbox',name:n,required:true}),el('span',{textContent:t}));
+  f.append(sel('arabic','هل العربية لغتك الأم؟',['نعم','لا']),
+    sel('english','مستواك في الإنجليزية',['متوسط (B1)','فوق المتوسط (B2)','متقدم (C1)','متقن (C2) أو لغة أم']),
+    el('fieldset',{},el('label',{className:'q',htmlFor:'field',textContent:'تخصصك أو مجال عملك'}),el('input',{id:'field',name:'field',type:'text',required:true,maxLength:80})),
+    sel('translation','خبرتك في الترجمة',['لا خبرة عملية','ترجمت أحياناً','ترجمة أو تدقيق مهني']),
+    sel('involved','هل شاركت في تطوير هذا المشروع؟',['لا','نعم']),
+    el('fieldset',{},chk('c1','عمري 18 سنة أو أكثر، وأوافق على استعمال إجاباتي في بحث جامعي دون ذكر اسمي.'),chk('c2','سأقيّم بنفسي، دون ترجمة آلية أو أدوات ذكاء اصطناعي.')),
+    el('button',{className:'go',textContent:'متابعة إلى التعليمات'}));
+  app.replaceChildren(el('h1',{textContent:'تقييم ترجمة محاضرات علمية من الإنجليزية إلى العربية'}),
+    el('p',{textContent:`شكراً لمساعدتك. ستقيّم ${data.items.length} جملة من ${Object.keys(data.lectures).length} محاضرة جامعية. قد يستغرق ذلك ساعتين إلى ثلاث، ويمكنك توزيعه على عدة جلسات.`}),
+    el('p',{textContent:'تُحفظ إجاباتك تلقائياً. للعودة افتح الرابط نفسه من أي جهاز. الرابط خاص بك فلا تشاركه.'}),
+    el('p',{textContent:'المشاركة طوعية، ويمكنك التوقف متى شئت وطلب حذف إجاباتك. لا نسألك عن اسمك.'}),
+    el('h2',{textContent:'قبل البدء'}),f);scrollTo(0,0)}
+function guide(){const d=el('div');d.append($('#guideT').content.cloneNode(true));scale(d.querySelector('#gscale'));
+  app.replaceChildren(el('h1',{textContent:'طريقة التقييم'}),d,el('div',{className:'nav'},el('button',{className:'go',textContent:'ابدأ بثلاثة أمثلة تدريبية',onclick:()=>train(0)})));scrollTo(0,0)}
+
+function card(it,saved,{title,meta,back,next,check}){
+  let errs=(saved?.errors||[]).map(e=>({...e})),score=saved?.score??null,start=null,ms=saved?.ms||0,t0=document.hidden?null:Date.now();
+  const tick=()=>{if(t0)ms+=Date.now()-t0;t0=document.hidden?null:Date.now()};document.addEventListener('visibilitychange',tick);
+  const words=it.ar.trim().split(/\s+/),main=el('div',{className:'main',lang:'ar'}),hint=el('div',{className:'hint',role:'status'}),list=el('div'),msg=el('p',{className:'warn',role:'alert'});
+  const spans=words.map((w,i)=>el('span',{className:'w',role:'button',tabIndex:0,textContent:w,onclick:()=>tap(i),onkeydown:e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tap(i)}}}));
+  spans.forEach((s,i)=>main.append(s,i<spans.length-1?' ':''));
+  const at=i=>errs.findIndex(e=>!e.missing&&i>=e.a&&i<=e.b);
+  function tap(i){msg.textContent='';
+    if(start===null){if(at(i)>=0){list.children[at(i)]?.scrollIntoView({block:'nearest',behavior:'smooth'});return}start=i}
+    else{const a=Math.min(start,i),b=Math.max(start,i);start=null;if(errs.some(e=>!e.missing&&e.a<=b&&e.b>=a))msg.textContent='هذا التحديد يتداخل مع خطأ معلَّم. احذف القديم أولاً.';else errs.push({a,b,text:words.slice(a,b+1).join(' '),sev:null})}draw()}
+  function draw(){
+    spans.forEach((s,i)=>{const k=at(i);s.className='w '+(i===start?'start':k>=0?(errs[k].sev||'none'):'')});
+    hint.textContent=start!==null?'اضغط على آخر كلمة في الخطأ، أو على الكلمة نفسها مرة أخرى.':errs.length?'':'اضغط على الكلمات الخاطئة لتعليمها. إذا لم تجد خطأً فانتقل إلى الدرجة.';
+    list.replaceChildren(...errs.map((e,k)=>el('div',{className:'err'},
+      e.missing?el('input',{type:'text',value:e.text||'',maxLength:200,placeholder:'ما الذي حُذف؟ (اختياري)','aria-label':'ما الذي حُذف؟',oninput:x=>e.text=x.target.value}):el('span',{className:'txt',textContent:'«'+e.text+'»'}),
+      el('span',{className:'seg',role:'group','aria-label':'شدة الخطأ'},...[['minor','طفيف'],['major','جسيم']].map(([v,t])=>el('button',{type:'button',className:e.sev===v?v:'','aria-pressed':String(e.sev===v),textContent:t,onclick:()=>{e.sev=v;msg.textContent='';draw()}}))),
+      el('button',{type:'button',textContent:'إزالة','aria-label':'إزالة الخطأ',onclick:()=>{errs.splice(k,1);draw()}}))))}
+  const val=el('b'),nm=el('span'),sc=el('ul',{className:'scale'}),r=el('input',{type:'range',min:0,max:100,step:5,'aria-label':'الدرجة من 0 إلى 100'});r.value=score??50;
+  const show=()=>{r.classList.toggle('unset',score===null);val.textContent=score===null?'—':score;nm.textContent=score===null?'حرّك المؤشر لاختيار الدرجة':SCALE.find(x=>score>=x[0])[2];scale(sc,score)};
+  const setS=()=>{score=+r.value;msg.textContent='';show()};r.addEventListener('input',setS);r.addEventListener('pointerup',setS);r.addEventListener('keyup',e=>{if(e.key!=='Tab')setS()});
+  const note=el('input',{type:'text',id:'note',maxLength:300,value:saved?.note||'',style:'max-width:none'}),after=el('div');
+  function result(){if(start!==null){msg.textContent='أكمل تحديد الخطأ أولاً: اضغط على آخر كلمة فيه.';return}
+    if(errs.some(e=>!e.sev)){msg.textContent='اختر شدة كل خطأ: طفيف أو جسيم.';return}
+    if(score===null){msg.textContent='اختر الدرجة أولاً.';return}tick();return{score,errors:errs,note:note.value.trim(),ms,t:Date.now()}}
+  const leave=()=>document.removeEventListener('visibilitychange',tick);
+  app.replaceChildren(el('p',{className:'soft small'},title,meta?' · ':'',meta||''),
+    el('div',{className:'src',lang:'en'},it.pre_en?el('div',{className:'ctx',textContent:'… '+it.pre_en}):null,el('div',{className:'main',textContent:it.en}),it.post_en?el('div',{className:'ctx',textContent:it.post_en+' …'}):null),
+    el('div',{className:'tgt'},it.pre_ar?el('div',{className:'ctx',textContent:'… '+it.pre_ar}):null,main,it.post_ar?el('div',{className:'ctx',textContent:it.post_ar+' …'}):null),
+    hint,list,el('button',{type:'button',textContent:'+ نص محذوف',onclick:()=>{errs.push({missing:true,text:'',sev:null});draw()}}),
+    el('div',{className:'score'},el('div',{className:'val'},val,nm),r,sc,el('label',{className:'q small',htmlFor:'note',textContent:'ملاحظة (اختياري)'}),note),msg,after,
+    el('div',{className:'nav'},back?el('button',{textContent:'السابق',onclick:()=>{leave();back()}}):el('span'),el('button',{className:'go',textContent:check?'تحقق':'حفظ والتالي',onclick:e=>{const x=result();if(!x)return;
+      if(check&&!after.childElementCount){after.append(el('div',{className:'note'},el('p',{},el('b',{textContent:check.ok(x)?'تقييمك قريب من المتوقع. ':'تقييمك مختلف عن المتوقع. '}),check.why)));e.target.textContent='التالي';return}leave();next(x)}})));
+  draw();show();scrollTo(0,0)}
+function train(k){if(k>=TRAIN.length){state.profile.trained=true;dirtyProfile=true;keep();sync();
+    app.replaceChildren(el('h1',{textContent:'انتهى التدريب'}),el('p',{textContent:'الأمثلة الثلاثة لا تدخل في النتائج. من الآن تُحتسب إجاباتك. النص الرمادي حول الجملة للسياق فقط، فقيّم الجملة الواضحة وحدها.'}),el('button',{className:'go',textContent:'ابدأ التقييم',onclick:resume}));scrollTo(0,0);return}
+  card(TRAIN[k],null,{title:`مثال تدريبي ${k+1} من ${TRAIN.length}`,back:k?()=>train(k-1):null,check:TRAIN[k],next:()=>train(k+1)})}
+function resume(){const i=order.findIndex(x=>!state.ratings[x.id]);i<0?finish():item(i)}
+function item(i){cur=i;bar();const it=order[i],L=data.lectures[it.lec],link=el('a',{href:L.page,target:'_blank',rel:'noopener noreferrer',className:'en',dir:'ltr',textContent:`MIT ${L.course}, ${L.speaker}`});
+  card(it,state.ratings[it.id],{title:`الجملة ${i+1} من ${order.length}`,meta:link,back:i?()=>item(i-1):null,next:x=>{state.ratings[it.id]=x;dirty.add(it.id);keep();bar();if(dirty.size>=3)sync();
+    const n=order[i+1];if(!n)return resume();if(n.lec!==it.lec&&!state.ratings[n.id])return rest(i+1);item(i+1)}})}
+function rest(i){sync();app.replaceChildren(el('h1',{textContent:'انتهت جمل هذه المحاضرة'}),el('p',{textContent:`أنجزت ${done()} من ${order.length} جملة. يمكنك إغلاق الصفحة والعودة لاحقاً من الرابط نفسه، أو المتابعة الآن.`}),el('button',{className:'go',textContent:'متابعة',onclick:()=>item(i)}));scrollTo(0,0)}
+async function finish(){bar();const p=el('p',{role:'status',textContent:'جارٍ حفظ آخر الإجابات…'}),again=el('button',{textContent:'إعادة الإرسال',hidden:true,onclick:()=>finish()});
+  const dl=el('button',{textContent:'تنزيل نسخة من إجاباتي',onclick:()=>{const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'})),download:'ratings.json'});a.click()}});
+  app.replaceChildren(el('h1',{textContent:'اكتمل التقييم، شكراً لك'}),p,el('div',{className:'nav',style:'justify-content:flex-start'},el('button',{textContent:'مراجعة إجاباتي',onclick:()=>item(0)}),dl,again));scrollTo(0,0);
+  const ok=await sync();p.textContent=ok?'وصلت إجاباتك كلها. يمكنك إغلاق الصفحة.':'لم تصل آخر الإجابات بعد، وهي محفوظة على هذا الجهاز. تحقق من الاتصال ثم أعد الإرسال.';again.hidden=ok}
+(async()=>{
+  const fail=(h,t)=>app.replaceChildren(el('h1',{textContent:h}),el('p',{textContent:t}));
+  if(!code)return fail('تحتاج إلى رابطك الشخصي','افتح الصفحة من الرابط الكامل الذي أُرسل إليك.');
+  try{const[d,s]=await Promise.all([fetch('data.json').then(r=>r.json()),api('GET')]);if(s.status===401)return fail('الرابط غير صحيح','تأكد من نسخ الرابط كاملاً، أو اطلبه من جديد ممن أرسله إليك.');if(!s.ok)throw 0;data=d;state=await s.json()}
+  catch{return fail('تعذّر التحميل','تحقق من الاتصال بالإنترنت ثم أعد تحميل الصفحة. إجاباتك السابقة محفوظة.')}
+  const loc=JSON.parse(localStorage.getItem(LS)||'null');if(loc){for(const i of loc.dirty||[])if(loc.ratings[i]&&(!state.ratings[i]||loc.ratings[i].t>state.ratings[i].t)){state.ratings[i]=loc.ratings[i];dirty.add(i)}if(loc.dirtyProfile&&loc.profile){state.profile=loc.profile;dirtyProfile=true}}
+  let h=0;for(const c of code)h=(h*31+c.charCodeAt(0))|0;const R=rng(h),L=Object.keys(data.lectures);for(let i=L.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+  order=L.flatMap(l=>data.items.filter(x=>x.lec===l));if(dirty.size||dirtyProfile)sync();
+  if(!state.profile)welcome();else if(!state.profile.trained)guide();else resume()})();
+</script></body></html>
