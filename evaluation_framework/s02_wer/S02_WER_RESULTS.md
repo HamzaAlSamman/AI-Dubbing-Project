@@ -54,3 +54,18 @@ Lecture WER, without to with: PHY03 3.4 to 4.2; PHY04 9.4 to 10.8; MAT05 6.1 to 
 
 ## Summary
 Clean calibration +3.15 [-0.09, 6.39]; clean test +0.85 [-0.01, 1.64]; 10 dB noise +4.05 [1.42, 6.69]. No evidence of a benefit for recognition in any of the three.
+
+## S02 after Demucs (its real place): calibration only, 5 lectures (18:20 local)
+Rule: AFTER_DEMUCS_RULE.md, decided on the 15 test lectures, NOT on this.
+| | mean WER |
+|---|---|
+| (a) original | 9.58% |
+| (b) Demucs | 9.94% |
+| (c) Demucs, then S02 | 12.24% |
+
+- (c)-(b), primary: +2.29 [0.39, 4.20]; pooled +2.21 [0.37, 4.16]; CER +1.59 [0.25, 2.94]; insertions +1.45 [-0.28, 3.45]; substitutions + deletions +0.76 [0.28, 1.57].
+- (b)-(a): WER +0.37 [-0.64, 1.42]; CER +0.77 [0.18, 1.48]. (c)-(a): +2.66 [0.37, 4.95].
+- a / b / c: PHY02 14.9 / 13.9 / 14.3; MAT06 8.3 / 9.7 / 14.1; CS03 9.1 / 11.2 / 13.2; CHE02 6.7 / 6.7 / 6.3; ENG01 8.7 / 8.2 / 13.3.
+- Machine check: one lecture transcribed again, 478 of 478 words the same. Demucs input = the source videos' own audio, not the re-compressed excerpts (written before any result).
+- The scoring step stopped once because the frozen scorer wants a run-time field; it was added from the saved times before any number was seen.
+- Test, 15 lectures: pending, about 22:45 local.
