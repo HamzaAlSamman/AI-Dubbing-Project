@@ -12,30 +12,40 @@ export function clusterCI(rows, B = 10000, seed = 20261229) {
   for (let b = 0; b < B; b++) { let s = 0, n = 0; for (let i = 0; i < c.length; i++) { const x = c[Math.floor(R() * c.length)]; s += x[0]; n += x[1]; } out[b] = s / n; }
   out.sort(); return [out[Math.floor(0.025 * B)], out[Math.ceil(0.975 * B) - 1]];
 }
-// Krippendorff's alpha, interval data, exactly two values per unit.
-export function alpha(pairs) {
-  const n = pairs.length * 2; if (n < 4) return null;
-  const Do = mean(pairs.map(([a, b]) => (a - b) ** 2)), v = pairs.flat(), m = mean(v);
-  const De = (2 * v.reduce((s, x) => s + (x - m) ** 2, 0)) / (n - 1);
+// Krippendorff's alpha, interval data. units: the scores of each sentence, any number of raters, gaps allowed.
+export function alpha(units) {
+  const u = units.filter((x) => x.length > 1), v = u.flat(), n = v.length; if (n < 4) return null;
+  let Do = 0; for (const x of u) { let s = 0; for (const a of x) for (const b of x) s += (a - b) ** 2; Do += s / (x.length - 1); } Do /= n;
+  const m = mean(v), De = (2 * v.reduce((s, x) => s + (x - m) ** 2, 0)) / (n - 1);
   return De === 0 ? null : 1 - Do / De;
 }
+const pairs = (x) => x.flatMap((a, i) => x.slice(i + 1).map((b) => [a, b]));
 const major = (r) => r.errors.some((e) => e.sev === 'major');
 const count = (r, s) => r.errors.filter((e) => e.sev === s).length;
 
+// A rater counts if they finished every sentence, even when stopped afterwards, or if they are still active.
+// Final: at least two finished and no active rater is unfinished. Until then every number is provisional.
+export function split(items, raters) {
+  const done = (r) => items.every((i) => r.ratings[i.id]), started = (r) => Object.keys(r.ratings).length > 0, active = (r) => r.active !== false;
+  const finished = raters.filter(done), waiting = raters.filter((r) => active(r) && !done(r));
+  return { finished, waiting, left: raters.filter((r) => !active(r) && !done(r) && started(r)), used: raters.filter((r) => done(r) || (active(r) && started(r))), complete: finished.length >= 2 && !waiting.length };
+}
+
 export function analyse(data, raters) {
-  const rs = raters.filter((r) => Object.keys(r.ratings).length);
-  const rows = data.items.map((it) => ({ it, lec: it.lec, r: rs.map((x) => x.ratings[it.id]).filter(Boolean) })).filter((x) => x.r.length);
+  const { finished, waiting, left, used: rs, complete } = split(data.items, raters);
+  const rows = data.items.map((it) => ({ it, lec: it.lec, r: rs.map((x) => x.ratings[it.id]).filter(Boolean), by: rs.filter((x) => x.ratings[it.id]).map((x) => x.rater) })).filter((x) => x.r.length);
   if (!rows.length) return null;
-  const both = rs.length >= 2 ? data.items.map((i) => [rs[0].ratings[i.id], rs[1].ratings[i.id]]).filter(([a, b]) => a && b) : [];
+  const P = rows.flatMap((x) => pairs(x.r));
   const S = rows.map((x) => ({ lec: x.lec, v: mean(x.r.map((r) => r.score)) }));
-  const M = rows.map((x) => ({ lec: x.lec, v: x.r.some(major) ? 0 : 1 }));
-  const complete = rs.length >= 2 && rs.every((r) => data.items.every((i) => r.ratings[i.id]));
+  const M = rows.map((x) => ({ lec: x.lec, v: mean(x.r.map((r) => (major(r) ? 0 : 1))) })); // does not drift with the number of raters
+  const C = rows.map((x) => ({ lec: x.lec, v: x.r.some(major) ? 0 : 1 })); // strict: nobody marked a major error
   const lect = Object.keys(data.lectures).map((l) => { const a = S.filter((x) => x.lec === l), m = M.filter((x) => x.lec === l); return a.length ? { lec: l, n: a.length, mean: mean(a.map((x) => x.v)), noMajor: mean(m.map((x) => x.v)) } : null; }).filter(Boolean);
   return {
-    complete, n: rows.length, both: both.length, mean: mean(S.map((x) => x.v)), ci: clusterCI(S),
-    noMajor: mean(M.map((x) => x.v)), noMajorCI: clusterCI(M),
-    alpha: alpha(both.map(([a, b]) => [a.score, b.score])), mad: both.length ? mean(both.map(([a, b]) => Math.abs(a.score - b.score))) : null,
-    majorAgree: both.length ? mean(both.map(([a, b]) => (major(a) === major(b) ? 1 : 0))) : null,
+    complete, finished: finished.map((r) => r.rater), waiting: waiting.map((r) => r.rater), left: left.map((r) => r.rater),
+    n: rows.length, shared: rows.filter((x) => x.r.length > 1).length, mean: mean(S.map((x) => x.v)), ci: clusterCI(S),
+    noMajor: mean(M.map((x) => x.v)), noMajorCI: clusterCI(M), clean: mean(C.map((x) => x.v)), cleanCI: clusterCI(C),
+    alpha: alpha(rows.map((x) => x.r.map((r) => r.score))), mad: P.length ? mean(P.map(([a, b]) => Math.abs(a.score - b.score))) : null,
+    majorAgree: P.length ? mean(P.map(([a, b]) => (major(a) === major(b) ? 1 : 0))) : null,
     bands: BANDS.map(([, name]) => [name, S.filter((x) => band(x.v) === name).length]), lect,
     raters: rs.map((r) => { const v = Object.values(r.ratings); const ms = v.map((x) => x.ms || 0).sort((a, b) => a - b); return { id: r.rater, profile: r.profile, n: v.length, mean: mean(v.map((x) => x.score)), minor: v.reduce((s, x) => s + count(x, 'minor'), 0), major: v.reduce((s, x) => s + count(x, 'major'), 0), mqm: -mean(v.map((x) => 5 * count(x, 'major') + count(x, 'minor'))), sec: ms[Math.floor(ms.length / 2)] / 1000 }; }),
     rows,

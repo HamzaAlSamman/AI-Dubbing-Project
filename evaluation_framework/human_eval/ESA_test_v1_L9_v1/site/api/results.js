@@ -1,15 +1,11 @@
-// All raters' answers, for the study owner only. "T" is the test rater and is left out unless ?test=1.
-import { get } from '@vercel/blob';
+// All answers, for the study owner only. Private labels and codes are never included. Test accounts are left out unless ?test=1.
+import { bearer, isAdmin, isTest, json, read, roster } from '../lib/roster.js';
 
 export async function GET(req) {
-  const key = (req.headers.get('authorization') || '').replace(/^Bearer /, '');
-  if (!process.env.RESULTS_KEY || key !== process.env.RESULTS_KEY) return Response.json({ error: 'key' }, { status: 401 });
+  if (!isAdmin(req) && !(process.env.RESULTS_KEY && bearer(req) === process.env.RESULTS_KEY)) return json({ error: 'key' }, 401);
   const test = new URL(req.url, 'http://x').searchParams.get('test') === '1';
-  const ids = Object.keys(JSON.parse(process.env.RATER_CODES || '{}')).filter((i) => (i[0] === 'T') === test);
-  const raters = [];
-  for (const id of ids) {
-    const r = await get(`ratings/${id}.json`, { access: 'private', useCache: false });
-    if (r && r.statusCode === 200) raters.push(JSON.parse(await new Response(r.stream).text()));
-  }
-  return Response.json({ test, raters }, { headers: { 'Cache-Control': 'no-store' } });
+  const raters = await Promise.all((await roster()).filter((r) => isTest(r.id) === test).map(async (r) => ({
+    rater: r.id, profile: null, ratings: {}, ...(await read(`ratings/${r.id}.json`))?.data, active: r.active,
+  })));
+  return json({ test, exported: new Date().toISOString(), raters });
 }

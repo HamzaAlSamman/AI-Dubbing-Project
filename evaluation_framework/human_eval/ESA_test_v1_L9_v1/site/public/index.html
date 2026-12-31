@@ -35,7 +35,7 @@
 <li>أخطاء الجملة الإنجليزية نفسها، فهي تفريغ لكلام عفوي. قيّم نقل المعنى المقصود.</li></ul>
 <h2>الدرجات</h2><ul class="scale" id="gscale"></ul>
 <h2>قواعد</h2>
-<ul><li>لا تستعمل ترجمة آلية ولا أدوات ذكاء اصطناعي أثناء التقييم. القاموس مسموح.</li><li>لا تناقش الجمل مع المقيّم الآخر قبل أن تنتهيا معاً.</li></ul>
+<ul><li>لا تستعمل ترجمة آلية ولا أدوات ذكاء اصطناعي أثناء التقييم. القاموس مسموح.</li><li>لا تناقش الجمل مع أي مقيّم آخر قبل انتهاء الدراسة.</li></ul>
 </template>
 <script type="module">
 const SCALE=[[85,'85–100','جيد جداً','المعنى كامل، والعربية طبيعية تماماً، ولا تحتاج إلى تدقيق أو تكاد.'],[65,'65–80','جيد','المعنى شبه كامل مع هفوات بسيطة، وتحتاج إلى تدقيق خفيف.'],[45,'45–60','مقبول','الأفكار الرئيسية وصلت مع أخطاء أو حذف ملحوظ، وتحتاج إلى مراجعة جدية.'],[25,'25–40','ضعيف','وصل جزء من المعنى فقط، والرسالة مشوشة، وتحتاج إلى إعادة كتابة واسعة.'],[0,'0–20','غير مقبول','المعنى مخالف للأصل أو مفقود، ويجب أن تُترجم من جديد.']];
@@ -62,10 +62,10 @@ function sync(keepalive){
   return busy=send(keepalive).finally(()=>{busy=null})}
 async function send(keepalive){
   const ids=[...dirty],p=dirtyProfile,sent={};ids.forEach(i=>sent[i]=state.ratings[i]);
-  $('#sync').textContent='جارٍ الحفظ…';let ok=false;
-  try{const r=await api('POST',{profile:p?state.profile:undefined,ratings:sent},keepalive);ok=r.ok}catch{}
+  $('#sync').textContent='جارٍ الحفظ…';let ok=false,off=false;
+  try{const r=await api('POST',{profile:p?state.profile:undefined,ratings:sent},keepalive);ok=r.ok;off=r.status===403}catch{}
   if(ok){ids.forEach(i=>{if(state.ratings[i]===sent[i])dirty.delete(i)});if(p)dirtyProfile=false;keep()}
-  $('#sync').textContent=demo?'معاينة لا تُحتسب':ok?'محفوظ':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
+  $('#sync').textContent=demo?'معاينة لا تُحتسب':ok?'محفوظ':off?'أُوقف هذا الرابط، راسل من أرسله إليك':'محفوظ على هذا الجهاز، وسنعيد الإرسال';return ok}
 setInterval(()=>sync(),60000);addEventListener('online',()=>sync());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)sync(true)});
 function bar(){const d=done();$('#bar').hidden=false;$('#count').textContent=`${d} من ${data.items.length}`;$('#prog').max=data.items.length;$('#prog').value=d}
@@ -141,7 +141,7 @@ async function finish(){bar();const p=el('p',{role:'status',textContent:'جار�
 (async()=>{
   const fail=(h,t)=>app.replaceChildren(el('h1',{textContent:h}),el('p',{textContent:t}));
   if(!code)return fail('تحتاج إلى رابطك الشخصي','افتح الصفحة من الرابط الكامل الذي أُرسل إليك.');
-  try{const[d,s]=await Promise.all([fetch('data.json').then(r=>r.json()),api('GET')]);if(s.status===401)return fail('الرابط غير صحيح','تأكد من نسخ الرابط كاملاً، أو اطلبه من جديد ممن أرسله إليك.');if(!s.ok)throw 0;data=d;state=await s.json()}
+  try{const[d,s]=await Promise.all([fetch('data.json').then(r=>r.json()),api('GET')]);if(s.status===401)return fail('الرابط غير صحيح','تأكد من نسخ الرابط كاملاً، أو اطلبه من جديد ممن أرسله إليك.');if(s.status===403)return fail('أُوقف هذا الرابط','إجاباتك السابقة محفوظة. إذا أردت المتابعة فراسل من أرسل إليك الرابط.');if(!s.ok)throw 0;data=d;state=await s.json()}
   catch{return fail('تعذّر التحميل','تحقق من الاتصال بالإنترنت ثم أعد تحميل الصفحة. إجاباتك السابقة محفوظة.')}
   const loc=JSON.parse(localStorage.getItem(LS)||'null');if(loc){for(const i of loc.dirty||[])if(loc.ratings[i]&&(!state.ratings[i]||loc.ratings[i].t>state.ratings[i].t)){state.ratings[i]=loc.ratings[i];dirty.add(i)}if(loc.dirtyProfile&&loc.profile){state.profile=loc.profile;dirtyProfile=true}}
   let h=0;for(const c of code)h=(h*31+c.charCodeAt(0))|0;const R=rng(h),L=Object.keys(data.lectures);for(let i=L.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[L[i],L[j]]=[L[j],L[i]]}

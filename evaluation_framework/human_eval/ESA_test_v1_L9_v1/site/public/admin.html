@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>لوحة تحكم التقييم</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="brand"><img class="u" src="logo-spu.png" alt="الجامعة السورية الخاصة"><img class="f" src="logo-faculty.png" alt="كلية هندسة الذكاء الاصطناعي"></div>
+<main id="app"><p>جارٍ التحميل…</p></main>
+<div id="toast" role="status" hidden></div>
+<footer class="foot"><span>التقييم البشري للترجمة · <bdi>SPU</bdi></span></footer>
+<script type="module">
+import {el,raterName,when,status} from './ui.js';
+import {download} from './export.js';
+const app=document.querySelector('#app'),h=new URLSearchParams(location.hash.slice(1)),test=h.get('test')==='1',q=test?'?test=1':'';
+if(h.get('k'))localStorage.setItem('esa-admin',h.get('k'));
+const key=h.get('k')||localStorage.getItem('esa-admin')||'';
+const api=async(m,b,path='/api/raters')=>{const r=await fetch(path+q,{method:m,cache:'no-store',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:b&&JSON.stringify(b)});if(!r.ok)throw r.status;return r.json()};
+let data,S,at=0,tt;
+const toast=t=>{const e=document.querySelector('#toast');e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,3500)};
+const people=n=>n===0?'لا أحد':n===1?'مقيّم واحد':n===2?'مقيّمان':n<11?`${n} مقيّمين`:`${n} مقيّماً`;
+const link=r=>`${location.origin}/#k=${r.code}`;
+const text=r=>`مرحباً${r.label?' '+r.label:''}، بحاجة إلى مساعدتك في تقييم ترجمة لمشروع تخرجي. ستقرأ ${data.items.length} جملة علمية بالإنجليزية مع ترجمتها، وتعلّم الأخطاء، وتعطي كل جملة درجة. التعليمات داخل الصفحة.
+يستغرق ذلك ساعتين إلى ثلاث، ويمكنك التوقف والعودة من الرابط نفسه.
+الرابط خاص بك، فلا تشاركه، ولا تناقش الجمل مع أي مقيّم آخر، ولا تستعمل ترجمة آلية أو ذكاء اصطناعي.
+${link(r)}`;
+async function copy(t,said){
+  try{await navigator.clipboard.writeText(t)}catch{const a=el('textarea',{value:t,style:'position:fixed;opacity:0'});document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)return toast('تعذّر النسخ. انسخ النص من «المزيد».')}
+  toast(said)}
+// Runs one action: the button waits, and a failure is said, never hidden.
+const run=(b,f)=>async()=>{b.disabled=true;try{await f()}catch(e){toast(e===400?'تعذّر ذلك. الحد الأقصى 50 مقيّماً.':'لم يتم. تحقق من الاتصال ثم أعد المحاولة.')}finally{b.disabled=false}};
+const btn=(t,f,p={})=>{const b=el('button',{type:'button',textContent:t,...p});b.addEventListener('click',run(b,f));return b};
+const get=async(kind,id)=>download(kind,data,await api('GET',null,'/api/results'),id);
+
+function card(r,fresh){
+  const N=data.items.length,st=status(r,r.done,N),off=!r.active,name=el('input',{type:'text',value:r.label,maxLength:60,placeholder:'اسمه (اختياري)','aria-label':'اسم '+raterName(r.id),
+    onchange:async()=>{try{await api('PATCH',{id:r.id,label:name.value});r.label=name.value.trim();pre.textContent=text(r);toast('حُفظ الاسم')}catch{toast('لم يُحفظ الاسم. أعد المحاولة.')}},onkeydown:e=>{if(e.key==='Enter')name.blur()}}),pre=el('pre',{textContent:text(r)});
+  const say=()=>text({...r,label:name.value.trim()});
+  const files=r.done?el('p',{},'تنزيل إجاباته: ',...['xlsx','csv','json'].map(k=>btn(k==='xlsx'?'Excel':k.toUpperCase(),()=>get(k,r.id),{className:'mini'}))):null;
+  const more=el('details',{},el('summary',{textContent:'المزيد'}),pre,el('div',{className:'acts'},btn('نسخ الرابط فقط',()=>copy(link(r),'نُسخ الرابط')),
+    btn(off?'إعادة التشغيل':'إيقاف هذا المقيّم',async()=>{await api('PATCH',{id:r.id,active:off});await load();toast(off?`عاد رابط ${raterName(r.id)} إلى العمل`:`أُوقف رابط ${raterName(r.id)}. إجاباته محفوظة.`)})),
+    off?null:el('p',{className:'small soft',textContent:'الإيقاف يمنعه من فتح الرابط، ولا يحذف إجاباته. يمكنك إعادة تشغيله متى شئت.'}),files);
+  return el('section',{className:'rater'+(off?' off':'')+(fresh?' fresh':''),id:'r-'+r.id},
+    el('div',{className:'top'},el('h3',{textContent:raterName(r.id)}),el('span',{className:'chip '+({'أنهى':'ok','يعمل':'go','موقوف':'stop'}[st]||''),textContent:st})),name,
+    el('div',{className:'prog'},el('progress',{max:N,value:r.done,'aria-label':'التقدّم'}),el('span',{textContent:`${r.done} من ${N}`})),
+    r.updated?el('p',{className:'small soft',textContent:'آخر حفظ: '+when(r.updated)}):null,
+    r.done>=N?el('div',{className:'acts'},btn('تنزيل إجاباته',()=>get('xlsx',r.id),{className:'go'})):off?null:el('div',{className:'acts'},btn('نسخ الرسالة',()=>copy(say(),`نُسخت رسالة ${raterName(r.id)}. الصقها في واتساب أو البريد.`),{className:'go'}),
+      navigator.share&&matchMedia('(pointer:coarse)').matches?btn('مشاركة',()=>navigator.share({text:say()}).catch(()=>{})):null),more)}
+
+function draw(fresh=[]){
+  const N=data.items.length,on=S.raters.filter(r=>r.active||r.done>=N),off=S.raters.filter(r=>!on.includes(r)),fin=on.filter(r=>r.done>=N).length,any=S.raters.some(r=>r.done);
+  const num=el('input',{type:'number',id:'num',min:1,max:20,value:1,required:true,inputMode:'numeric'}),step=d=>()=>{num.value=Math.min(20,Math.max(1,(+num.value||1)+d))};
+  const add=el('button',{className:'go',textContent:'إضافة'}),form=el('form',{className:'add'},el('label',{className:'q',htmlFor:'num',textContent:'كم شخصاً تريد إضافته؟'}),
+    el('div',{className:'acts'},el('div',{className:'step'},el('button',{type:'button',textContent:'+','aria-label':'زيادة',onclick:step(1)}),num,el('button',{type:'button',textContent:'−','aria-label':'إنقاص',onclick:step(-1)})),add));
+  form.addEventListener('submit',e=>{e.preventDefault();run(add,async()=>{const {made}=await api('POST',{count:+num.value});await load(made);document.querySelector('#r-'+made[0])?.scrollIntoView({behavior:'smooth',block:'center'});toast(made.length===1?'أُضيف. انسخ رسالته وأرسلها إليه.':'أُضيفوا. انسخ رسالة كل واحد وأرسلها إليه.')})()});
+  const refresh=btn('تحديث',async()=>{await load();toast('حُدّثت الأرقام')},{className:'mini'});
+  app.replaceChildren(...[el('h1',{textContent:'لوحة تحكم التقييم'}),test?el('p',{className:'demo',textContent:'وضع التجربة: هذه الحسابات لا تدخل في النتائج.'}):null,form,
+    el('div',{className:'line'},el('h2',{textContent:'المقيّمون'}),refresh),
+    el('p',{textContent:on.length?`${people(on.length)}، ${fin?'أنهى منهم '+fin:'ولم ينهِ أحد بعد'}.${fin<on.length?' لكل واحد رسالة فيها رابطه الخاص: انسخها وأرسلها إليه.':''}`:'لا يوجد مقيّمون بعد. أضف أول واحد من الأعلى.'}),
+    el('div',{className:'raters'},...on.map(r=>card(r,fresh.includes(r.id)))),
+    off.length?el('details',{className:'offs'},el('summary',{textContent:`الموقوفون (${off.length})`}),el('div',{className:'raters'},...off.map(r=>card(r)))):null,
+    el('h2',{textContent:'النتائج والبيانات'}),
+    el('div',{className:'acts'},el('a',{className:'btn go',href:`results.html#k=${S.resultsKey}${test?'&test=1':''}`,target:'_blank',rel:'noopener',textContent:'عرض النتائج'}),
+      ...[['xlsx','تنزيل Excel'],['csv','CSV'],['json','JSON']].map(([k,t])=>{const b=btn(t,()=>get(k));b.disabled=!any;return b})),
+    el('p',{className:'small soft',textContent:any?'ملف Excel للقراءة، وملفا CSV وJSON للتحليل. تضم الملفات إجابات الجميع، ولا تضم الأسماء ولا الروابط.':'تعمل أزرار التنزيل عند وصول أول إجابة.'}),
+    el('p',{className:'small soft',textContent:`تصبح النتيجة نهائية عندما ينهي مقيّمان على الأقل ${N} جملة ولا يبقى مقيّم لم ينهِ. أوقف من لن يكمل.`})].filter(Boolean))}
+async function load(fresh){S=await api('GET');at=Date.now();draw(fresh)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S&&Date.now()-at>60000&&document.activeElement?.type!=='text')load().catch(()=>{})});
+(async()=>{const fail=(a,b)=>app.replaceChildren(el('h1',{textContent:a}),el('p',{textContent:b}));
+  try{data=await fetch('data.json').then(r=>r.json());await load()}catch(e){e===401?fail('هذه الصفحة لصاحب الدراسة','افتحها من رابط لوحة التحكم الكامل.'):fail('تعذّر التحميل','تحقق من الاتصال ثم أعد تحميل الصفحة.')}})();
+</script></body></html>
