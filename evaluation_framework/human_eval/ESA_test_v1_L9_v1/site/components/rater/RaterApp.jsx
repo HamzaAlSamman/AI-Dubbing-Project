@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { Foot, Icon, Loading, Logos, Message, Top } from '../Shell';
+import { Done, Foot, Icon, Loading, Logos, Message, Top } from '../Shell';
 import { Guide } from './Criteria';
 import RateCard from './RateCard';
 import Steps from './Steps';
@@ -66,55 +66,73 @@ export default function RaterApp() {
       </div>
     </dialog>
   );
-  const helpBtn = <button className="btn small" onClick={() => dlg.current.showModal()}><Icon name="book" size={18} />التعليمات</button>;
+  const helpBtn = <button className="help" onClick={() => dlg.current.showModal()}><Icon name="book" /><span>التعليمات</span></button>;
 
   if (view.name === 'loading') return <><Top /><Loading /><Foot /></>;
   if (view.name === 'fail') { const [icon, h, t] = FAIL[view.i]; return <><Top /><Message icon={icon} title={h}>{t}</Message><Foot /></>; }
   if (view.name === 'welcome') return <><Top /><Welcome session={s} onDone={(p) => { s.setProfile(p); go('guide'); }} /><Foot /></>;
   if (view.name === 'guide') return (
     <><Top /><main className="wrap page"><Steps at={1} /><h1 className="title">طريقة التقييم</h1>
-      <div className="card"><Guide /></div>
-      <div className="actions end"><button className="btn go" data-next onClick={() => go('train', 0)}>ابدأ بثلاثة أمثلة تدريبية<Icon name="next" /></button></div></main><Foot /></>
+      <Guide />
+      <div className="next-row"><button className="btn go big-go" data-next onClick={() => go('train', 0)}>ابدأ بثلاثة أمثلة تدريبية<Icon name="next" /></button></div></main><Foot /></>
   );
   if (view.name === 'train') { const t = TRAIN[view.i]; return (
-    <><header className="bar"><div className="wrap"><Logos /><span className="grow" />{helpBtn}</div></header>
-      <main className="wrap page work"><Steps at={2} />
-        <RateCard key={view.n} item={t} check={t} saved={drafts.current[t.id]} title={`مثال تدريبي ${view.i + 1} من ${TRAIN.length}`} meta="لا يدخل في النتائج"
-          onLeave={(d) => { drafts.current[t.id] = d; }} onBack={view.i ? () => go('train', view.i - 1) : null} onDone={() => (TRAIN[view.i + 1] ? go('train', view.i + 1) : trained())} />
-      </main>{help}</>
+    <div className="app">
+      <Head count={<>مثال تدريبي <b>{view.i + 1}</b> من {TRAIN.length}</>} segs={TRAIN.map((x, i) => ({ n: 1, done: i < view.i ? 1 : 0, now: i === view.i }))} label={`المثال ${view.i + 1} من ${TRAIN.length}`} side={<span className="sync demo">لا يدخل في النتائج</span>} tools={helpBtn} />
+      <RateCard key={view.n} item={t} check={t} saved={drafts.current[t.id]}
+        onLeave={(d) => { drafts.current[t.id] = d; }} onBack={view.i ? () => go('train', view.i - 1) : null} onDone={() => (TRAIN[view.i + 1] ? go('train', view.i + 1) : trained())} />
+      {help}</div>
   ); }
   if (view.name === 'trained') return (
-    <><Top /><main className="wrap page center"><Steps at={3} /><div className="message card"><span className="badge-icon ok"><Icon name="check" size={28} /></span><h1>انتهى التدريب</h1>
+    <><Top /><main className="wrap page center"><Steps at={3} /><Done title="انتهى التدريب">
       <p>الأمثلة الثلاثة لا تدخل في النتائج. من الآن تُحتسب إجاباتك. النص الرمادي حول الجملة للسياق فقط، فقيّم الجملة الواضحة وحدها.</p>
-      <button className="btn go" data-next onClick={resume}>ابدأ التقييم<Icon name="next" /></button></div></main><Foot /></>
+      <button className="btn go big-go" data-next onClick={resume}>ابدأ التقييم<Icon name="next" /></button></Done></main><Foot /></>
   );
 
-  const done = s.done(), N = all.length;
-  const bar = (
-    <header className="bar"><div className="wrap">
-      <Logos />
-      <div className="progress"><span className="count" id="count">أنجزت <b>{done}</b> من {N}</span><div className="meter" role="progressbar" aria-labelledby="count" aria-valuemin={0} aria-valuemax={N} aria-valuenow={done}><i style={{ width: `${(100 * done) / N}%` }} /></div></div>
-      <span className={'sync ' + sync} role="status">{SYNC[sync] && <>{sync === 'saved' && <Icon name="check" size={16} />}{SYNC[sync]}</>}</span>
-      {helpBtn}
-    </div>{STRIP[sync] && <p className="strip" role="alert"><Icon name="alert" size={18} />{STRIP[sync]}</p>}</header>
+  const done = s.done(), N = all.length, i = view.i, it = view.name === 'item' ? all[i] : null;
+  // One part of the bar for each lecture, in this rater's order.
+  const segs = [];
+  for (const x of all) { const last = segs[segs.length - 1], d = s.state.ratings[x.id] ? 1 : 0; if (last?.lec === x.lec) { last.n++; last.done += d; } else segs.push({ lec: x.lec, n: 1, done: d, now: it?.lec === x.lec }); }
+  const next = it && open(), old = it && s.state.ratings[it.id];
+  const head = (
+    <Head count={it ? <><span className="sr">الجملة </span><b>{i + 1}</b> من {N}</> : <>أنجزت <b>{done}</b> من {N}</>} h1={!!it} segs={segs} label={`أنجزت ${done} من ${N}`}
+      back={old && next !== i && <button type="button" className="return" onClick={resume}>{next < 0 ? 'إنهاء المراجعة' : `العودة إلى الجملة ${next + 1}`}<Icon name="next" size={16} /></button>}
+      side={<span className={'sync ' + sync} role="status">{SYNC[sync] && <><Icon name={sync === 'saved' ? 'cloud' : sync === 'saving' ? 'refresh' : 'eye'} size={20} /><span>{SYNC[sync]}</span></>}</span>}
+      tools={helpBtn} strip={STRIP[sync]} />
   );
-  if (view.name === 'item') {
-    const i = view.i, it = all[i], L = s.data.lectures[it.lec], next = open(), old = s.state.ratings[it.id];
+  if (it) {
+    const L = s.data.lectures[it.lec];
     return (
-      <>{bar}<main className="wrap page work">
-        <RateCard key={view.n} item={it} saved={drafts.current[it.id] || old} title={`الجملة ${i + 1} من ${N}`}
-          meta={<a href={L.page} target="_blank" rel="noopener noreferrer" dir="ltr">MIT {L.course}, {L.speaker}</a>}
-          extra={old && next !== i && <button type="button" className="link" onClick={resume}>{next < 0 ? 'إنهاء المراجعة' : `العودة إلى الجملة ${next + 1}`}</button>}
+      <div className="app">{head}
+        <RateCard key={view.n} item={it} saved={drafts.current[it.id] || old}
+          meta={<a href={L.page} target="_blank" rel="noopener noreferrer">MIT {L.course}, {L.speaker}</a>}
           onLeave={(d) => left(it.id, old, d)} onBack={i ? () => go('item', i - 1) : null} onDone={(x) => rated(i, x)} />
-      </main>{help}</>
+        {help}</div>
     );
   }
   if (view.name === 'rest') return (
-    <>{bar}<main className="wrap page center"><div className="message card"><span className="badge-icon ok"><Icon name="check" size={28} /></span><h1>انتهت جمل هذه المحاضرة</h1>
+    <div className="app">{head}<main className="wrap page center"><Done title="انتهت جمل هذه المحاضرة">
       <p>أنجزت {done} من {N} جملة. يمكنك إغلاق الصفحة والعودة لاحقاً من الرابط نفسه، أو المتابعة الآن.</p>
-      <button className="btn go" data-next onClick={() => go('item', view.i)}>متابعة<Icon name="next" /></button></div></main>{help}<Foot /></>
+      <button className="btn go big-go" data-next onClick={() => go('item', view.i)}>متابعة<Icon name="next" /></button></Done></main>{help}</div>
   );
-  return <>{bar}<Finish key={view.n} session={s} review={() => go('item', 0)} />{help}<Foot /></>;
+  return <div className="app">{head}<Finish key={view.n} session={s} review={() => go('item', 0)} />{help}</div>;
+}
+
+function Head({ count, h1 = true, segs, label, back, side, tools, strip }) {
+  const T = h1 ? 'h1' : 'p', sum = segs.reduce((a, x) => a + x.n, 0), done = segs.reduce((a, x) => a + x.done, 0);
+  return (
+    <header className="head">
+      <div className="head-in">
+        <Logos />
+        <div className="mid"><T id="at" tabIndex={-1} className="count">{count}</T>{back}</div>
+        <div className="tools">{side}{tools}</div>
+        <div className="segs" role="progressbar" aria-label="التقدّم" aria-valuetext={label} aria-valuemin={0} aria-valuemax={sum} aria-valuenow={done}>
+          {segs.map((x, k) => <i key={k} className={x.now ? 'now' : ''} style={{ flexGrow: x.n }}><u style={{ width: `${(100 * x.done) / x.n}%` }} /></i>)}
+        </div>
+      </div>
+      {strip && <p className="strip" role="alert"><Icon name="alert" size={18} />{strip}</p>}
+    </header>
+  );
 }
 
 function Finish({ session, review }) {
@@ -122,15 +140,13 @@ function Finish({ session, review }) {
   const send = () => { setArrived(null); session.sync().then(setArrived); };
   useEffect(send, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
-    <main className="wrap page center"><div className="message card">
-      <span className={'badge-icon' + (arrived ? ' ok' : '')}><Icon name={arrived ? 'check' : arrived === false ? 'alert' : 'refresh'} size={28} /></span>
-      <h1>اكتمل التقييم، شكراً لك</h1>
+    <main className="wrap page center"><Done title="اكتمل التقييم، شكراً لك" icon={arrived ? 'check' : arrived === false ? 'alert' : 'refresh'}>
       <p role="status">{session.demo ? 'هذه معاينة، ولم تُرسل أي إجابة.' : arrived === null ? 'جارٍ حفظ آخر الإجابات…' : arrived ? 'وصلت إجاباتك كلها. يمكنك إغلاق الصفحة.' : 'لم تصل آخر الإجابات بعد، وهي محفوظة على هذا الجهاز. تحقق من الاتصال ثم أعد الإرسال.'}</p>
       <div className="actions">
         {arrived === false && <button className="btn go" onClick={send}><Icon name="refresh" />إعادة الإرسال</button>}
         <button className="btn" onClick={review}>مراجعة إجاباتي</button>
         <button className="btn" onClick={() => save('ratings.json', JSON.stringify(session.state), 'application/json')}><Icon name="download" />تنزيل نسخة من إجاباتي</button>
       </div>
-    </div></main>
+    </Done></main>
   );
 }

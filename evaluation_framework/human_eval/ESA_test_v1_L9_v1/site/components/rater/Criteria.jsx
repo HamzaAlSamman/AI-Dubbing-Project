@@ -12,7 +12,7 @@ const Ref = ({ href, children }) => <a href={href} target="_blank" rel="noopener
 
 export function Criteria() {
   return (
-    <section className="card crit" id="criteria" aria-labelledby="crit-h">
+    <section className="crit" id="criteria" aria-labelledby="crit-h">
       <h2 id="crit-h">معايير التقييم</h2>
       <p>نستعمل معيار <b><bdi>ESA</bdi></b> (<bdi>Error Span Annotation</bdi>)، وهو المعيار الأساسي للتقييم البشري في مسابقة الترجمة الآلية <bdi>WMT 2025</bdi>. لكل جملة خطوتان:</p>
       <h3><span className="num">1</span>علّم الأخطاء وحدّد شدتها</h3>

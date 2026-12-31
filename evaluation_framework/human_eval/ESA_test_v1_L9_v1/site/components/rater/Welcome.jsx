@@ -36,9 +36,9 @@ export default function Welcome({ session, onDone }) {
     <>
       <Cover title="تقييم ترجمة المحاضرات العلمية">
         <ul className="facts">
-          <li><Icon name="list" /><b>{N}</b> جملة</li>
-          <li><Icon name="school" /><b>{L}</b> محاضرة جامعية</li>
-          <li><Icon name="clock" />ساعتان إلى ثلاث، على عدة جلسات</li>
+          <li><b>{N}</b>جملة</li>
+          <li><b>{L}</b>محاضرة جامعية</li>
+          <li><b><bdi dir="ltr">2–3</bdi></b>ساعات، على عدة جلسات</li>
         </ul>
       </Cover>
       <main className="wrap page">

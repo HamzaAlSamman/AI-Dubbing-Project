@@ -1,6 +1,6 @@
 'use client';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Foot, Icon, Loading, Logos, Message, Top } from '../Shell';
+import { Foot, Icon, Loading, Message, Top } from '../Shell';
 import { hashParams, raterName, status, when } from '@/lib/common';
 import { download } from '@/lib/export';
 
@@ -68,10 +68,10 @@ export default function AdminApp() {
 
   return (
     <>
-      <header className="bar"><div className="wrap"><Logos /><strong className="bar-t">لوحة تحكم التقييم</strong><span className="grow" />
-        <Act tools={tools} className="btn small" run={async () => { await load(); say('حُدّثت الأرقام'); }}><Icon name="refresh" size={18} />تحديث</Act></div></header>
+      <Top />
       <main className="wrap page admin">
-        <h1 className="sr">لوحة تحكم التقييم</h1>
+        <div className="page-h"><h1>لوحة تحكم التقييم</h1>
+          <Act tools={tools} className="btn small" run={async () => { await load(); say('حُدّثت الأرقام'); }}><Icon name="refresh" size={18} />تحديث</Act></div>
         {test && <p className="notice gold"><Icon name="alert" />وضع التجربة: هذه الحسابات لا تدخل في النتائج.</p>}
         <section className="tiles" aria-label="ملخص">
           <div className="tile"><span>المقيّمون</span><b>{on.length}</b></div>

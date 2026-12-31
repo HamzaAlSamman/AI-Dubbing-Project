@@ -22,6 +22,8 @@ const PATHS = {
   pause: 'M9 6v12M15 6v12',
   play: 'M16 6l-9 6 9 6z',
   list: 'M4 7h16M4 12h16M4 17h10',
+  cloud: 'M7 18h10a4 4 0 00.6-7.95A6 6 0 006.2 9.6 4.2 4.2 0 007 18zM9.5 13.5l2 2 3.5-3.5',
+  eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12zM12 9.2a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6z',
   school: 'M12 5l10 4.5-10 4.5L2 9.5zM6 11.5V16c3.5 2.7 8.5 2.7 12 0v-4.5',
 };
 export const Icon = ({ name, size = 20 }) => (
@@ -37,13 +39,12 @@ export const Logos = () => (
   </div>
 );
 
-export const Top = () => <header className="top"><div className="wrap"><Logos /></div></header>;
+export const Top = ({ children }) => <header className="top"><div className="wrap"><Logos />{children}</div></header>;
 
 export const Cover = ({ title, children }) => (
   <section className="cover" aria-label={title}>
     <div className="wrap">
-      <p className="cover-uni">الجامعة السورية الخاصة · كلية هندسة الذكاء الاصطناعي</p>
-      <p className="cover-dep">هندسة الذكاء الصنعي وعلوم البيانات</p>
+      <p className="cover-dep">الجامعة السورية الخاصة · كلية هندسة الذكاء الاصطناعي</p>
       <h1>{title}</h1>
       <p className="cover-sub">الدبلجة الآلية للمحاضرات التعليمية من الإنجليزية إلى العربية الفصحى</p>
       {children}
@@ -51,7 +52,7 @@ export const Cover = ({ title, children }) => (
   </section>
 );
 
-export const Foot = () => <footer className="foot"><div className="wrap">التقييم البشري للترجمة · <bdi>SPU</bdi></div></footer>;
+export const Foot = () => <footer className="foot"><div className="wrap">التقييم البشري للترجمة · هندسة الذكاء الصنعي وعلوم البيانات · <bdi>SPU</bdi></div></footer>;
 
 export const Loading = () => (
   <main className="wrap page" aria-busy="true">
@@ -62,6 +63,10 @@ export const Loading = () => (
 
 export const Message = ({ icon = 'alert', title, children }) => (
   <main className="wrap page center">
-    <div className="message card"><span className="badge-icon"><Icon name={icon} size={28} /></span><h1>{title}</h1><p>{children}</p></div>
+    <div className="message"><span className="badge-icon"><Icon name={icon} size={34} /></span><h1>{title}</h1><p>{children}</p></div>
   </main>
+);
+
+export const Done = ({ icon = 'check', title, children }) => (
+  <div className="message"><span className={'badge-icon' + (icon === 'check' ? ' ok' : '')} key={icon}><Icon name={icon} size={40} /></span><h1>{title}</h1>{children}</div>
 );
