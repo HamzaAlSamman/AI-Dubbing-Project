@@ -68,4 +68,27 @@ Rule: AFTER_DEMUCS_RULE.md, decided on the 15 test lectures, NOT on this.
 - a / b / c: PHY02 14.9 / 13.9 / 14.3; MAT06 8.3 / 9.7 / 14.1; CS03 9.1 / 11.2 / 13.2; CHE02 6.7 / 6.7 / 6.3; ENG01 8.7 / 8.2 / 13.3.
 - Machine check: one lecture transcribed again, 478 of 478 words the same. Demucs input = the source videos' own audio, not the re-compressed excerpts (written before any result).
 - The scoring step stopped once because the frozen scorer wants a run-time field; it was added from the saved times before any number was seen.
-- Test, 15 lectures: pending, about 22:45 local.
+
+## S02 after Demucs: TEST, 15 lectures, 10,141 words (finished 2026-12-31, 20:45 local)
+| | mean WER per lecture | pooled |
+|---|---|---|
+| (a) original | 7.40% [6.03, 8.84] | 7.31% |
+| (b) Demucs | 7.21% [5.88, 8.56] | 7.13% |
+| (c) Demucs, then S02 | 7.90% [6.47, 9.24] | 7.93% |
+
+| difference, points | (c)-(b), primary | (b)-(a) | (c)-(a) |
+|---|---|---|---|
+| WER | **+0.69 [0.07, 1.39]** | -0.19 [-0.69, 0.16] | +0.50 [-0.19, 1.24] |
+| pooled WER | +0.80 [0.09, 1.53] | -0.18 [-0.66, 0.17] | +0.62 [-0.13, 1.38] |
+| CER | +0.37 [0.01, 0.71] | -0.12 [-0.30, 0.03] | +0.25 [-0.11, 0.61] |
+| insertions | +0.46 [-0.07, 1.03] | -0.23 [-0.46, -0.02] | +0.24 [-0.34, 0.86] |
+| substitutions + deletions | +0.34 [-0.23, 0.99] | +0.05 [-0.31, 0.33] | +0.38 [-0.13, 0.99] |
+
+Errors, substitutions / deletions / insertions: (a) 241 / 248 / 252; (b) 232 / 262 / 229; (c) 263 / 265 / 276.
+WER % a / b / c: PHY03 3.4 / 2.7 / 3.4; PHY04 9.4 / 9.6 / 11.5; MAT02 11.5 / 8.4 / 9.8; MAT03 13.4 / 12.8 / 11.8; MAT04 9.5 / 9.5 / 9.1; MAT05 6.1 / 6.9 / 5.6; CS01 6.3 / 6.2 / 6.3; CS02 5.7 / 5.6 / 5.6; CHE03 9.2 / 9.6 / 9.8; CHE04 6.1 / 6.1 / 9.2; BIO02 5.6 / 5.6 / 6.8; BIO03 5.0 / 5.1 / 6.6; BIO04 3.1 / 3.1 / 2.6; ENG02 9.2 / 9.8 / 10.0; ECO01 7.5 / 7.3 / 10.3. With S02: 10 worse, 4 better, 1 same.
+
+- **Verdict by the rule written before the run:** the primary interval is above zero, so S02 harms recognition in its real place, and bypassing it before recognition is proposed. No setting changed; the decision is Hamza's.
+- The harm is small and the interval's lower end is near zero (0.07). No WER benefit of Demucs alone is established either.
+- Recognition on clean lectures only; nothing about how S02 sounds or about strong noise.
+- The run stopped on 12-29 at 24 of 30 transcripts (the PC session ended) and was resumed on 12-31 with the same code and settings. Machine check: PHY03 (c) transcribed again, 610 of 610 words the same.
+- Recomputed in the project thread from the rounded per-lecture values: means 7.40 / 7.22 / 7.89; (c)-(b) +0.67 [0.05, 1.34].

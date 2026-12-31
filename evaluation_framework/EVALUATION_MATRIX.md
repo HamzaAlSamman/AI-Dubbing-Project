@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 و2026-12-27 بنتائج صوت خالد)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 و2026-12-27 بنتائج صوت خالد، و2026-12-31 بنتيجة S02 بعد Demucs)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -17,21 +17,22 @@
 ## الملخص
 | الحالة | العدد |
 |---|---|
-| measured | 128 |
+| measured | 132 |
 | pilot | 50 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **201** |
+| **المجموع** | **205** |
 
 | الحكم على المعايير | العدد |
 |---|---|
-| متحقق (met) | 20 |
-| غير متحقق (not_met) | 22 |
+| متحقق (met) | 21 |
+| غير متحقق (not_met) | 24 |
 | غير محسوم (undetermined) | 36 |
 
 الأسطر التي حُسبت أو حُدّثت في الطور 0 تذكر في مصدرها سكربتاً من `phase0/`؛ التفاصيل في `PHASE0_RESULTS.md`.
 
 ## الجدول
+
 ### S01 استخراج الصوت
 
 | المقياس | البيانات | النظام | القيمة | CI95 | n | الحالة | المعيار | نوعه | الحكم | المصدر | ملاحظات |
@@ -58,7 +59,10 @@
 | ΔWER، عدم دونية (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +0.85 | [-0.01, 1.64] | 15 | measured | ≤ 0 والحد الأعلى ≤ +0.5 | proposed | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | بتجميع الكلمات +1.01 [0.15, 1.74]؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
 | ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 calibration (5 محاضرات) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +3.15 | [-0.09, 6.39] | 5 | measured |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 9.58% ← 12.73%؛ S02 على الصوت الأصلي لا بعد Demucs؛ محاضرات نظيفة |
 | ΔWER بمرجع بشري (نقطة) | AED_Bench_test_v1 calibration + ضجيج وردي 10 dB (5 محاضرات) | مع S02 ناقص بدونه، Whisper large-v3 CPU | +4.05 | [1.42, 6.69] | 5 | pilot |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 11.05% ← 15.10%؛ استكشافي؛ الضجيج وحده رفع WER ‏+1.48 [-0.71, 3.67]؛ ليس بعد Demucs |
-| ΔWER بمرجع بشري على محاضرات | محاضرات فيها ضجيج حقيقي، أو بعد Demucs | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | لم يُقس؛ الضجيج المضاف 10 dB في الصف السابق |
+| ΔWER بعد Demucs، موضعه الحقيقي (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | Demucs ثم S02 ناقص Demucs، Whisper large-v3 CPU | +0.69 | [0.07, 1.39] | 15 | measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 7.21% ← 7.90%؛ القاعدة مكتوبة قبل التشغيل: يضر في موضعه؛ الأثر صغير؛ محاضرات نظيفة |
+| ΔWER بعد Demucs، عدم دونية (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | Demucs ثم S02 ناقص Demucs، Whisper large-v3 CPU | +0.69 | [0.07, 1.39] | 15 | measured | ≤ 0 والحد الأعلى ≤ +0.5 | proposed | not_met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | بتجميع الكلمات +0.80 [0.09, 1.53] |
+| ΔWER بعد Demucs (نقطة) | AED_Bench_test_v1 calibration (5 محاضرات) | Demucs ثم S02 ناقص Demucs، Whisper large-v3 CPU | +2.29 | [0.39, 4.20] | 5 | measured |  | none | n/a | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 9.94% ← 12.24%؛ للعلم فقط |
+| ΔWER بمرجع بشري على محاضرات | محاضرات فيها ضجيج حقيقي | S02 |  |  |  | not_measured | انخفاض دالّ وعدم ارتفاع على النظيف | preserved | undetermined |  | لم يُقس؛ الضجيج المضاف 10 dB في الصف السابق |
 
 ### S03 فصل الكلام
 
@@ -73,6 +77,7 @@
 | تسرّب مسموع (3 مستمعين) | EVAL_clips_v1 | Demucs |  |  |  | not_measured | 0 مقاطع | preserved | undetermined |  |  |
 | RTF (CPU) | EVAL_clips_v1 | Demucs | 2–3.6 |  |  | invalid | جهاز غير مشغول | preserved | not_met | pc:evaluation/S03/reports/S03_REPORT_v1.md | ملوّث بتشغيلات متوازية |
 | مقاطع حقيقية يتعرّف فيها Whisper على كلمات في no_vocals | EVAL_clips_v1 حقيقي | Demucs | 18/36 | [0.34, 0.66] Wilson | 36 | measured | 0 مقاطع بكلام مفهوم (استماع) | preserved | undetermined | pc:evaluation/S03/runs/baseline_htdemucs_v1/results.json; phase0/e05_s03_ci.py | مقياس ملوّث بهلوسة Whisper (تقرير S03)؛ الأعلى: EDU006_c1 75، EDU005_c1 63، EDU003 43–56، EDU010_c3 42 كلمة متماسكة؛ يحتاج استماعاً |
+| ΔWER، عدم دونية (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | Demucs ناقص الأصلي، Whisper large-v3 CPU | -0.19 | [-0.69, 0.16] | 15 | measured | ≤ 0 والحد الأعلى ≤ +0.5 | proposed | met | evaluation_framework/s02_wer/S02_WER_RESULTS.md | 7.40% ← 7.21%؛ لا تحسّن مثبت، ولا ضرر يتجاوز الهامش المقترح |
 
 ### S04 التفريغ
 
