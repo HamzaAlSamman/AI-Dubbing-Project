@@ -176,12 +176,12 @@ input::placeholder { color: #6b778d; opacity: 1; }
 .tgt .text { font-size: 1.32rem; line-height: 2.2; padding-block: 2px; }
 .w { cursor: pointer; border-radius: 7px; padding: 4px 3px; border-bottom: 2px solid transparent; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
 @media (hover: hover) { .w:hover { background: var(--navy-soft); } }
-.gap { padding-block: 4px; border-bottom: 2px solid transparent; }
+.gap { padding: 4px 1px; margin-inline: -1px; border-bottom: 2px solid transparent; } /* overlaps its neighbours by 1px: no hairline between words on fractional screens */
 .w.minor, .gap.minor { background: #fdeebf; border-bottom: 2px dashed var(--gold-ink); }
 .w.major, .gap.major { background: var(--red-bg); border-bottom: 2px solid var(--red-ink); }
 .w.none, .gap.none { background: #dfe6f1; border-bottom: 2px dotted var(--navy); }
 .w.start, .gap.start { background: var(--navy); color: #fff; }
-.w:has(+ .gap) { border-end-end-radius: 0; border-start-end-radius: 0; } .gap + .w { border-end-start-radius: 0; border-start-start-radius: 0; }
+.w:has(+ .gap), .gap + .w { border-radius: 0; } /* square, because Latin words inside Arabic run the other way */
 .hint { color: var(--soft); font-size: .92rem; } .hint:not(:empty) { margin-top: 8px; }
 .hint.live { color: var(--navy); font-weight: 700; }
 .errs { display: grid; gap: 10px; margin-top: 12px; }
