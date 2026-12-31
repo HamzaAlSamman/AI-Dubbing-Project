@@ -48,11 +48,11 @@ function draw(fresh=[]){
   const num=el('input',{type:'number',id:'num',min:1,max:20,value:1,required:true,inputMode:'numeric'}),step=d=>()=>{num.value=Math.min(20,Math.max(1,(+num.value||1)+d))};
   const add=el('button',{className:'go',textContent:'إضافة'}),form=el('form',{className:'add'},el('label',{className:'q',htmlFor:'num',textContent:'كم شخصاً تريد إضافته؟'}),
     el('div',{className:'acts'},el('div',{className:'step'},el('button',{type:'button',textContent:'+','aria-label':'زيادة',onclick:step(1)}),num,el('button',{type:'button',textContent:'−','aria-label':'إنقاص',onclick:step(-1)})),add));
-  form.addEventListener('submit',e=>{e.preventDefault();run(add,async()=>{const {made}=await api('POST',{count:+num.value});await load(made);document.querySelector('#r-'+made[0])?.scrollIntoView({behavior:'smooth',block:'center'});toast(made.length===1?'أُضيف. انسخ رسالته وأرسلها إليه.':'أُضيفوا. انسخ رسالة كل واحد وأرسلها إليه.')})()});
+  form.addEventListener('submit',e=>{e.preventDefault();run(add,async()=>{const {made}=await api('POST',{count:+num.value});await load(made);document.querySelector('#r-'+made[0])?.scrollIntoView({behavior:'smooth',block:'center'});toast(made.length===1?'تمت الإضافة. انسخ رسالته وأرسلها إليه.':'تمت الإضافة. انسخ رسالة كل واحد وأرسلها إليه.')})()});
   const refresh=btn('تحديث',async()=>{await load();toast('حُدّثت الأرقام')},{className:'mini'});
   app.replaceChildren(...[el('h1',{textContent:'لوحة تحكم التقييم'}),test?el('p',{className:'demo',textContent:'وضع التجربة: هذه الحسابات لا تدخل في النتائج.'}):null,form,
     el('div',{className:'line'},el('h2',{textContent:'المقيّمون'}),refresh),
-    el('p',{textContent:on.length?`${people(on.length)}، ${fin?'أنهى منهم '+fin:'ولم ينهِ أحد بعد'}.${fin<on.length?' لكل واحد رسالة فيها رابطه الخاص: انسخها وأرسلها إليه.':''}`:'لا يوجد مقيّمون بعد. أضف أول واحد من الأعلى.'}),
+    el('p',{textContent:on.length?`${people(on.length)}. أنهى التقييم: ${fin}.${fin<on.length?' لكل واحد رسالة فيها رابطه الخاص: انسخها وأرسلها إليه.':''}`:'لا يوجد مقيّمون بعد. أضف أول واحد من الأعلى.'}),
     el('div',{className:'raters'},...on.map(r=>card(r,fresh.includes(r.id)))),
     off.length?el('details',{className:'offs'},el('summary',{textContent:`الموقوفون (${off.length})`}),el('div',{className:'raters'},...off.map(r=>card(r)))):null,
     el('h2',{textContent:'النتائج والبيانات'}),
