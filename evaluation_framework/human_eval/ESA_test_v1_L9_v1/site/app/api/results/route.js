@@ -1,5 +1,5 @@
 // All answers, for the study owner only. Private labels and codes are never included. Test accounts are left out unless ?test=1.
-import { bearer, isAdmin, isTest, json, read, roster } from '../lib/roster.js';
+import { bearer, isAdmin, isTest, json, read, roster } from '@/lib/roster';
 
 export async function GET(req) {
   if (!isAdmin(req) && !(process.env.RESULTS_KEY && bearer(req) === process.env.RESULTS_KEY)) return json({ error: 'key' }, 401);

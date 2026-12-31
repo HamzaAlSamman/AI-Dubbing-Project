@@ -1,6 +1,18 @@
 {
   "name": "l9-esa",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "dependencies": { "@vercel/blob": "3.0.1" }
+  "engines": { "node": ">=20.9" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.1",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
 }

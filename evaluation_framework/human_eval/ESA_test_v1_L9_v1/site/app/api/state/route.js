@@ -1,5 +1,5 @@
 // A rater's own progress. The personal code travels in the Authorization header.
-import { bearer, findByCode, json, read, write } from '../lib/roster.js';
+import { bearer, findByCode, json, read, write } from '@/lib/roster';
 
 const path = (id) => `ratings/${id}.json`;
 const load = async (id) => (await read(path(id)))?.data || { rater: id, profile: null, ratings: {} };

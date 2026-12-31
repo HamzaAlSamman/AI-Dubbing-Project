@@ -1,6 +1,6 @@
 // The control panel: list, add, rename, stop and restart raters. Study owner only.
 import { randomBytes } from 'node:crypto';
-import { edit, isAdmin, isTest, json, read, roster } from '../lib/roster.js';
+import { edit, isAdmin, isTest, json, read, roster } from '@/lib/roster';
 
 const MAX = 50;
 const testMode = (req) => new URL(req.url, 'http://x').searchParams.get('test') === '1';

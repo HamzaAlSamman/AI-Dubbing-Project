@@ -1,6 +1,6 @@
 // Downloads: an Excel workbook to read, CSV and JSON to analyse. No codes and no private labels.
-import { DOM, save, status } from './ui.js';
-import { band, split } from './stats.js';
+import { DOM, save, status } from './common';
+import { band, split } from './stats';
 
 const count = (x, s) => x.errors.filter((e) => e.sev === s).length;
 const errors = (x, minor, major, gone) => x.errors.map((e) => `${e.sev === 'major' ? major : minor}: ${e.missing ? gone + ' ' : ''}${e.text || ''}`.trim()).join(' | ');
