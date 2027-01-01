@@ -1,4 +1,4 @@
-# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 و2026-12-27 بنتائج صوت خالد، و2026-12-31 بنتيجة S02 بعد Demucs)
+# مصفوفة التقييم الحالية للمشروع (2026-12-20، حُدّثت 2026-12-21 بنتائج الطور 0، و2026-12-22 بنتائج AED_Bench_test_v1، و2026-12-26 و2026-12-27 بنتائج صوت خالد، و2026-12-31 بنتيجة S02 بعد Demucs، و2027-01-01 باختيار الصوت)
 
 > مولَّدة آلياً من `evaluation_matrix.csv` بالأمر:
 > `python -m eval_framework.cli matrix evaluation_matrix.csv --md body.md`
@@ -18,10 +18,10 @@
 | الحالة | العدد |
 |---|---|
 | measured | 132 |
-| pilot | 50 |
+| pilot | 57 |
 | invalid | 3 |
 | not_measured | 20 |
-| **المجموع** | **205** |
+| **المجموع** | **212** |
 
 | الحكم على المعايير | العدد |
 |---|---|
@@ -234,6 +234,13 @@
 | فرق CER بعد قص صمت الأطراف (نقطة) | AED_Bench_test_v1 test (15 محاضرة) | L9 + Habibi/khaled v2 | -0.11 | [-0.50, 0.28] cluster(15 lectures) | 1138 | measured |  | none | n/a | pc:datasets/AED_Bench_test_v1/runs/dub_v1/edge_trim_v1/PART_C_TIMING.md | GPU int8_float16 على الطرفين؛ حد القبول المسبق للقص +0.5 محقق |
 | CER (رحلة ASR، متوسط، GPU) | AED_Bench_test_v1 test (15 محاضرة) | L9 مصحّح v3 + Habibi/khaled v3 + قص صمت الأطراف | 3.14% | [2.24%, 4.32%] cluster(15 lectures) | 1138 | measured | ≤ 5% | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/dub_v1/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ GPU int8_float16 فلا يقارن بأرقام CPU؛ الاختيار والقياس بـ Whisper نفسه |
 | CER (رحلة ASR، متوسط، GPU) | AED_Bench_test_v1 calibration (5 محاضرات) | L9 مصحّح v3 + Habibi/khaled v3 + قص صمت الأطراف | 1.91% | [1.21%, 2.64%] cluster(5 lectures) | 355 | measured | ≤ 5% | preserved | undetermined | pc:datasets/AED_Bench_test_v1/runs/dub_v1/khaled_v3_repair/BEFORE_AFTER.md | بعدي؛ GPU int8_float16 فلا يقارن بأرقام CPU؛ الاختيار والقياس بـ Whisper نفسه |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | خالد على XTTS | 66.2 | [54.6, 76.2] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏2.35%؛ متوسط الرتبة 3.67 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 71.8؛ الأوزان اقتراحنا |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | الصوت المصمم DL (IndexTTS-2.5) | 62.2 | [50.3, 75.2] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏3.94%؛ متوسط الرتبة 1.00 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 51.3؛ الأوزان اقتراحنا |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | Royston Min على XTTS | 59.2 | [47.2, 70.0] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏2.74%؛ متوسط الرتبة 3.67 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 62.7؛ الأوزان اقتراحنا |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | Viktor Eka على XTTS | 58.8 | [48.3, 68.8] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏2.63%؛ متوسط الرتبة 4.17 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 65.1؛ الأوزان اقتراحنا |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | Supertonic 3 M4 | 54.4 | [43.5, 67.9] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏3.11%؛ متوسط الرتبة 3.50 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 55.7؛ الأوزان اقتراحنا |
+| علامة اختيار الصوت (من 100) | VoiceSelect_v1، القسم A (50 جملة معايرة) | خالد على Habibi | 47.8 | [29.5, 65.8] | 50 | pilot |  | none | n/a | evaluation_framework/voice_selection/RESULTS.md | CER ‏2.99%؛ متوسط الرتبة 5.00 من 6 (مستمع واحد: صاحب المشروع)؛ بلا الاستماع 55.7؛ الأوزان اقتراحنا |
+| فرق العلامة (خالد XTTS ناقص DL) | VoiceSelect_v1، القسم A (50 جملة معايرة) | تعادل | 4.0 | [-4.7, 12.5] | 50 | pilot | المجال كله فوق الصفر | proposed | n/a | evaluation_framework/voice_selection/RESULTS.md | تعادل بالقاعدة المثبتة؛ رُجّح DL بالاستماع، واعتمده صاحب المشروع 2027-01-01 |
 
 ### S07 التوقيت
 
