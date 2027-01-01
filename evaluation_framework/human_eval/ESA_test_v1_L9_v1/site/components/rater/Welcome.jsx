@@ -38,7 +38,6 @@ export default function Welcome({ session, onDone }) {
         <ul className="facts">
           <li><b>{N}</b>جملة</li>
           <li><b>{L}</b>محاضرة جامعية</li>
-          <li><b><bdi dir="ltr">2–3</bdi></b>ساعات، على عدة جلسات</li>
         </ul>
       </Cover>
       <main className="wrap page">
