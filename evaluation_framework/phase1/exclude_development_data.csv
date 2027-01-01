@@ -1,0 +1,12 @@
+course,speaker,dataset,evidence
+6.0001,,AED_Bench EDU001,datasets/AED_Bench/metadata/manifest.csv
+6.034,,AED_Bench EDU002,datasets/AED_Bench/metadata/manifest.csv
+18.06,Gilbert Strang,AED_Bench EDU003,manifest.csv; UNSEEN_lectures_v1 DATASET_CARD §3
+8.04,,AED_Bench EDU004,datasets/AED_Bench/metadata/manifest.csv
+7.012,Eric Lander,AED_Bench EDU005,manifest.csv; UNSEEN_lectures_v1 DATASET_CARD §3
+3.091SC,,AED_Bench EDU006,datasets/AED_Bench/metadata/manifest.csv
+8.01SC,Deepto Chakrabarty,UNSEEN PHY01 + S05 dev/test (8.01SC),UNSEEN DATASET_CARD §2 §7.1; S05 PROTOCOL.md frozen track list
+7.016,Barbara Imperiali,UNSEEN BIO01,UNSEEN DATASET_CARD §2
+18.01,David Jerison,UNSEEN MAT01,UNSEEN DATASET_CARD §2
+5.111SC,Catherine Drennan,UNSEEN CHE01 + S05 test_5111_lec24,UNSEEN DATASET_CARD §2; S05 PROTOCOL.md
+18.02SC,,S05 dev/test (Green's theorem),S05 PROTOCOL.md frozen track list
